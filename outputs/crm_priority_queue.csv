@@ -1,0 +1,1501 @@
+lead_id,score,bucket,region,lead_source,recommended_action
+374,87.0,Hot,Central,Trade Show,Call Now
+1099,85.0,Hot,East,Social,Call Now
+461,84.0,Hot,West,Webinar,Call Now
+80,84.0,Hot,West,Referral,Call Now
+863,84.0,Hot,East,Cold Email,Call Now
+504,83.0,Hot,East,Paid Ads,Call Now
+574,83.0,Hot,South,Webinar,Call Now
+699,81.0,Hot,East,Trade Show,Call Now
+203,80.0,Hot,East,Trade Show,Call Now
+1133,80.0,Hot,South,Trade Show,Call Now
+1044,79.0,Hot,Central,Webinar,Call Now
+607,79.0,Hot,West,Cold Email,Call Now
+1342,79.0,Hot,East,Referral,Call Now
+893,77.0,Hot,North,Paid Ads,Call Now
+1419,77.0,Hot,South,Webinar,Call Now
+157,76.0,Hot,West,Social,Call Now
+1363,76.0,Hot,West,Organic,Call Now
+1329,75.0,Hot,West,Social,Call Now
+7,75.0,Hot,North,Webinar,Call Now
+911,75.0,Hot,North,Social,Call Now
+1291,75.0,Hot,West,Organic,Call Now
+312,74.0,Hot,West,Organic,Call Now
+798,74.0,Hot,East,Webinar,Call Now
+1405,74.0,Hot,East,Webinar,Call Now
+1473,73.0,Hot,East,Organic,Call Now
+946,73.0,Hot,North,Social,Call Now
+370,73.0,Hot,West,Paid Ads,Call Now
+1112,72.0,Hot,West,Referral,Call Now
+987,72.0,Hot,South,Cold Email,Call Now
+993,72.0,Hot,North,Cold Email,Call Now
+12,71.0,Hot,Central,Webinar,Call Now
+591,71.0,Hot,East,Organic,Call Now
+1200,71.0,Hot,West,Referral,Call Now
+1168,71.0,Hot,West,Paid Ads,Call Now
+1308,71.0,Hot,West,Webinar,Call Now
+781,71.0,Hot,North,Referral,Call Now
+280,71.0,Hot,Central,Webinar,Call Now
+1321,70.0,Hot,West,Referral,Call Now
+1313,70.0,Hot,East,Organic,Call Now
+1145,70.0,Hot,East,Social,Call Now
+963,70.0,Hot,East,Organic,Call Now
+823,70.0,Hot,East,Referral,Call Now
+924,70.0,Hot,East,Trade Show,Call Now
+818,69.0,Warm,North,Cold Email,Nurture
+685,69.0,Warm,South,Organic,Nurture
+1220,69.0,Warm,South,Organic,Nurture
+606,69.0,Warm,South,Webinar,Nurture
+359,68.0,Warm,North,Social,Nurture
+252,68.0,Warm,West,Referral,Nurture
+1477,68.0,Warm,East,Paid Ads,Nurture
+556,67.0,Warm,North,Cold Email,Nurture
+224,67.0,Warm,North,Referral,Nurture
+45,67.0,Warm,East,Trade Show,Nurture
+1107,67.0,Warm,West,Social,Nurture
+1311,67.0,Warm,South,Social,Nurture
+208,67.0,Warm,West,Trade Show,Nurture
+890,66.0,Warm,West,Paid Ads,Nurture
+711,66.0,Warm,East,Social,Nurture
+194,65.0,Warm,West,Organic,Nurture
+1432,65.0,Warm,South,Trade Show,Nurture
+6,65.0,Warm,South,Webinar,Nurture
+484,65.0,Warm,West,Paid Ads,Nurture
+1408,65.0,Warm,North,Organic,Nurture
+471,64.0,Warm,South,Organic,Nurture
+1221,64.0,Warm,East,Webinar,Nurture
+1340,63.0,Warm,South,Trade Show,Nurture
+458,63.0,Warm,East,Webinar,Nurture
+1144,63.0,Warm,Central,Webinar,Nurture
+258,63.0,Warm,South,Webinar,Nurture
+544,63.0,Warm,South,Paid Ads,Nurture
+455,62.0,Warm,North,Paid Ads,Nurture
+1463,62.0,Warm,North,Webinar,Nurture
+1494,62.0,Warm,East,Cold Email,Nurture
+1338,62.0,Warm,Central,Paid Ads,Nurture
+731,62.0,Warm,Central,Social,Nurture
+733,62.0,Warm,North,Cold Email,Nurture
+930,62.0,Warm,North,Webinar,Nurture
+1303,62.0,Warm,East,Cold Email,Nurture
+1131,62.0,Warm,West,Social,Nurture
+1202,61.0,Warm,Central,Organic,Nurture
+232,61.0,Warm,Central,Trade Show,Nurture
+234,61.0,Warm,East,Referral,Nurture
+615,61.0,Warm,East,Webinar,Nurture
+257,61.0,Warm,North,Social,Nurture
+687,60.0,Warm,East,Referral,Nurture
+553,60.0,Warm,Central,Cold Email,Nurture
+668,60.0,Warm,West,Webinar,Nurture
+680,60.0,Warm,West,Cold Email,Nurture
+23,60.0,Warm,South,Social,Nurture
+1478,60.0,Warm,Central,Trade Show,Nurture
+498,60.0,Warm,North,Cold Email,Nurture
+1326,60.0,Warm,East,Organic,Nurture
+229,60.0,Warm,East,Webinar,Nurture
+464,60.0,Warm,North,Webinar,Nurture
+997,60.0,Warm,East,Paid Ads,Nurture
+777,60.0,Warm,East,Social,Nurture
+450,60.0,Warm,West,Webinar,Nurture
+1032,59.0,Warm,East,Webinar,Nurture
+1387,59.0,Warm,South,Social,Nurture
+116,59.0,Warm,South,Webinar,Nurture
+1209,59.0,Warm,East,Trade Show,Nurture
+486,59.0,Warm,South,Organic,Nurture
+1198,59.0,Warm,North,Organic,Nurture
+698,59.0,Warm,East,Webinar,Nurture
+789,59.0,Warm,South,Referral,Nurture
+1441,59.0,Warm,South,Trade Show,Nurture
+717,59.0,Warm,East,Organic,Nurture
+1482,58.0,Warm,North,Cold Email,Nurture
+1121,58.0,Warm,Central,Organic,Nurture
+206,58.0,Warm,West,Trade Show,Nurture
+191,58.0,Warm,South,Trade Show,Nurture
+1270,58.0,Warm,East,Trade Show,Nurture
+1261,58.0,Warm,South,Cold Email,Nurture
+1040,57.0,Warm,West,Referral,Nurture
+60,57.0,Warm,West,Paid Ads,Nurture
+1021,57.0,Warm,West,Trade Show,Nurture
+712,57.0,Warm,East,Webinar,Nurture
+561,57.0,Warm,West,Referral,Nurture
+1046,57.0,Warm,South,Organic,Nurture
+443,57.0,Warm,West,Social,Nurture
+1318,57.0,Warm,South,Trade Show,Nurture
+827,57.0,Warm,North,Webinar,Nurture
+858,57.0,Warm,West,Webinar,Nurture
+146,56.0,Warm,Central,Organic,Nurture
+583,56.0,Warm,West,Social,Nurture
+1331,56.0,Warm,East,Trade Show,Nurture
+1096,56.0,Warm,Central,Webinar,Nurture
+217,56.0,Warm,West,Organic,Nurture
+1294,56.0,Warm,North,Organic,Nurture
+959,56.0,Warm,South,Referral,Nurture
+1257,56.0,Warm,North,Referral,Nurture
+95,55.0,Warm,West,Cold Email,Nurture
+1312,55.0,Warm,Central,Referral,Nurture
+447,55.0,Warm,West,Organic,Nurture
+977,55.0,Warm,North,Webinar,Nurture
+332,55.0,Warm,East,Cold Email,Nurture
+192,55.0,Warm,North,Referral,Nurture
+368,55.0,Warm,East,Cold Email,Nurture
+630,55.0,Warm,Central,Cold Email,Nurture
+1484,55.0,Warm,West,Referral,Nurture
+1483,55.0,Warm,East,Organic,Nurture
+1179,55.0,Warm,North,Referral,Nurture
+1402,54.0,Warm,South,Paid Ads,Nurture
+1350,54.0,Warm,East,Cold Email,Nurture
+586,54.0,Warm,East,Social,Nurture
+745,54.0,Warm,East,Referral,Nurture
+848,54.0,Warm,East,Trade Show,Nurture
+906,54.0,Warm,North,Webinar,Nurture
+87,54.0,Warm,South,Trade Show,Nurture
+536,54.0,Warm,North,Trade Show,Nurture
+38,54.0,Warm,Central,Trade Show,Nurture
+735,54.0,Warm,North,Paid Ads,Nurture
+1476,53.0,Warm,South,Cold Email,Nurture
+670,53.0,Warm,West,Trade Show,Nurture
+275,53.0,Warm,North,Cold Email,Nurture
+417,52.0,Warm,East,Social,Nurture
+88,52.0,Warm,West,Social,Nurture
+882,52.0,Warm,East,Webinar,Nurture
+727,52.0,Warm,Central,Webinar,Nurture
+1130,52.0,Warm,East,Webinar,Nurture
+875,52.0,Warm,West,Social,Nurture
+563,51.0,Warm,East,Cold Email,Nurture
+459,51.0,Warm,West,Webinar,Nurture
+760,51.0,Warm,South,Webinar,Nurture
+291,51.0,Warm,West,Cold Email,Nurture
+792,51.0,Warm,South,Trade Show,Nurture
+912,51.0,Warm,East,Trade Show,Nurture
+722,51.0,Warm,North,Referral,Nurture
+1122,50.0,Warm,East,Webinar,Nurture
+853,50.0,Warm,East,Paid Ads,Nurture
+68,50.0,Warm,South,Organic,Nurture
+572,50.0,Warm,West,Webinar,Nurture
+1255,50.0,Warm,East,Webinar,Nurture
+1416,50.0,Warm,North,Webinar,Nurture
+4,50.0,Warm,North,Organic,Nurture
+1207,50.0,Warm,Central,Referral,Nurture
+1092,50.0,Warm,West,Trade Show,Nurture
+106,50.0,Warm,West,Trade Show,Nurture
+1481,49.0,Warm,West,Referral,Nurture
+491,49.0,Warm,South,Webinar,Nurture
+754,49.0,Warm,West,Referral,Nurture
+952,49.0,Warm,Central,Organic,Nurture
+568,49.0,Warm,South,Organic,Nurture
+334,49.0,Warm,North,Cold Email,Nurture
+692,49.0,Warm,West,Cold Email,Nurture
+851,49.0,Warm,West,Social,Nurture
+40,49.0,Warm,East,Social,Nurture
+721,49.0,Warm,West,Webinar,Nurture
+1155,49.0,Warm,West,Social,Nurture
+642,49.0,Warm,North,Paid Ads,Nurture
+205,48.0,Warm,East,Webinar,Nurture
+1396,48.0,Warm,West,Organic,Nurture
+896,48.0,Warm,Central,Webinar,Nurture
+1060,48.0,Warm,North,Organic,Nurture
+1104,48.0,Warm,West,Paid Ads,Nurture
+1017,48.0,Warm,East,Cold Email,Nurture
+850,48.0,Warm,East,Organic,Nurture
+543,48.0,Warm,South,Organic,Nurture
+117,48.0,Warm,Central,Paid Ads,Nurture
+539,48.0,Warm,West,Paid Ads,Nurture
+451,47.0,Warm,North,Cold Email,Nurture
+511,47.0,Warm,East,Cold Email,Nurture
+1271,47.0,Warm,South,Webinar,Nurture
+1445,47.0,Warm,West,Referral,Nurture
+1206,47.0,Warm,North,Paid Ads,Nurture
+472,47.0,Warm,Central,Organic,Nurture
+69,47.0,Warm,Central,Social,Nurture
+1125,47.0,Warm,West,Organic,Nurture
+1394,47.0,Warm,North,Referral,Nurture
+1066,47.0,Warm,East,Cold Email,Nurture
+1033,47.0,Warm,Central,Cold Email,Nurture
+396,47.0,Warm,South,Paid Ads,Nurture
+567,46.0,Warm,Central,Webinar,Nurture
+628,46.0,Warm,North,Paid Ads,Nurture
+223,46.0,Warm,North,Webinar,Nurture
+441,46.0,Warm,South,Referral,Nurture
+1489,46.0,Warm,Central,Social,Nurture
+1190,46.0,Warm,East,Social,Nurture
+399,46.0,Warm,West,Social,Nurture
+989,46.0,Warm,South,Referral,Nurture
+706,46.0,Warm,Central,Trade Show,Nurture
+52,46.0,Warm,West,Social,Nurture
+676,46.0,Warm,South,Referral,Nurture
+1301,46.0,Warm,South,Trade Show,Nurture
+304,46.0,Warm,South,Trade Show,Nurture
+1188,45.0,Warm,East,Trade Show,Nurture
+503,45.0,Warm,West,Paid Ads,Nurture
+1372,45.0,Warm,East,Referral,Nurture
+1243,45.0,Warm,East,Referral,Nurture
+151,45.0,Warm,East,Organic,Nurture
+566,45.0,Warm,East,Referral,Nurture
+379,45.0,Warm,West,Trade Show,Nurture
+373,45.0,Warm,East,Organic,Nurture
+598,45.0,Warm,West,Paid Ads,Nurture
+1063,45.0,Warm,Central,Referral,Nurture
+897,45.0,Warm,West,Organic,Nurture
+661,45.0,Warm,East,Webinar,Nurture
+253,45.0,Warm,South,Webinar,Nurture
+1410,44.0,Warm,East,Webinar,Nurture
+1420,44.0,Warm,South,Paid Ads,Nurture
+1098,44.0,Warm,West,Trade Show,Nurture
+367,44.0,Warm,South,Cold Email,Nurture
+98,44.0,Warm,South,Paid Ads,Nurture
+753,44.0,Warm,South,Referral,Nurture
+1285,44.0,Warm,South,Cold Email,Nurture
+950,44.0,Warm,Central,Organic,Nurture
+947,44.0,Warm,West,Cold Email,Nurture
+114,44.0,Warm,Central,Organic,Nurture
+862,44.0,Warm,Central,Referral,Nurture
+59,44.0,Warm,East,Paid Ads,Nurture
+431,44.0,Warm,South,Paid Ads,Nurture
+1409,43.0,Warm,East,Referral,Nurture
+876,43.0,Warm,North,Referral,Nurture
+1449,43.0,Warm,North,Referral,Nurture
+588,43.0,Warm,East,Social,Nurture
+624,43.0,Warm,South,Trade Show,Nurture
+696,43.0,Warm,East,Trade Show,Nurture
+25,43.0,Warm,East,Social,Nurture
+175,43.0,Warm,West,Organic,Nurture
+1117,43.0,Warm,South,Cold Email,Nurture
+173,43.0,Warm,South,Webinar,Nurture
+141,43.0,Warm,East,Referral,Nurture
+741,43.0,Warm,West,Webinar,Nurture
+747,42.0,Warm,North,Referral,Nurture
+1444,42.0,Warm,North,Referral,Nurture
+805,42.0,Warm,West,Organic,Nurture
+966,42.0,Warm,West,Social,Nurture
+981,42.0,Warm,South,Referral,Nurture
+1047,42.0,Warm,Central,Social,Nurture
+701,42.0,Warm,Central,Social,Nurture
+1248,42.0,Warm,North,Referral,Nurture
+918,42.0,Warm,North,Webinar,Nurture
+672,42.0,Warm,Central,Referral,Nurture
+324,42.0,Warm,West,Webinar,Nurture
+537,42.0,Warm,East,Webinar,Nurture
+13,42.0,Warm,Central,Cold Email,Nurture
+1275,42.0,Warm,East,Social,Nurture
+1263,42.0,Warm,South,Cold Email,Nurture
+346,42.0,Warm,West,Referral,Nurture
+555,42.0,Warm,North,Cold Email,Nurture
+365,42.0,Warm,Central,Referral,Nurture
+1138,42.0,Warm,South,Cold Email,Nurture
+344,42.0,Warm,East,Referral,Nurture
+54,42.0,Warm,East,Paid Ads,Nurture
+1031,41.0,Warm,West,Organic,Nurture
+659,41.0,Warm,West,Organic,Nurture
+653,41.0,Warm,North,Trade Show,Nurture
+1061,41.0,Warm,South,Referral,Nurture
+570,41.0,Warm,Central,Trade Show,Nurture
+41,41.0,Warm,East,Webinar,Nurture
+1309,41.0,Warm,Central,Referral,Nurture
+273,41.0,Warm,West,Paid Ads,Nurture
+468,41.0,Warm,South,Paid Ads,Nurture
+895,41.0,Warm,East,Webinar,Nurture
+475,41.0,Warm,Central,Trade Show,Nurture
+1273,41.0,Warm,South,Webinar,Nurture
+1110,41.0,Warm,East,Paid Ads,Nurture
+514,41.0,Warm,North,Cold Email,Nurture
+434,41.0,Warm,West,Webinar,Nurture
+1496,41.0,Warm,Central,Webinar,Nurture
+1393,41.0,Warm,North,Trade Show,Nurture
+1153,41.0,Warm,East,Paid Ads,Nurture
+1365,41.0,Warm,Central,Webinar,Nurture
+654,41.0,Warm,Central,Trade Show,Nurture
+138,41.0,Warm,East,Referral,Nurture
+61,40.0,Warm,West,Referral,Nurture
+1446,40.0,Warm,East,Referral,Nurture
+1427,40.0,Warm,North,Organic,Nurture
+394,40.0,Warm,Central,Trade Show,Nurture
+1175,40.0,Warm,Central,Organic,Nurture
+372,40.0,Warm,North,Trade Show,Nurture
+1193,40.0,Warm,West,Trade Show,Nurture
+1469,40.0,Warm,West,Webinar,Nurture
+400,40.0,Warm,East,Social,Nurture
+292,40.0,Warm,East,Cold Email,Nurture
+953,40.0,Warm,West,Social,Nurture
+1300,40.0,Warm,North,Referral,Nurture
+355,40.0,Warm,South,Cold Email,Nurture
+364,40.0,Warm,East,Webinar,Nurture
+519,40.0,Warm,North,Cold Email,Nurture
+1176,40.0,Warm,East,Social,Nurture
+596,40.0,Warm,West,Cold Email,Nurture
+703,40.0,Warm,East,Cold Email,Nurture
+807,40.0,Warm,North,Organic,Nurture
+266,40.0,Warm,West,Trade Show,Nurture
+1325,40.0,Warm,East,Referral,Nurture
+235,40.0,Warm,South,Cold Email,Nurture
+477,39.0,Cold,West,Organic,Deprioritize
+886,39.0,Cold,East,Trade Show,Deprioritize
+865,39.0,Cold,Central,Referral,Deprioritize
+21,39.0,Cold,Central,Referral,Deprioritize
+433,39.0,Cold,North,Cold Email,Deprioritize
+387,39.0,Cold,North,Webinar,Deprioritize
+19,39.0,Cold,East,Organic,Deprioritize
+1230,39.0,Cold,West,Social,Deprioritize
+1185,39.0,Cold,West,Referral,Deprioritize
+397,39.0,Cold,West,Social,Deprioritize
+502,39.0,Cold,North,Trade Show,Deprioritize
+1235,39.0,Cold,East,Paid Ads,Deprioritize
+1170,39.0,Cold,East,Webinar,Deprioritize
+1229,39.0,Cold,Central,Paid Ads,Deprioritize
+728,39.0,Cold,West,Organic,Deprioritize
+345,39.0,Cold,West,Webinar,Deprioritize
+366,39.0,Cold,West,Trade Show,Deprioritize
+527,39.0,Cold,West,Webinar,Deprioritize
+1250,39.0,Cold,North,Organic,Deprioritize
+1448,39.0,Cold,Central,Organic,Deprioritize
+650,39.0,Cold,South,Cold Email,Deprioritize
+618,39.0,Cold,West,Referral,Deprioritize
+1101,39.0,Cold,Central,Referral,Deprioritize
+240,39.0,Cold,South,Organic,Deprioritize
+97,39.0,Cold,South,Referral,Deprioritize
+945,39.0,Cold,South,Trade Show,Deprioritize
+825,39.0,Cold,South,Webinar,Deprioritize
+213,39.0,Cold,West,Paid Ads,Deprioritize
+81,38.0,Cold,West,Referral,Deprioritize
+1439,38.0,Cold,West,Referral,Deprioritize
+277,38.0,Cold,East,Social,Deprioritize
+231,38.0,Cold,East,Organic,Deprioritize
+786,38.0,Cold,West,Referral,Deprioritize
+880,38.0,Cold,Central,Cold Email,Deprioritize
+70,38.0,Cold,North,Social,Deprioritize
+487,38.0,Cold,Central,Paid Ads,Deprioritize
+1412,38.0,Cold,West,Webinar,Deprioritize
+36,38.0,Cold,Central,Trade Show,Deprioritize
+1195,38.0,Cold,Central,Social,Deprioritize
+198,38.0,Cold,West,Cold Email,Deprioritize
+1290,38.0,Cold,North,Cold Email,Deprioritize
+968,38.0,Cold,Central,Trade Show,Deprioritize
+211,38.0,Cold,South,Social,Deprioritize
+1080,38.0,Cold,East,Trade Show,Deprioritize
+180,38.0,Cold,South,Trade Show,Deprioritize
+337,38.0,Cold,East,Social,Deprioritize
+171,38.0,Cold,South,Cold Email,Deprioritize
+401,38.0,Cold,North,Organic,Deprioritize
+1197,38.0,Cold,West,Referral,Deprioritize
+510,38.0,Cold,Central,Social,Deprioritize
+1244,38.0,Cold,South,Paid Ads,Deprioritize
+415,38.0,Cold,North,Organic,Deprioritize
+1302,37.0,Cold,Central,Cold Email,Deprioritize
+919,37.0,Cold,West,Organic,Deprioritize
+1039,37.0,Cold,Central,Referral,Deprioritize
+1299,37.0,Cold,Central,Paid Ads,Deprioritize
+800,37.0,Cold,North,Trade Show,Deprioritize
+290,37.0,Cold,East,Cold Email,Deprioritize
+748,37.0,Cold,West,Cold Email,Deprioritize
+844,37.0,Cold,Central,Webinar,Deprioritize
+852,37.0,Cold,Central,Organic,Deprioritize
+1314,37.0,Cold,West,Cold Email,Deprioritize
+1438,37.0,Cold,West,Cold Email,Deprioritize
+405,37.0,Cold,East,Referral,Deprioritize
+1316,37.0,Cold,West,Social,Deprioritize
+819,37.0,Cold,West,Organic,Deprioritize
+278,37.0,Cold,East,Paid Ads,Deprioritize
+1225,37.0,Cold,South,Referral,Deprioritize
+1487,37.0,Cold,East,Trade Show,Deprioritize
+509,37.0,Cold,South,Referral,Deprioritize
+145,37.0,Cold,Central,Referral,Deprioritize
+1100,37.0,Cold,South,Paid Ads,Deprioritize
+363,37.0,Cold,North,Social,Deprioritize
+1124,37.0,Cold,North,Referral,Deprioritize
+1252,37.0,Cold,East,Social,Deprioritize
+328,37.0,Cold,North,Webinar,Deprioritize
+317,37.0,Cold,West,Paid Ads,Deprioritize
+691,37.0,Cold,South,Social,Deprioritize
+601,37.0,Cold,Central,Trade Show,Deprioritize
+1065,37.0,Cold,North,Referral,Deprioritize
+164,37.0,Cold,West,Organic,Deprioritize
+633,37.0,Cold,West,Organic,Deprioritize
+423,36.0,Cold,West,Webinar,Deprioritize
+796,36.0,Cold,North,Paid Ads,Deprioritize
+462,36.0,Cold,North,Social,Deprioritize
+1398,36.0,Cold,South,Trade Show,Deprioritize
+403,36.0,Cold,North,Referral,Deprioritize
+204,36.0,Cold,West,Paid Ads,Deprioritize
+708,36.0,Cold,Central,Webinar,Deprioritize
+1053,36.0,Cold,West,Paid Ads,Deprioritize
+1037,36.0,Cold,West,Trade Show,Deprioritize
+1339,36.0,Cold,South,Social,Deprioritize
+1380,36.0,Cold,Central,Webinar,Deprioritize
+55,36.0,Cold,Central,Trade Show,Deprioritize
+200,36.0,Cold,South,Organic,Deprioritize
+378,36.0,Cold,Central,Cold Email,Deprioritize
+1280,36.0,Cold,North,Referral,Deprioritize
+1177,36.0,Cold,Central,Trade Show,Deprioritize
+407,36.0,Cold,Central,Webinar,Deprioritize
+1183,35.0,Cold,Central,Trade Show,Deprioritize
+162,35.0,Cold,West,Paid Ads,Deprioritize
+1371,35.0,Cold,South,Referral,Deprioritize
+1217,35.0,Cold,East,Webinar,Deprioritize
+671,35.0,Cold,East,Social,Deprioritize
+908,35.0,Cold,West,Paid Ads,Deprioritize
+310,35.0,Cold,East,Referral,Deprioritize
+681,35.0,Cold,East,Webinar,Deprioritize
+595,35.0,Cold,West,Social,Deprioritize
+587,35.0,Cold,East,Social,Deprioritize
+695,35.0,Cold,North,Referral,Deprioritize
+803,35.0,Cold,North,Referral,Deprioritize
+494,35.0,Cold,Central,Social,Deprioritize
+1043,35.0,Cold,North,Paid Ads,Deprioritize
+242,35.0,Cold,North,Organic,Deprioritize
+994,35.0,Cold,North,Webinar,Deprioritize
+1132,35.0,Cold,West,Cold Email,Deprioritize
+1161,34.0,Cold,South,Referral,Deprioritize
+111,34.0,Cold,South,Referral,Deprioritize
+1127,34.0,Cold,East,Webinar,Deprioritize
+167,34.0,Cold,East,Cold Email,Deprioritize
+485,34.0,Cold,Central,Referral,Deprioritize
+1219,34.0,Cold,Central,Referral,Deprioritize
+96,34.0,Cold,South,Organic,Deprioritize
+1399,34.0,Cold,West,Cold Email,Deprioritize
+63,34.0,Cold,South,Organic,Deprioritize
+76,34.0,Cold,East,Paid Ads,Deprioritize
+1178,34.0,Cold,East,Social,Deprioritize
+562,34.0,Cold,South,Trade Show,Deprioritize
+551,34.0,Cold,Central,Referral,Deprioritize
+528,34.0,Cold,South,Cold Email,Deprioritize
+625,34.0,Cold,West,Organic,Deprioritize
+325,34.0,Cold,West,Social,Deprioritize
+729,34.0,Cold,East,Social,Deprioritize
+508,34.0,Cold,West,Referral,Deprioritize
+719,34.0,Cold,South,Trade Show,Deprioritize
+955,34.0,Cold,Central,Paid Ads,Deprioritize
+974,34.0,Cold,West,Paid Ads,Deprioritize
+915,34.0,Cold,East,Organic,Deprioritize
+369,34.0,Cold,South,Cold Email,Deprioritize
+743,33.0,Cold,South,Paid Ads,Deprioritize
+320,33.0,Cold,Central,Social,Deprioritize
+751,33.0,Cold,Central,Cold Email,Deprioritize
+578,33.0,Cold,South,Referral,Deprioritize
+530,33.0,Cold,North,Webinar,Deprioritize
+525,33.0,Cold,North,Cold Email,Deprioritize
+313,33.0,Cold,East,Webinar,Deprioritize
+251,33.0,Cold,East,Paid Ads,Deprioritize
+964,33.0,Cold,Central,Webinar,Deprioritize
+859,33.0,Cold,South,Social,Deprioritize
+248,33.0,Cold,East,Referral,Deprioritize
+56,33.0,Cold,West,Organic,Deprioritize
+1336,33.0,Cold,West,Webinar,Deprioritize
+85,33.0,Cold,East,Trade Show,Deprioritize
+430,33.0,Cold,North,Paid Ads,Deprioritize
+1452,33.0,Cold,South,Referral,Deprioritize
+1462,33.0,Cold,East,Trade Show,Deprioritize
+1234,33.0,Cold,Central,Referral,Deprioritize
+772,33.0,Cold,West,Social,Deprioritize
+1474,33.0,Cold,North,Organic,Deprioritize
+343,33.0,Cold,Central,Referral,Deprioritize
+323,33.0,Cold,North,Organic,Deprioritize
+925,33.0,Cold,South,Referral,Deprioritize
+1018,33.0,Cold,South,Cold Email,Deprioritize
+179,33.0,Cold,South,Organic,Deprioritize
+1055,33.0,Cold,West,Paid Ads,Deprioritize
+1126,33.0,Cold,West,Organic,Deprioritize
+1152,32.0,Cold,North,Cold Email,Deprioritize
+481,32.0,Cold,East,Social,Deprioritize
+1158,32.0,Cold,East,Social,Deprioritize
+131,32.0,Cold,North,Social,Deprioritize
+99,32.0,Cold,Central,Webinar,Deprioritize
+103,32.0,Cold,North,Paid Ads,Deprioritize
+1288,32.0,Cold,Central,Referral,Deprioritize
+1223,32.0,Cold,East,Referral,Deprioritize
+71,32.0,Cold,West,Referral,Deprioritize
+1341,32.0,Cold,East,Organic,Deprioritize
+58,32.0,Cold,North,Social,Deprioritize
+1377,32.0,Cold,West,Referral,Deprioritize
+1298,32.0,Cold,East,Social,Deprioritize
+83,32.0,Cold,West,Trade Show,Deprioritize
+454,32.0,Cold,South,Webinar,Deprioritize
+22,32.0,Cold,West,Trade Show,Deprioritize
+914,32.0,Cold,Central,Webinar,Deprioritize
+909,32.0,Cold,West,Paid Ads,Deprioritize
+221,32.0,Cold,East,Cold Email,Deprioritize
+954,32.0,Cold,West,Trade Show,Deprioritize
+196,32.0,Cold,West,Webinar,Deprioritize
+1010,32.0,Cold,North,Trade Show,Deprioritize
+1008,32.0,Cold,West,Social,Deprioritize
+998,32.0,Cold,Central,Referral,Deprioritize
+1087,32.0,Cold,North,Trade Show,Deprioritize
+1146,32.0,Cold,West,Cold Email,Deprioritize
+210,32.0,Cold,Central,Webinar,Deprioritize
+288,32.0,Cold,East,Cold Email,Deprioritize
+281,32.0,Cold,South,Cold Email,Deprioritize
+338,32.0,Cold,North,Referral,Deprioritize
+352,32.0,Cold,West,Social,Deprioritize
+1472,32.0,Cold,South,Social,Deprioritize
+438,31.0,Cold,East,Paid Ads,Deprioritize
+402,31.0,Cold,North,Webinar,Deprioritize
+899,31.0,Cold,East,Referral,Deprioritize
+184,31.0,Cold,North,Organic,Deprioritize
+188,31.0,Cold,East,Cold Email,Deprioritize
+1014,31.0,Cold,North,Social,Deprioritize
+236,31.0,Cold,West,Organic,Deprioritize
+1045,31.0,Cold,Central,Referral,Deprioritize
+1036,31.0,Cold,West,Cold Email,Deprioritize
+500,31.0,Cold,South,Referral,Deprioritize
+1093,31.0,Cold,West,Social,Deprioritize
+549,31.0,Cold,North,Organic,Deprioritize
+1231,31.0,Cold,East,Trade Show,Deprioritize
+286,31.0,Cold,Central,Organic,Deprioritize
+644,31.0,Cold,North,Referral,Deprioritize
+804,31.0,Cold,East,Paid Ads,Deprioritize
+710,31.0,Cold,East,Paid Ads,Deprioritize
+322,31.0,Cold,South,Cold Email,Deprioritize
+1254,31.0,Cold,West,Cold Email,Deprioritize
+1268,31.0,Cold,Central,Cold Email,Deprioritize
+674,31.0,Cold,East,Referral,Deprioritize
+130,31.0,Cold,South,Referral,Deprioritize
+1237,31.0,Cold,North,Social,Deprioritize
+522,31.0,Cold,North,Social,Deprioritize
+330,31.0,Cold,West,Social,Deprioritize
+752,31.0,Cold,West,Paid Ads,Deprioritize
+507,31.0,Cold,East,Referral,Deprioritize
+665,31.0,Cold,East,Paid Ads,Deprioritize
+948,31.0,Cold,Central,Webinar,Deprioritize
+1418,31.0,Cold,West,Cold Email,Deprioritize
+341,31.0,Cold,Central,Cold Email,Deprioritize
+1391,31.0,Cold,East,Organic,Deprioritize
+349,31.0,Cold,Central,Trade Show,Deprioritize
+1355,31.0,Cold,West,Social,Deprioritize
+1148,31.0,Cold,North,Cold Email,Deprioritize
+1370,31.0,Cold,South,Paid Ads,Deprioritize
+385,30.0,Cold,North,Social,Deprioritize
+935,30.0,Cold,South,Social,Deprioritize
+534,30.0,Cold,North,Organic,Deprioritize
+165,30.0,Cold,South,Organic,Deprioritize
+756,30.0,Cold,West,Social,Deprioritize
+755,30.0,Cold,West,Cold Email,Deprioritize
+739,30.0,Cold,Central,Organic,Deprioritize
+1187,30.0,Cold,West,Referral,Deprioritize
+744,30.0,Cold,South,Organic,Deprioritize
+128,30.0,Cold,West,Referral,Deprioritize
+1191,30.0,Cold,North,Trade Show,Deprioritize
+93,30.0,Cold,South,Trade Show,Deprioritize
+420,30.0,Cold,North,Trade Show,Deprioritize
+1442,30.0,Cold,South,Referral,Deprioritize
+490,30.0,Cold,Central,Paid Ads,Deprioritize
+1468,30.0,Cold,South,Trade Show,Deprioritize
+1001,30.0,Cold,South,Cold Email,Deprioritize
+520,30.0,Cold,East,Paid Ads,Deprioritize
+129,30.0,Cold,West,Trade Show,Deprioritize
+1019,30.0,Cold,North,Social,Deprioritize
+637,30.0,Cold,West,Social,Deprioritize
+285,30.0,Cold,Central,Trade Show,Deprioritize
+785,30.0,Cold,West,Social,Deprioritize
+1347,30.0,Cold,Central,Webinar,Deprioritize
+176,30.0,Cold,West,Paid Ads,Deprioritize
+35,30.0,Cold,Central,Webinar,Deprioritize
+1103,30.0,Cold,West,Referral,Deprioritize
+903,30.0,Cold,North,Organic,Deprioritize
+1115,30.0,Cold,West,Cold Email,Deprioritize
+474,30.0,Cold,Central,Referral,Deprioritize
+614,30.0,Cold,South,Cold Email,Deprioritize
+799,29.0,Cold,South,Webinar,Deprioritize
+168,29.0,Cold,North,Organic,Deprioritize
+185,29.0,Cold,West,Organic,Deprioritize
+48,29.0,Cold,Central,Social,Deprioritize
+183,29.0,Cold,West,Organic,Deprioritize
+675,29.0,Cold,North,Webinar,Deprioritize
+1216,29.0,Cold,East,Paid Ads,Deprioritize
+1267,29.0,Cold,West,Cold Email,Deprioritize
+318,29.0,Cold,South,Organic,Deprioritize
+1171,29.0,Cold,South,Trade Show,Deprioritize
+834,29.0,Cold,South,Webinar,Deprioritize
+822,29.0,Cold,East,Organic,Deprioritize
+623,29.0,Cold,South,Referral,Deprioritize
+826,29.0,Cold,East,Webinar,Deprioritize
+961,29.0,Cold,North,Cold Email,Deprioritize
+170,29.0,Cold,South,Organic,Deprioritize
+139,29.0,Cold,West,Cold Email,Deprioritize
+79,29.0,Cold,East,Trade Show,Deprioritize
+1159,29.0,Cold,East,Organic,Deprioritize
+448,29.0,Cold,South,Paid Ads,Deprioritize
+483,29.0,Cold,Central,Organic,Deprioritize
+295,29.0,Cold,South,Trade Show,Deprioritize
+738,29.0,Cold,West,Webinar,Deprioritize
+788,29.0,Cold,South,Organic,Deprioritize
+1480,28.0,Cold,East,Referral,Deprioritize
+1367,28.0,Cold,East,Organic,Deprioritize
+209,28.0,Cold,West,Trade Show,Deprioritize
+971,28.0,Cold,East,Trade Show,Deprioritize
+1256,28.0,Cold,North,Cold Email,Deprioritize
+17,28.0,Cold,Central,Referral,Deprioritize
+100,28.0,Cold,North,Webinar,Deprioritize
+306,28.0,Cold,South,Referral,Deprioritize
+166,28.0,Cold,South,Cold Email,Deprioritize
+1057,28.0,Cold,South,Organic,Deprioritize
+439,28.0,Cold,West,Webinar,Deprioritize
+163,28.0,Cold,South,Paid Ads,Deprioritize
+255,28.0,Cold,West,Social,Deprioritize
+638,28.0,Cold,North,Webinar,Deprioritize
+469,28.0,Cold,North,Webinar,Deprioritize
+821,28.0,Cold,West,Referral,Deprioritize
+838,28.0,Cold,West,Social,Deprioritize
+944,28.0,Cold,North,Cold Email,Deprioritize
+613,28.0,Cold,Central,Organic,Deprioritize
+1140,28.0,Cold,East,Social,Deprioritize
+178,28.0,Cold,Central,Referral,Deprioritize
+133,28.0,Cold,East,Referral,Deprioritize
+604,28.0,Cold,North,Webinar,Deprioritize
+361,28.0,Cold,North,Organic,Deprioritize
+651,28.0,Cold,North,Referral,Deprioritize
+1228,28.0,Cold,West,Organic,Deprioritize
+315,28.0,Cold,North,Webinar,Deprioritize
+457,28.0,Cold,East,Paid Ads,Deprioritize
+1028,28.0,Cold,Central,Trade Show,Deprioritize
+1000,27.0,Cold,Central,Cold Email,Deprioritize
+321,27.0,Cold,Central,Paid Ads,Deprioritize
+1277,27.0,Cold,West,Referral,Deprioritize
+1020,27.0,Cold,North,Cold Email,Deprioritize
+78,27.0,Cold,South,Paid Ads,Deprioritize
+1064,27.0,Cold,Central,Social,Deprioritize
+887,27.0,Cold,East,Trade Show,Deprioritize
+249,27.0,Cold,North,Social,Deprioritize
+545,27.0,Cold,South,Cold Email,Deprioritize
+939,27.0,Cold,Central,Trade Show,Deprioritize
+532,27.0,Cold,Central,Trade Show,Deprioritize
+951,27.0,Cold,West,Organic,Deprioritize
+353,27.0,Cold,Central,Webinar,Deprioritize
+272,27.0,Cold,West,Paid Ads,Deprioritize
+873,27.0,Cold,West,Organic,Deprioritize
+643,27.0,Cold,Central,Paid Ads,Deprioritize
+869,27.0,Cold,Central,Webinar,Deprioritize
+621,27.0,Cold,South,Social,Deprioritize
+836,27.0,Cold,Central,Paid Ads,Deprioritize
+512,27.0,Cold,South,Social,Deprioritize
+774,27.0,Cold,South,Paid Ads,Deprioritize
+1054,26.0,Cold,West,Referral,Deprioritize
+238,26.0,Cold,Central,Social,Deprioritize
+193,26.0,Cold,West,Webinar,Deprioritize
+584,26.0,Cold,East,Social,Deprioritize
+1035,26.0,Cold,Central,Social,Deprioritize
+1389,26.0,Cold,Central,Referral,Deprioritize
+573,26.0,Cold,East,Trade Show,Deprioritize
+864,26.0,Cold,South,Webinar,Deprioritize
+174,26.0,Cold,West,Webinar,Deprioritize
+274,26.0,Cold,North,Social,Deprioritize
+1149,26.0,Cold,East,Referral,Deprioritize
+784,26.0,Cold,West,Cold Email,Deprioritize
+136,26.0,Cold,Central,Paid Ads,Deprioritize
+1163,26.0,Cold,Central,Social,Deprioritize
+287,26.0,Cold,North,Webinar,Deprioritize
+724,26.0,Cold,West,Cold Email,Deprioritize
+657,26.0,Cold,South,Paid Ads,Deprioritize
+655,26.0,Cold,East,Trade Show,Deprioritize
+94,26.0,Cold,Central,Referral,Deprioritize
+652,26.0,Cold,North,Paid Ads,Deprioritize
+505,26.0,Cold,West,Webinar,Deprioritize
+740,26.0,Cold,North,Cold Email,Deprioritize
+297,26.0,Cold,South,Trade Show,Deprioritize
+762,26.0,Cold,East,Cold Email,Deprioritize
+1278,26.0,Cold,Central,Trade Show,Deprioritize
+1450,26.0,Cold,Central,Referral,Deprioritize
+489,26.0,Cold,East,Organic,Deprioritize
+705,25.0,Cold,South,Organic,Deprioritize
+546,25.0,Cold,East,Cold Email,Deprioritize
+311,25.0,Cold,South,Paid Ads,Deprioritize
+1283,25.0,Cold,Central,Cold Email,Deprioritize
+293,25.0,Cold,South,Referral,Deprioritize
+718,25.0,Cold,East,Webinar,Deprioritize
+222,25.0,Cold,West,Organic,Deprioritize
+666,25.0,Cold,South,Webinar,Deprioritize
+1297,25.0,Cold,East,Social,Deprioritize
+309,25.0,Cold,North,Trade Show,Deprioritize
+1246,25.0,Cold,North,Organic,Deprioritize
+660,25.0,Cold,West,Paid Ads,Deprioritize
+554,25.0,Cold,South,Paid Ads,Deprioritize
+550,25.0,Cold,South,Organic,Deprioritize
+422,25.0,Cold,West,Organic,Deprioritize
+356,25.0,Cold,Central,Referral,Deprioritize
+885,25.0,Cold,South,Cold Email,Deprioritize
+1210,25.0,Cold,North,Trade Show,Deprioritize
+889,25.0,Cold,North,Trade Show,Deprioritize
+1089,25.0,Cold,Central,Cold Email,Deprioritize
+1379,25.0,Cold,Central,Webinar,Deprioritize
+958,25.0,Cold,Central,Paid Ads,Deprioritize
+262,25.0,Cold,South,Referral,Deprioritize
+1346,25.0,Cold,West,Webinar,Deprioritize
+1352,25.0,Cold,North,Organic,Deprioritize
+617,25.0,Cold,South,Organic,Deprioritize
+267,25.0,Cold,Central,Referral,Deprioritize
+465,25.0,Cold,South,Social,Deprioritize
+411,25.0,Cold,West,Trade Show,Deprioritize
+1486,25.0,Cold,Central,Organic,Deprioritize
+181,25.0,Cold,Central,Cold Email,Deprioritize
+927,25.0,Cold,Central,Cold Email,Deprioritize
+1006,25.0,Cold,West,Cold Email,Deprioritize
+1491,25.0,Cold,North,Referral,Deprioritize
+1119,25.0,Cold,South,Cold Email,Deprioritize
+810,25.0,Cold,South,Paid Ads,Deprioritize
+645,25.0,Cold,West,Trade Show,Deprioritize
+153,25.0,Cold,Central,Cold Email,Deprioritize
+795,25.0,Cold,Central,Webinar,Deprioritize
+1173,25.0,Cold,Central,Webinar,Deprioritize
+635,25.0,Cold,Central,Referral,Deprioritize
+1382,25.0,Cold,West,Webinar,Deprioritize
+1417,25.0,Cold,East,Cold Email,Deprioritize
+220,24.0,Cold,Central,Cold Email,Deprioritize
+713,24.0,Cold,North,Referral,Deprioritize
+1259,24.0,Cold,Central,Referral,Deprioritize
+1012,24.0,Cold,West,Organic,Deprioritize
+226,24.0,Cold,North,Paid Ads,Deprioritize
+1068,24.0,Cold,Central,Organic,Deprioritize
+218,24.0,Cold,South,Referral,Deprioritize
+377,24.0,Cold,North,Cold Email,Deprioritize
+380,24.0,Cold,North,Cold Email,Deprioritize
+1154,24.0,Cold,West,Webinar,Deprioritize
+1403,24.0,Cold,South,Referral,Deprioritize
+790,24.0,Cold,West,Cold Email,Deprioritize
+600,24.0,Cold,East,Social,Deprioritize
+358,24.0,Cold,Central,Referral,Deprioritize
+820,24.0,Cold,West,Paid Ads,Deprioritize
+835,24.0,Cold,East,Referral,Deprioritize
+817,24.0,Cold,North,Webinar,Deprioritize
+1475,24.0,Cold,East,Social,Deprioritize
+2,24.0,Cold,East,Webinar,Deprioritize
+466,24.0,Cold,South,Trade Show,Deprioritize
+1499,24.0,Cold,South,Organic,Deprioritize
+1461,24.0,Cold,Central,Cold Email,Deprioritize
+605,24.0,Cold,South,Trade Show,Deprioritize
+609,24.0,Cold,South,Referral,Deprioritize
+1116,24.0,Cold,Central,Paid Ads,Deprioritize
+787,24.0,Cold,North,Paid Ads,Deprioritize
+1162,24.0,Cold,West,Trade Show,Deprioritize
+658,24.0,Cold,Central,Referral,Deprioritize
+1320,24.0,Cold,North,Referral,Deprioritize
+74,24.0,Cold,West,Social,Deprioritize
+1332,24.0,Cold,East,Trade Show,Deprioritize
+1184,24.0,Cold,South,Cold Email,Deprioritize
+132,24.0,Cold,South,Social,Deprioritize
+424,24.0,Cold,North,Trade Show,Deprioritize
+664,24.0,Cold,South,Social,Deprioritize
+1205,24.0,Cold,North,Social,Deprioritize
+679,24.0,Cold,Central,Cold Email,Deprioritize
+1086,24.0,Cold,North,Social,Deprioritize
+683,24.0,Cold,West,Social,Deprioritize
+1226,24.0,Cold,West,Webinar,Deprioritize
+725,23.0,Cold,West,Social,Deprioritize
+1466,23.0,Cold,Central,Trade Show,Deprioritize
+979,23.0,Cold,North,Paid Ads,Deprioritize
+476,23.0,Cold,North,Cold Email,Deprioritize
+480,23.0,Cold,West,Webinar,Deprioritize
+1151,23.0,Cold,East,Paid Ads,Deprioritize
+872,23.0,Cold,North,Referral,Deprioritize
+1128,23.0,Cold,West,Social,Deprioritize
+1134,23.0,Cold,South,Cold Email,Deprioritize
+1401,23.0,Cold,Central,Social,Deprioritize
+1328,23.0,Cold,South,Trade Show,Deprioritize
+656,23.0,Cold,West,Cold Email,Deprioritize
+1073,23.0,Cold,Central,Webinar,Deprioritize
+1186,23.0,Cold,South,Webinar,Deprioritize
+261,23.0,Cold,South,Organic,Deprioritize
+610,23.0,Cold,West,Trade Show,Deprioritize
+351,23.0,Cold,North,Paid Ads,Deprioritize
+898,23.0,Cold,Central,Cold Email,Deprioritize
+186,23.0,Cold,Central,Cold Email,Deprioritize
+134,23.0,Cold,North,Webinar,Deprioritize
+432,23.0,Cold,Central,Paid Ads,Deprioritize
+144,23.0,Cold,West,Organic,Deprioritize
+1413,23.0,Cold,Central,Webinar,Deprioritize
+813,23.0,Cold,West,Cold Email,Deprioritize
+700,23.0,Cold,East,Cold Email,Deprioritize
+969,23.0,Cold,West,Organic,Deprioritize
+1023,23.0,Cold,South,Organic,Deprioritize
+734,23.0,Cold,East,Webinar,Deprioritize
+34,23.0,Cold,South,Paid Ads,Deprioritize
+1233,23.0,Cold,South,Referral,Deprioritize
+289,23.0,Cold,North,Paid Ads,Deprioritize
+770,23.0,Cold,North,Paid Ads,Deprioritize
+542,22.0,Cold,East,Webinar,Deprioritize
+33,22.0,Cold,West,Social,Deprioritize
+990,22.0,Cold,West,Trade Show,Deprioritize
+526,22.0,Cold,East,Organic,Deprioritize
+1456,22.0,Cold,South,Paid Ads,Deprioritize
+10,22.0,Cold,West,Organic,Deprioritize
+1369,22.0,Cold,North,Webinar,Deprioritize
+57,22.0,Cold,West,Webinar,Deprioritize
+779,22.0,Cold,North,Referral,Deprioritize
+127,22.0,Cold,South,Social,Deprioritize
+663,22.0,Cold,East,Organic,Deprioritize
+112,22.0,Cold,West,Organic,Deprioritize
+102,22.0,Cold,East,Webinar,Deprioritize
+715,22.0,Cold,East,Referral,Deprioritize
+704,22.0,Cold,North,Social,Deprioritize
+742,22.0,Cold,East,Social,Deprioritize
+1238,22.0,Cold,North,Paid Ads,Deprioritize
+383,22.0,Cold,South,Paid Ads,Deprioritize
+1274,22.0,Cold,South,Organic,Deprioritize
+376,22.0,Cold,South,Paid Ads,Deprioritize
+1058,22.0,Cold,West,Webinar,Deprioritize
+1490,22.0,Cold,East,Organic,Deprioritize
+1425,22.0,Cold,Central,Social,Deprioritize
+73,22.0,Cold,North,Webinar,Deprioritize
+244,22.0,Cold,Central,Referral,Deprioritize
+960,22.0,Cold,South,Referral,Deprioritize
+150,22.0,Cold,North,Trade Show,Deprioritize
+1471,22.0,Cold,West,Cold Email,Deprioritize
+1453,22.0,Cold,West,Referral,Deprioritize
+1129,22.0,Cold,East,Cold Email,Deprioritize
+585,22.0,Cold,North,Trade Show,Deprioritize
+921,21.0,Cold,East,Social,Deprioritize
+1459,21.0,Cold,North,Organic,Deprioritize
+1069,21.0,Cold,East,Webinar,Deprioritize
+1215,21.0,Cold,West,Organic,Deprioritize
+1282,21.0,Cold,Central,Organic,Deprioritize
+1292,21.0,Cold,West,Organic,Deprioritize
+1498,21.0,Cold,Central,Webinar,Deprioritize
+1024,21.0,Cold,Central,Paid Ads,Deprioritize
+152,21.0,Cold,North,Webinar,Deprioritize
+1182,21.0,Cold,South,Paid Ads,Deprioritize
+154,21.0,Cold,West,Cold Email,Deprioritize
+1407,21.0,Cold,Central,Organic,Deprioritize
+901,21.0,Cold,South,Organic,Deprioritize
+1208,21.0,Cold,South,Paid Ads,Deprioritize
+279,21.0,Cold,South,Paid Ads,Deprioritize
+649,21.0,Cold,Central,Cold Email,Deprioritize
+327,21.0,Cold,East,Paid Ads,Deprioritize
+284,21.0,Cold,South,Paid Ads,Deprioritize
+1386,21.0,Cold,North,Social,Deprioritize
+1078,21.0,Cold,Central,Webinar,Deprioritize
+82,21.0,Cold,South,Webinar,Deprioritize
+632,21.0,Cold,South,Webinar,Deprioritize
+1322,21.0,Cold,Central,Referral,Deprioritize
+473,21.0,Cold,West,Cold Email,Deprioritize
+259,21.0,Cold,East,Organic,Deprioritize
+260,21.0,Cold,Central,Organic,Deprioritize
+612,21.0,Cold,Central,Organic,Deprioritize
+406,21.0,Cold,West,Webinar,Deprioritize
+839,21.0,Cold,West,Cold Email,Deprioritize
+169,21.0,Cold,East,Social,Deprioritize
+540,21.0,Cold,East,Organic,Deprioritize
+845,21.0,Cold,West,Cold Email,Deprioritize
+922,21.0,Cold,West,Paid Ads,Deprioritize
+449,21.0,Cold,Central,Webinar,Deprioritize
+996,20.0,Cold,Central,Webinar,Deprioritize
+943,20.0,Cold,South,Organic,Deprioritize
+488,20.0,Cold,South,Trade Show,Deprioritize
+1009,20.0,Cold,North,Social,Deprioritize
+445,20.0,Cold,West,Paid Ads,Deprioritize
+408,20.0,Cold,North,Paid Ads,Deprioritize
+934,20.0,Cold,Central,Paid Ads,Deprioritize
+182,20.0,Cold,South,Organic,Deprioritize
+467,20.0,Cold,Central,Trade Show,Deprioritize
+1400,20.0,Cold,West,Webinar,Deprioritize
+1147,20.0,Cold,North,Paid Ads,Deprioritize
+67,20.0,Cold,North,Paid Ads,Deprioritize
+1343,20.0,Cold,West,Paid Ads,Deprioritize
+597,20.0,Cold,West,Trade Show,Deprioritize
+1375,20.0,Cold,East,Trade Show,Deprioritize
+1362,20.0,Cold,Central,Cold Email,Deprioritize
+1358,20.0,Cold,Central,Organic,Deprioritize
+1201,20.0,Cold,West,Webinar,Deprioritize
+1090,20.0,Cold,West,Paid Ads,Deprioritize
+766,20.0,Cold,East,Cold Email,Deprioritize
+648,20.0,Cold,Central,Organic,Deprioritize
+91,20.0,Cold,Central,Webinar,Deprioritize
+92,20.0,Cold,East,Referral,Deprioritize
+547,20.0,Cold,East,Trade Show,Deprioritize
+1406,20.0,Cold,East,Social,Deprioritize
+212,20.0,Cold,Central,Social,Deprioritize
+641,20.0,Cold,North,Social,Deprioritize
+806,20.0,Cold,East,Organic,Deprioritize
+808,20.0,Cold,South,Webinar,Deprioritize
+1385,20.0,Cold,West,Paid Ads,Deprioritize
+1390,20.0,Cold,North,Webinar,Deprioritize
+62,20.0,Cold,Central,Referral,Deprioritize
+847,20.0,Cold,West,Referral,Deprioritize
+456,20.0,Cold,East,Referral,Deprioritize
+113,20.0,Cold,North,Social,Deprioritize
+730,20.0,Cold,West,Social,Deprioritize
+110,20.0,Cold,North,Organic,Deprioritize
+1051,20.0,Cold,South,Paid Ads,Deprioritize
+381,20.0,Cold,North,Organic,Deprioritize
+1049,20.0,Cold,South,Organic,Deprioritize
+1495,20.0,Cold,Central,Organic,Deprioritize
+920,20.0,Cold,West,Cold Email,Deprioritize
+900,20.0,Cold,North,Trade Show,Deprioritize
+1071,20.0,Cold,North,Webinar,Deprioritize
+1488,19.0,Cold,Central,Organic,Deprioritize
+1120,19.0,Cold,West,Paid Ads,Deprioritize
+1397,19.0,Cold,East,Webinar,Deprioritize
+1114,19.0,Cold,West,Trade Show,Deprioritize
+410,19.0,Cold,Central,Paid Ads,Deprioritize
+830,19.0,Cold,South,Webinar,Deprioritize
+268,19.0,Cold,North,Paid Ads,Deprioritize
+354,19.0,Cold,Central,Cold Email,Deprioritize
+949,19.0,Cold,Central,Cold Email,Deprioritize
+942,19.0,Cold,West,Referral,Deprioritize
+881,19.0,Cold,South,Trade Show,Deprioritize
+243,19.0,Cold,East,Webinar,Deprioritize
+1030,19.0,Cold,East,Paid Ads,Deprioritize
+1374,19.0,Cold,South,Social,Deprioritize
+271,19.0,Cold,North,Trade Show,Deprioritize
+932,19.0,Cold,North,Trade Show,Deprioritize
+809,19.0,Cold,South,Paid Ads,Deprioritize
+815,19.0,Cold,West,Organic,Deprioritize
+811,19.0,Cold,Central,Organic,Deprioritize
+1392,19.0,Cold,South,Paid Ads,Deprioritize
+482,19.0,Cold,South,Cold Email,Deprioritize
+1306,19.0,Cold,North,Cold Email,Deprioritize
+1082,19.0,Cold,Central,Social,Deprioritize
+558,19.0,Cold,Central,Trade Show,Deprioritize
+559,19.0,Cold,Central,Referral,Deprioritize
+1411,19.0,Cold,South,Social,Deprioritize
+662,19.0,Cold,West,Webinar,Deprioritize
+773,19.0,Cold,East,Webinar,Deprioritize
+49,19.0,Cold,East,Organic,Deprioritize
+1174,19.0,Cold,Central,Organic,Deprioritize
+326,19.0,Cold,South,Referral,Deprioritize
+263,19.0,Cold,Central,Referral,Deprioritize
+956,19.0,Cold,South,Referral,Deprioritize
+1337,19.0,Cold,West,Organic,Deprioritize
+758,19.0,Cold,North,Referral,Deprioritize
+140,19.0,Cold,South,Organic,Deprioritize
+1317,19.0,Cold,East,Webinar,Deprioritize
+1241,19.0,Cold,West,Cold Email,Deprioritize
+1026,19.0,Cold,West,Paid Ads,Deprioritize
+913,19.0,Cold,Central,Trade Show,Deprioritize
+230,19.0,Cold,Central,Referral,Deprioritize
+1067,19.0,Cold,North,Trade Show,Deprioritize
+452,19.0,Cold,North,Organic,Deprioritize
+892,19.0,Cold,South,Paid Ads,Deprioritize
+1296,19.0,Cold,Central,Organic,Deprioritize
+216,19.0,Cold,East,Organic,Deprioritize
+300,19.0,Cold,North,Trade Show,Deprioritize
+973,19.0,Cold,Central,Social,Deprioritize
+1015,19.0,Cold,West,Paid Ads,Deprioritize
+37,19.0,Cold,North,Webinar,Deprioritize
+46,19.0,Cold,Central,Organic,Deprioritize
+435,19.0,Cold,East,Referral,Deprioritize
+16,19.0,Cold,East,Trade Show,Deprioritize
+50,18.0,Cold,South,Trade Show,Deprioritize
+1479,18.0,Cold,Central,Referral,Deprioritize
+933,18.0,Cold,East,Referral,Deprioritize
+1076,18.0,Cold,Central,Cold Email,Deprioritize
+254,18.0,Cold,South,Paid Ads,Deprioritize
+247,18.0,Cold,East,Paid Ads,Deprioritize
+246,18.0,Cold,North,Cold Email,Deprioritize
+501,18.0,Cold,Central,Paid Ads,Deprioritize
+1095,18.0,Cold,West,Organic,Deprioritize
+391,18.0,Cold,East,Organic,Deprioritize
+879,18.0,Cold,North,Paid Ads,Deprioritize
+1111,18.0,Cold,South,Organic,Deprioritize
+172,18.0,Cold,West,Trade Show,Deprioritize
+854,18.0,Cold,North,Organic,Deprioritize
+1123,18.0,Cold,West,Webinar,Deprioritize
+463,18.0,Cold,North,Social,Deprioritize
+833,18.0,Cold,Central,Organic,Deprioritize
+832,18.0,Cold,West,Paid Ads,Deprioritize
+161,18.0,Cold,East,Organic,Deprioritize
+793,18.0,Cold,West,Webinar,Deprioritize
+135,18.0,Cold,North,Trade Show,Deprioritize
+1189,18.0,Cold,North,Social,Deprioritize
+126,18.0,Cold,South,Paid Ads,Deprioritize
+1249,18.0,Cold,North,Cold Email,Deprioritize
+1239,18.0,Cold,South,Organic,Deprioritize
+207,18.0,Cold,West,Paid Ads,Deprioritize
+202,18.0,Cold,Central,Webinar,Deprioritize
+975,18.0,Cold,Central,Organic,Deprioritize
+707,18.0,Cold,East,Referral,Deprioritize
+1265,18.0,Cold,East,Cold Email,Deprioritize
+1284,18.0,Cold,East,Trade Show,Deprioritize
+319,18.0,Cold,East,Referral,Deprioritize
+523,18.0,Cold,West,Webinar,Deprioritize
+421,18.0,Cold,West,Webinar,Deprioritize
+333,18.0,Cold,South,Cold Email,Deprioritize
+634,18.0,Cold,West,Webinar,Deprioritize
+619,18.0,Cold,South,Organic,Deprioritize
+350,18.0,Cold,Central,Referral,Deprioritize
+1354,18.0,Cold,Central,Webinar,Deprioritize
+1378,18.0,Cold,West,Webinar,Deprioritize
+1373,18.0,Cold,North,Organic,Deprioritize
+984,18.0,Cold,West,Cold Email,Deprioritize
+980,18.0,Cold,South,Social,Deprioritize
+413,18.0,Cold,North,Referral,Deprioritize
+440,18.0,Cold,North,Webinar,Deprioritize
+5,18.0,Cold,South,Cold Email,Deprioritize
+42,17.0,Cold,Central,Social,Deprioritize
+970,17.0,Cold,North,Social,Deprioritize
+1260,17.0,Cold,South,Cold Email,Deprioritize
+142,17.0,Cold,North,Social,Deprioritize
+1232,17.0,Cold,South,Organic,Deprioritize
+1003,17.0,Cold,West,Organic,Deprioritize
+940,17.0,Cold,North,Social,Deprioritize
+941,17.0,Cold,West,Trade Show,Deprioritize
+357,17.0,Cold,West,Social,Deprioritize
+460,17.0,Cold,Central,Webinar,Deprioritize
+1293,17.0,Cold,South,Organic,Deprioritize
+108,17.0,Cold,South,Paid Ads,Deprioritize
+307,17.0,Cold,West,Social,Deprioritize
+686,17.0,Cold,East,Social,Deprioritize
+51,17.0,Cold,Central,Organic,Deprioritize
+538,17.0,Cold,North,Organic,Deprioritize
+27,17.0,Cold,Central,Paid Ads,Deprioritize
+533,17.0,Cold,West,Paid Ads,Deprioritize
+529,17.0,Cold,South,Trade Show,Deprioritize
+1440,17.0,Cold,West,Webinar,Deprioritize
+991,17.0,Cold,East,Organic,Deprioritize
+393,17.0,Cold,South,Webinar,Deprioritize
+581,17.0,Cold,North,Webinar,Deprioritize
+329,17.0,Cold,West,Paid Ads,Deprioritize
+66,17.0,Cold,Central,Organic,Deprioritize
+592,17.0,Cold,South,Trade Show,Deprioritize
+1307,17.0,Cold,West,Webinar,Deprioritize
+678,17.0,Cold,East,Paid Ads,Deprioritize
+868,17.0,Cold,East,Social,Deprioritize
+416,17.0,Cold,West,Referral,Deprioritize
+1042,17.0,Cold,Central,Social,Deprioritize
+931,17.0,Cold,East,Referral,Deprioritize
+1364,17.0,Cold,South,Social,Deprioritize
+241,17.0,Cold,East,Paid Ads,Deprioritize
+636,17.0,Cold,North,Cold Email,Deprioritize
+389,17.0,Cold,South,Trade Show,Deprioritize
+867,17.0,Cold,West,Cold Email,Deprioritize
+39,16.0,Cold,North,Cold Email,Deprioritize
+1172,16.0,Cold,North,Paid Ads,Deprioritize
+693,16.0,Cold,West,Social,Deprioritize
+47,16.0,Cold,Central,Cold Email,Deprioritize
+764,16.0,Cold,North,Social,Deprioritize
+1011,16.0,Cold,South,Paid Ads,Deprioritize
+1240,16.0,Cold,North,Paid Ads,Deprioritize
+219,16.0,Cold,South,Social,Deprioritize
+195,16.0,Cold,West,Organic,Deprioritize
+1324,16.0,Cold,North,Social,Deprioritize
+189,16.0,Cold,Central,Paid Ads,Deprioritize
+569,16.0,Cold,East,Social,Deprioritize
+576,16.0,Cold,West,Social,Deprioritize
+265,16.0,Cold,Central,Referral,Deprioritize
+269,16.0,Cold,South,Paid Ads,Deprioritize
+516,16.0,Cold,East,Organic,Deprioritize
+1315,16.0,Cold,North,Trade Show,Deprioritize
+1165,16.0,Cold,Central,Cold Email,Deprioritize
+669,16.0,Cold,West,Trade Show,Deprioritize
+780,16.0,Cold,East,Paid Ads,Deprioritize
+684,16.0,Cold,West,Social,Deprioritize
+776,16.0,Cold,West,Organic,Deprioritize
+86,16.0,Cold,Central,Trade Show,Deprioritize
+824,16.0,Cold,North,Trade Show,Deprioritize
+1156,16.0,Cold,South,Trade Show,Deprioritize
+316,16.0,Cold,North,Organic,Deprioritize
+883,16.0,Cold,North,Cold Email,Deprioritize
+928,16.0,Cold,West,Paid Ads,Deprioritize
+1113,16.0,Cold,Central,Webinar,Deprioritize
+1102,16.0,Cold,East,Social,Deprioritize
+626,16.0,Cold,North,Social,Deprioritize
+1072,16.0,Cold,West,Paid Ads,Deprioritize
+1105,16.0,Cold,West,Organic,Deprioritize
+419,16.0,Cold,North,Paid Ads,Deprioritize
+26,16.0,Cold,North,Organic,Deprioritize
+593,16.0,Cold,North,Referral,Deprioritize
+1383,16.0,Cold,West,Trade Show,Deprioritize
+888,16.0,Cold,Central,Trade Show,Deprioritize
+1460,16.0,Cold,West,Cold Email,Deprioritize
+535,16.0,Cold,East,Paid Ads,Deprioritize
+3,16.0,Cold,West,Organic,Deprioritize
+1435,15.0,Cold,North,Referral,Deprioritize
+118,15.0,Cold,North,Trade Show,Deprioritize
+20,15.0,Cold,North,Social,Deprioritize
+1062,15.0,Cold,Central,Paid Ads,Deprioritize
+1366,15.0,Cold,South,Cold Email,Deprioritize
+1353,15.0,Cold,East,Referral,Deprioritize
+1109,15.0,Cold,West,Trade Show,Deprioritize
+245,15.0,Cold,Central,Organic,Deprioritize
+929,15.0,Cold,West,Organic,Deprioritize
+936,15.0,Cold,Central,Trade Show,Deprioritize
+233,15.0,Cold,South,Webinar,Deprioritize
+1050,15.0,Cold,South,Referral,Deprioritize
+746,15.0,Cold,West,Social,Deprioritize
+302,15.0,Cold,West,Trade Show,Deprioritize
+720,15.0,Cold,West,Webinar,Deprioritize
+749,15.0,Cold,Central,Trade Show,Deprioritize
+1016,15.0,Cold,East,Organic,Deprioritize
+43,15.0,Cold,West,Webinar,Deprioritize
+371,15.0,Cold,South,Organic,Deprioritize
+382,15.0,Cold,North,Trade Show,Deprioritize
+1430,15.0,Cold,West,Cold Email,Deprioritize
+767,15.0,Cold,North,Webinar,Deprioritize
+201,15.0,Cold,East,Webinar,Deprioritize
+682,15.0,Cold,East,Social,Deprioritize
+101,15.0,Cold,West,Trade Show,Deprioritize
+1279,15.0,Cold,Central,Organic,Deprioritize
+778,15.0,Cold,North,Social,Deprioritize
+1180,15.0,Cold,North,Webinar,Deprioritize
+1192,15.0,Cold,Central,Referral,Deprioritize
+1204,15.0,Cold,Central,Organic,Deprioritize
+1264,15.0,Cold,South,Organic,Deprioritize
+1253,15.0,Cold,East,Social,Deprioritize
+557,15.0,Cold,North,Paid Ads,Deprioritize
+1027,15.0,Cold,South,Paid Ads,Deprioritize
+1423,15.0,Cold,North,Cold Email,Deprioritize
+1421,15.0,Cold,Central,Paid Ads,Deprioritize
+493,15.0,Cold,Central,Paid Ads,Deprioritize
+155,15.0,Cold,South,Cold Email,Deprioritize
+1310,15.0,Cold,East,Webinar,Deprioritize
+1150,15.0,Cold,South,Webinar,Deprioritize
+148,15.0,Cold,North,Paid Ads,Deprioritize
+470,15.0,Cold,Central,Referral,Deprioritize
+518,15.0,Cold,West,Webinar,Deprioritize
+515,15.0,Cold,East,Trade Show,Deprioritize
+849,15.0,Cold,South,Paid Ads,Deprioritize
+1319,15.0,Cold,West,Paid Ads,Deprioritize
+497,15.0,Cold,South,Referral,Deprioritize
+388,15.0,Cold,West,Webinar,Deprioritize
+877,15.0,Cold,Central,Social,Deprioritize
+496,15.0,Cold,South,Social,Deprioritize
+874,15.0,Cold,North,Webinar,Deprioritize
+622,15.0,Cold,Central,Paid Ads,Deprioritize
+1344,15.0,Cold,North,Referral,Deprioritize
+631,15.0,Cold,West,Organic,Deprioritize
+119,15.0,Cold,Central,Organic,Deprioritize
+120,15.0,Cold,South,Social,Deprioritize
+1467,14.0,Cold,West,Paid Ads,Deprioritize
+1470,14.0,Cold,West,Organic,Deprioritize
+414,14.0,Cold,North,Referral,Deprioritize
+986,14.0,Cold,West,Trade Show,Deprioritize
+1458,14.0,Cold,North,Trade Show,Deprioritize
+28,14.0,Cold,Central,Cold Email,Deprioritize
+1485,14.0,Cold,West,Referral,Deprioritize
+1005,14.0,Cold,South,Paid Ads,Deprioritize
+104,14.0,Cold,West,Webinar,Deprioritize
+1464,14.0,Cold,East,Webinar,Deprioritize
+125,14.0,Cold,Central,Paid Ads,Deprioritize
+123,14.0,Cold,Central,Social,Deprioritize
+757,14.0,Cold,North,Paid Ads,Deprioritize
+761,14.0,Cold,South,Webinar,Deprioritize
+492,14.0,Cold,South,Organic,Deprioritize
+429,14.0,Cold,South,Social,Deprioritize
+308,14.0,Cold,North,Paid Ads,Deprioritize
+771,14.0,Cold,East,Paid Ads,Deprioritize
+143,14.0,Cold,West,Organic,Deprioritize
+716,14.0,Cold,East,Social,Deprioritize
+428,14.0,Cold,West,Cold Email,Deprioritize
+160,14.0,Cold,South,Trade Show,Deprioritize
+89,14.0,Cold,Central,Trade Show,Deprioritize
+677,14.0,Cold,East,Webinar,Deprioritize
+616,14.0,Cold,South,Trade Show,Deprioritize
+1079,14.0,Cold,Central,Social,Deprioritize
+1084,14.0,Cold,West,Paid Ads,Deprioritize
+603,14.0,Cold,Central,Social,Deprioritize
+250,14.0,Cold,West,Organic,Deprioritize
+1349,14.0,Cold,South,Cold Email,Deprioritize
+1492,14.0,Cold,South,Organic,Deprioritize
+988,14.0,Cold,Central,Paid Ads,Deprioritize
+1002,14.0,Cold,North,Social,Deprioritize
+495,14.0,Cold,South,Cold Email,Deprioritize
+264,14.0,Cold,West,Cold Email,Deprioritize
+866,14.0,Cold,North,Organic,Deprioritize
+64,14.0,Cold,South,Webinar,Deprioritize
+575,14.0,Cold,South,Paid Ads,Deprioritize
+1348,14.0,Cold,South,Webinar,Deprioritize
+1276,13.0,Cold,North,Cold Email,Deprioritize
+299,13.0,Cold,North,Trade Show,Deprioritize
+1281,13.0,Cold,North,Cold Email,Deprioritize
+1428,13.0,Cold,South,Cold Email,Deprioritize
+294,13.0,Cold,South,Trade Show,Deprioritize
+732,13.0,Cold,South,Referral,Deprioritize
+1236,13.0,Cold,West,Trade Show,Deprioritize
+599,13.0,Cold,North,Webinar,Deprioritize
+1359,13.0,Cold,South,Organic,Deprioritize
+1077,13.0,Cold,West,Organic,Deprioritize
+1085,13.0,Cold,South,Paid Ads,Deprioritize
+398,13.0,Cold,East,Webinar,Deprioritize
+1074,13.0,Cold,Central,Organic,Deprioritize
+1106,13.0,Cold,West,Trade Show,Deprioritize
+917,13.0,Cold,West,Trade Show,Deprioritize
+9,13.0,Cold,East,Webinar,Deprioritize
+437,13.0,Cold,Central,Referral,Deprioritize
+1181,13.0,Cold,South,Cold Email,Deprioritize
+107,13.0,Cold,East,Trade Show,Deprioritize
+1211,13.0,Cold,West,Organic,Deprioritize
+1295,13.0,Cold,North,Referral,Deprioritize
+967,13.0,Cold,West,Trade Show,Deprioritize
+1357,13.0,Cold,West,Cold Email,Deprioritize
+314,13.0,Cold,South,Webinar,Deprioritize
+1212,13.0,Cold,Central,Organic,Deprioritize
+1269,13.0,Cold,South,Paid Ads,Deprioritize
+392,13.0,Cold,South,Referral,Deprioritize
+579,13.0,Cold,West,Referral,Deprioritize
+404,13.0,Cold,East,Webinar,Deprioritize
+1424,13.0,Cold,North,Trade Show,Deprioritize
+1415,13.0,Cold,North,Webinar,Deprioritize
+506,13.0,Cold,North,Webinar,Deprioritize
+841,13.0,Cold,Central,Organic,Deprioritize
+842,13.0,Cold,West,Referral,Deprioritize
+938,13.0,Cold,North,Social,Deprioritize
+517,13.0,Cold,Central,Social,Deprioritize
+513,13.0,Cold,North,Social,Deprioritize
+1395,13.0,Cold,East,Webinar,Deprioritize
+965,13.0,Cold,North,Social,Deprioritize
+1345,13.0,Cold,North,Cold Email,Deprioritize
+629,13.0,Cold,Central,Organic,Deprioritize
+1327,13.0,Cold,East,Trade Show,Deprioritize
+957,13.0,Cold,East,Webinar,Deprioritize
+1052,12.0,Cold,North,Social,Deprioritize
+902,12.0,Cold,Central,Referral,Deprioritize
+1361,12.0,Cold,North,Cold Email,Deprioritize
+1070,12.0,Cold,South,Webinar,Deprioritize
+1088,12.0,Cold,North,Webinar,Deprioritize
+982,12.0,Cold,West,Paid Ads,Deprioritize
+1500,12.0,Cold,Central,Cold Email,Deprioritize
+15,12.0,Cold,South,Social,Deprioritize
+115,12.0,Cold,East,Cold Email,Deprioritize
+53,12.0,Cold,Central,Trade Show,Deprioritize
+1454,12.0,Cold,West,Organic,Deprioritize
+1075,12.0,Cold,Central,Social,Deprioritize
+905,12.0,Cold,Central,Social,Deprioritize
+237,12.0,Cold,North,Webinar,Deprioritize
+1048,12.0,Cold,East,Paid Ads,Deprioritize
+214,12.0,Cold,East,Social,Deprioritize
+577,12.0,Cold,East,Paid Ads,Deprioritize
+937,12.0,Cold,North,Cold Email,Deprioritize
+843,12.0,Cold,East,Cold Email,Deprioritize
+580,12.0,Cold,North,Social,Deprioritize
+857,12.0,Cold,South,Organic,Deprioritize
+72,12.0,Cold,North,Social,Deprioritize
+565,12.0,Cold,Central,Trade Show,Deprioritize
+187,12.0,Cold,West,Organic,Deprioritize
+571,12.0,Cold,South,Paid Ads,Deprioritize
+1141,12.0,Cold,East,Referral,Deprioritize
+627,12.0,Cold,South,Social,Deprioritize
+1334,12.0,Cold,West,Trade Show,Deprioritize
+768,12.0,Cold,North,Trade Show,Deprioritize
+1218,12.0,Cold,East,Organic,Deprioritize
+1262,12.0,Cold,South,Cold Email,Deprioritize
+1266,12.0,Cold,West,Social,Deprioritize
+714,12.0,Cold,North,Referral,Deprioritize
+697,12.0,Cold,North,Webinar,Deprioritize
+1194,12.0,Cold,Central,Paid Ads,Deprioritize
+791,12.0,Cold,Central,Organic,Deprioritize
+1286,12.0,Cold,East,Paid Ads,Deprioritize
+765,12.0,Cold,Central,Referral,Deprioritize
+763,12.0,Cold,West,Organic,Deprioritize
+384,12.0,Cold,Central,Organic,Deprioritize
+296,12.0,Cold,South,Referral,Deprioritize
+303,12.0,Cold,South,Referral,Deprioritize
+442,12.0,Cold,West,Webinar,Deprioritize
+444,12.0,Cold,North,Paid Ads,Deprioritize
+24,11.0,Cold,East,Cold Email,Deprioritize
+436,11.0,Cold,North,Cold Email,Deprioritize
+298,11.0,Cold,West,Social,Deprioritize
+305,11.0,Cold,West,Paid Ads,Deprioritize
+1213,11.0,Cold,Central,Cold Email,Deprioritize
+837,11.0,Cold,South,Organic,Deprioritize
+840,11.0,Cold,Central,Cold Email,Deprioritize
+156,11.0,Cold,Central,Referral,Deprioritize
+426,11.0,Cold,North,Referral,Deprioritize
+427,11.0,Cold,West,Cold Email,Deprioritize
+479,11.0,Cold,West,Webinar,Deprioritize
+689,11.0,Cold,Central,Referral,Deprioritize
+1272,11.0,Cold,North,Paid Ads,Deprioritize
+137,11.0,Cold,North,Organic,Deprioritize
+1224,11.0,Cold,North,Paid Ads,Deprioritize
+1222,11.0,Cold,West,Trade Show,Deprioritize
+158,11.0,Cold,East,Organic,Deprioritize
+564,11.0,Cold,Central,Paid Ads,Deprioritize
+1041,11.0,Cold,Central,Organic,Deprioritize
+1038,11.0,Cold,South,Paid Ads,Deprioritize
+552,11.0,Cold,Central,Trade Show,Deprioritize
+1436,11.0,Cold,South,Trade Show,Deprioritize
+1351,11.0,Cold,East,Organic,Deprioritize
+1335,11.0,Cold,Central,Social,Deprioritize
+1137,11.0,Cold,South,Cold Email,Deprioritize
+1136,11.0,Cold,South,Webinar,Deprioritize
+1097,11.0,Cold,East,Organic,Deprioritize
+1094,11.0,Cold,East,Organic,Deprioritize
+871,11.0,Cold,Central,Cold Email,Deprioritize
+870,11.0,Cold,East,Cold Email,Deprioritize
+1142,11.0,Cold,West,Cold Email,Deprioritize
+1330,11.0,Cold,South,Paid Ads,Deprioritize
+926,11.0,Cold,Central,Trade Show,Deprioritize
+1437,11.0,Cold,South,Webinar,Deprioritize
+985,11.0,Cold,Central,Referral,Deprioritize
+1434,11.0,Cold,West,Trade Show,Deprioritize
+1497,11.0,Cold,North,Trade Show,Deprioritize
+44,11.0,Cold,Central,Social,Deprioritize
+860,10.0,Cold,South,Organic,Deprioritize
+149,10.0,Cold,South,Organic,Deprioritize
+342,10.0,Cold,South,Social,Deprioritize
+1059,10.0,Cold,Central,Paid Ads,Deprioritize
+177,10.0,Cold,South,Trade Show,Deprioritize
+861,10.0,Cold,Central,Social,Deprioritize
+395,10.0,Cold,East,Cold Email,Deprioritize
+77,10.0,Cold,Central,Trade Show,Deprioritize
+1376,10.0,Cold,South,Social,Deprioritize
+884,10.0,Cold,North,Social,Deprioritize
+1157,10.0,Cold,South,Referral,Deprioritize
+18,10.0,Cold,East,Trade Show,Deprioritize
+1447,10.0,Cold,East,Organic,Deprioritize
+1004,10.0,Cold,South,Referral,Deprioritize
+375,10.0,Cold,East,Organic,Deprioritize
+1,10.0,Cold,North,Webinar,Deprioritize
+983,10.0,Cold,North,Cold Email,Deprioritize
+412,10.0,Cold,East,Cold Email,Deprioritize
+1426,10.0,Cold,East,Referral,Deprioritize
+386,10.0,Cold,Central,Paid Ads,Deprioritize
+348,10.0,Cold,North,Referral,Deprioritize
+992,10.0,Cold,North,Organic,Deprioritize
+1022,10.0,Cold,North,Trade Show,Deprioritize
+227,10.0,Cold,West,Paid Ads,Deprioritize
+923,10.0,Cold,Central,Paid Ads,Deprioritize
+916,10.0,Cold,Central,Trade Show,Deprioritize
+1118,10.0,Cold,North,Social,Deprioritize
+90,10.0,Cold,West,Webinar,Deprioritize
+702,10.0,Cold,East,Trade Show,Deprioritize
+816,10.0,Cold,West,Paid Ads,Deprioritize
+775,10.0,Cold,North,Paid Ads,Deprioritize
+14,10.0,Cold,West,Cold Email,Deprioritize
+1455,10.0,Cold,South,Paid Ads,Deprioritize
+446,10.0,Cold,Central,Webinar,Deprioritize
+726,10.0,Cold,South,Webinar,Deprioritize
+1214,10.0,Cold,East,Social,Deprioritize
+11,10.0,Cold,East,Paid Ads,Deprioritize
+759,10.0,Cold,West,Trade Show,Deprioritize
+8,10.0,Cold,Central,Paid Ads,Deprioritize
+521,10.0,Cold,East,Organic,Deprioritize
+159,10.0,Cold,North,Organic,Deprioritize
+812,10.0,Cold,South,Trade Show,Deprioritize
+531,10.0,Cold,South,Referral,Deprioritize
+794,10.0,Cold,East,Trade Show,Deprioritize
+30,9.0,Cold,South,Organic,Deprioritize
+1451,9.0,Cold,West,Organic,Deprioritize
+29,9.0,Cold,Central,Webinar,Deprioritize
+828,9.0,Cold,North,Social,Deprioritize
+1160,9.0,Cold,West,Social,Deprioritize
+673,9.0,Cold,South,Paid Ads,Deprioritize
+1166,9.0,Cold,South,Trade Show,Deprioritize
+282,9.0,Cold,East,Paid Ads,Deprioritize
+1258,9.0,Cold,West,Paid Ads,Deprioritize
+1287,9.0,Cold,East,Trade Show,Deprioritize
+1227,9.0,Cold,West,Paid Ads,Deprioritize
+331,9.0,Cold,South,Trade Show,Deprioritize
+750,9.0,Cold,North,Paid Ads,Deprioritize
+602,9.0,Cold,South,Paid Ads,Deprioritize
+1013,9.0,Cold,South,Social,Deprioritize
+999,9.0,Cold,North,Paid Ads,Deprioritize
+541,9.0,Cold,West,Trade Show,Deprioritize
+976,9.0,Cold,West,Cold Email,Deprioritize
+1007,9.0,Cold,South,Webinar,Deprioritize
+1414,9.0,Cold,East,Paid Ads,Deprioritize
+360,9.0,Cold,West,Webinar,Deprioritize
+228,9.0,Cold,Central,Social,Deprioritize
+197,9.0,Cold,North,Organic,Deprioritize
+1056,9.0,Cold,East,Organic,Deprioritize
+190,9.0,Cold,South,Social,Deprioritize
+846,9.0,Cold,South,Cold Email,Deprioritize
+646,9.0,Cold,East,Social,Deprioritize
+856,9.0,Cold,East,Referral,Deprioritize
+1360,9.0,Cold,North,Webinar,Deprioritize
+1304,9.0,Cold,North,Social,Deprioritize
+256,9.0,Cold,West,Organic,Deprioritize
+1368,9.0,Cold,South,Trade Show,Deprioritize
+620,9.0,Cold,North,Cold Email,Deprioritize
+499,9.0,Cold,East,Paid Ads,Deprioritize
+65,9.0,Cold,Central,Paid Ads,Deprioritize
+199,9.0,Cold,West,Referral,Deprioritize
+1333,9.0,Cold,West,Trade Show,Deprioritize
+1081,9.0,Cold,West,Paid Ads,Deprioritize
+855,9.0,Cold,Central,Paid Ads,Deprioritize
+1143,9.0,Cold,South,Organic,Deprioritize
+639,8.0,Cold,East,Cold Email,Deprioritize
+1381,8.0,Cold,South,Cold Email,Deprioritize
+215,8.0,Cold,South,Organic,Deprioritize
+995,8.0,Cold,Central,Paid Ads,Deprioritize
+1323,8.0,Cold,East,Trade Show,Deprioritize
+1493,8.0,Cold,West,Referral,Deprioritize
+709,8.0,Cold,East,Trade Show,Deprioritize
+769,8.0,Cold,Central,Cold Email,Deprioritize
+723,8.0,Cold,East,Organic,Deprioritize
+1242,8.0,Cold,West,Trade Show,Deprioritize
+121,8.0,Cold,South,Trade Show,Deprioritize
+736,8.0,Cold,Central,Paid Ads,Deprioritize
+270,8.0,Cold,South,Referral,Deprioritize
+478,8.0,Cold,East,Trade Show,Deprioritize
+524,8.0,Cold,East,Organic,Deprioritize
+1164,8.0,Cold,South,Cold Email,Deprioritize
+425,8.0,Cold,North,Referral,Deprioritize
+84,8.0,Cold,East,Organic,Deprioritize
+814,8.0,Cold,Central,Social,Deprioritize
+829,8.0,Cold,North,Webinar,Deprioritize
+147,8.0,Cold,South,Organic,Deprioritize
+694,8.0,Cold,Central,Social,Deprioritize
+737,8.0,Cold,Central,Referral,Deprioritize
+1108,8.0,Cold,East,Organic,Deprioritize
+1356,8.0,Cold,Central,Social,Deprioritize
+640,8.0,Cold,Central,Cold Email,Deprioritize
+109,8.0,Cold,North,Paid Ads,Deprioritize
+336,8.0,Cold,Central,Webinar,Deprioritize
+690,8.0,Cold,East,Paid Ads,Deprioritize
+783,7.0,Cold,North,Webinar,Deprioritize
+122,7.0,Cold,East,Cold Email,Deprioritize
+1457,7.0,Cold,Central,Paid Ads,Deprioritize
+1247,7.0,Cold,East,Organic,Deprioritize
+335,7.0,Cold,North,Trade Show,Deprioritize
+667,7.0,Cold,Central,Webinar,Deprioritize
+782,7.0,Cold,South,Organic,Deprioritize
+31,7.0,Cold,South,Trade Show,Deprioritize
+1465,7.0,Cold,South,Trade Show,Deprioritize
+1429,7.0,Cold,Central,Organic,Deprioritize
+1305,7.0,Cold,West,Cold Email,Deprioritize
+1167,7.0,Cold,South,Paid Ads,Deprioritize
+797,7.0,Cold,Central,Organic,Deprioritize
+1384,7.0,Cold,East,Organic,Deprioritize
+1091,7.0,Cold,North,Organic,Deprioritize
+1135,7.0,Cold,East,Trade Show,Deprioritize
+907,7.0,Cold,Central,Webinar,Deprioritize
+611,7.0,Cold,South,Trade Show,Deprioritize
+1422,7.0,Cold,North,Paid Ads,Deprioritize
+1025,7.0,Cold,South,Trade Show,Deprioritize
+589,7.0,Cold,North,Cold Email,Deprioritize
+1404,7.0,Cold,East,Cold Email,Deprioritize
+910,7.0,Cold,East,Cold Email,Deprioritize
+362,7.0,Cold,South,Organic,Deprioritize
+418,6.0,Cold,North,Organic,Deprioritize
+1251,6.0,Cold,North,Paid Ads,Deprioritize
+1245,6.0,Cold,East,Paid Ads,Deprioritize
+972,6.0,Cold,Central,Social,Deprioritize
+1443,6.0,Cold,South,Organic,Deprioritize
+1034,6.0,Cold,South,Trade Show,Deprioritize
+548,6.0,Cold,West,Organic,Deprioritize
+340,6.0,Cold,South,Cold Email,Deprioritize
+1431,6.0,Cold,South,Referral,Deprioritize
+904,6.0,Cold,North,Paid Ads,Deprioritize
+594,6.0,Cold,Central,Trade Show,Deprioritize
+894,6.0,Cold,North,Cold Email,Deprioritize
+878,6.0,Cold,West,Trade Show,Deprioritize
+1169,6.0,Cold,West,Referral,Deprioritize
+301,6.0,Cold,East,Trade Show,Deprioritize
+453,6.0,Cold,Central,Trade Show,Deprioritize
+801,6.0,Cold,Central,Social,Deprioritize
+390,6.0,Cold,Central,Organic,Deprioritize
+1139,6.0,Cold,South,Trade Show,Deprioritize
+1388,5.0,Cold,Central,Trade Show,Deprioritize
+891,5.0,Cold,North,Organic,Deprioritize
+225,5.0,Cold,Central,Webinar,Deprioritize
+347,5.0,Cold,North,Trade Show,Deprioritize
+283,5.0,Cold,East,Trade Show,Deprioritize
+1289,5.0,Cold,East,Trade Show,Deprioritize
+1203,5.0,Cold,Central,Trade Show,Deprioritize
+1196,5.0,Cold,South,Paid Ads,Deprioritize
+32,5.0,Cold,North,Organic,Deprioritize
+124,5.0,Cold,South,Referral,Deprioritize
+1083,5.0,Cold,North,Paid Ads,Deprioritize
+962,5.0,Cold,South,Trade Show,Deprioritize
+647,5.0,Cold,South,Paid Ads,Deprioritize
+75,5.0,Cold,West,Paid Ads,Deprioritize
+1433,5.0,Cold,North,Cold Email,Deprioritize
+802,4.0,Cold,Central,Paid Ads,Deprioritize
+608,4.0,Cold,North,Paid Ads,Deprioritize
+276,4.0,Cold,North,Paid Ads,Deprioritize
+1199,4.0,Cold,Central,Organic,Deprioritize
+105,4.0,Cold,West,Organic,Deprioritize
+688,4.0,Cold,North,Webinar,Deprioritize
+339,4.0,Cold,North,Organic,Deprioritize
+409,4.0,Cold,Central,Referral,Deprioritize
+590,4.0,Cold,East,Organic,Deprioritize
+582,4.0,Cold,Central,Trade Show,Deprioritize
+560,4.0,Cold,Central,Organic,Deprioritize
+978,4.0,Cold,Central,Organic,Deprioritize
+831,3.0,Cold,Central,Social,Deprioritize
+239,3.0,Cold,North,Webinar,Deprioritize
+1029,2.0,Cold,Central,Paid Ads,Deprioritize

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Lead Scoring &amp; Forecasting</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            margin: 0; background: #f3f4f6; color: #111827; padding: 24px;
+        }
+        .container { max-width: 1200px; margin: 0 auto; }
+        header { margin-bottom: 24px; }
+        header h1 { margin: 0 0 4px 0; font-size: 30px; color: #111827; }
+        header p  { margin: 0; color: #6b7280; }
+
+        .card {
+            background: #ffffff; border-radius: 12px; padding: 22px 24px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08); margin-bottom: 20px;
+        }
+        .card h2 { margin: 0 0 16px 0; font-size: 20px; color: #1f2937; }
+        .card h3 { margin: 0 0 10px 0; font-size: 16px; color: #374151; }
+
+        .alert {
+            background: #fef3c7; color: #92400e; border: 1px solid #fcd34d;
+            border-radius: 8px; padding: 12px 16px; margin-bottom: 20px;
+        }
+        .alert-error { background: #fee2e2; color: #991b1b; border-color: #fca5a5; }
+
+        /* KPI strip */
+        .kpis {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 14px; margin-bottom: 20px;
+        }
+        .kpi {
+            background: #ffffff; border-radius: 12px; padding: 16px 18px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+            border-left: 4px solid #2563eb;
+        }
+        .kpi .label { font-size: 12px; color: #6b7280; text-transform: uppercase; letter-spacing: 0.5px; }
+        .kpi .value { font-size: 24px; font-weight: 700; color: #111827; margin-top: 4px; }
+
+        /* Form grid */
+        .grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 12px;
+        }
+        label {
+            display: block; font-size: 12px; font-weight: 600; color: #374151;
+            margin-bottom: 4px; text-transform: uppercase; letter-spacing: 0.3px;
+        }
+        input, select {
+            width: 100%; padding: 8px 10px; border: 1px solid #d1d5db;
+            border-radius: 6px; font-size: 14px; background: #ffffff;
+        }
+        input:focus, select:focus {
+            outline: none; border-color: #2563eb;
+            box-shadow: 0 0 0 3px rgba(37,99,235,0.15);
+        }
+        button {
+            margin-top: 18px; background: #2563eb; color: #ffffff; border: none;
+            padding: 12px 28px; font-size: 15px; font-weight: 600;
+            border-radius: 8px; cursor: pointer;
+        }
+        button:hover { background: #1d4ed8; }
+
+        /* Prediction result */
+        .result { text-align: center; padding: 22px; }
+        .score { font-size: 64px; font-weight: 800; line-height: 1; margin: 6px 0; color: #111827; }
+        .badge {
+            display: inline-block; padding: 6px 18px; border-radius: 999px;
+            color: #ffffff; font-weight: 700; font-size: 14px; letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        .badge-hot  { background: #16a34a; }
+        .badge-warm { background: #f59e0b; }
+        .badge-cold { background: #6b7280; }
+        .reco { margin-top: 12px; font-size: 16px; color: #374151; }
+
+        /* Two-column layout for form vs prediction */
+        .two-col {
+            display: grid; grid-template-columns: 2fr 1fr; gap: 20px;
+        }
+        @media (max-width: 880px) { .two-col { grid-template-columns: 1fr; } }
+
+        /* Tables */
+        table { width: 100%; border-collapse: collapse; font-size: 14px; }
+        th, td { padding: 8px 10px; text-align: left; border-bottom: 1px solid #e5e7eb; }
+        th { background: #f9fafb; font-weight: 600; color: #374151; font-size: 12px; text-transform: uppercase; letter-spacing: 0.3px; }
+        tbody tr:hover { background: #f9fafb; }
+        .score-cell { font-weight: 700; }
+        .bucket-tag {
+            display: inline-block; padding: 2px 10px; border-radius: 999px;
+            font-size: 11px; font-weight: 700; color: #ffffff; text-transform: uppercase;
+        }
+        .bucket-Hot  { background: #16a34a; }
+        .bucket-Warm { background: #f59e0b; }
+        .bucket-Cold { background: #6b7280; }
+
+        .two-tables {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 20px;
+        }
+        @media (max-width: 880px) { .two-tables { grid-template-columns: 1fr; } }
+
+        /* File list */
+        .file-list { list-style: none; padding: 0; margin: 0; }
+        .file-list li {
+            padding: 8px 0; border-bottom: 1px solid #e5e7eb;
+            display: flex; justify-content: space-between;
+        }
+        .file-list li:last-child { border-bottom: none; }
+        .file-list a { color: #2563eb; text-decoration: none; }
+        .file-list a:hover { text-decoration: underline; }
+        .muted { color: #9ca3af; font-size: 13px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <header>
+        <h1>AI Lead Scoring &amp; Forecasting System</h1>
+        <p>Backend ML model + sales pipeline + revenue forecast — all on one page.</p>
+    </header>
+
+    {% if model_error %}
+    <div class="alert alert-error"><strong>Model not loaded.</strong> {{ model_error }}</div>
+    {% endif %}
+
+    {# ------------------ KPI strip ------------------ #}
+    {% if kpis %}
+    <div class="kpis">
+        {% for k in kpis %}
+        <div class="kpi">
+            <div class="label">{{ k.label }}</div>
+            <div class="value">{{ k.value }}</div>
+        </div>
+        {% endfor %}
+    </div>
+    {% endif %}
+
+    {# ------------------ Score form + result ------------------ #}
+    <div class="two-col">
+        <div class="card">
+            <h2>Score a Lead</h2>
+            <form action="/" method="post">
+                <div class="grid">
+
+                    <div><label>Age</label><input type="number" name="age" min="18" max="100"
+                         value="{{ (submitted.age if submitted else defaults.age) }}" required></div>
+
+                    <div><label>Income (USD)</label><input type="number" name="income" min="0"
+                         value="{{ (submitted.income if submitted else defaults.income) }}" required></div>
+
+                    <div><label>Industry</label><select name="industry">
+                        {% for opt in options.industries %}
+                        <option value="{{ opt }}" {% if (submitted.industry if submitted else defaults.industry) == opt %}selected{% endif %}>{{ opt }}</option>
+                        {% endfor %}</select></div>
+
+                    <div><label>Company Size</label><select name="company_size">
+                        {% for opt in options.company_sizes %}
+                        <option value="{{ opt }}" {% if (submitted.company_size if submitted else defaults.company_size) == opt %}selected{% endif %}>{{ opt }}</option>
+                        {% endfor %}</select></div>
+
+                    <div><label>Job Title</label><select name="job_title">
+                        {% for opt in options.job_titles %}
+                        <option value="{{ opt }}" {% if (submitted.job_title if submitted else defaults.job_title) == opt %}selected{% endif %}>{{ opt }}</option>
+                        {% endfor %}</select></div>
+
+                    <div><label>Country</label><select name="country">
+                        {% for opt in options.countries %}
+                        <option value="{{ opt }}" {% if (submitted.country if submitted else defaults.country) == opt %}selected{% endif %}>{{ opt }}</option>
+                        {% endfor %}</select></div>
+
+                    <div><label>Region</label><select name="region">
+                        {% for opt in options.regions %}
+                        <option value="{{ opt }}" {% if (submitted.region if submitted else defaults.region) == opt %}selected{% endif %}>{{ opt }}</option>
+                        {% endfor %}</select></div>
+
+                    <div><label>Lead Source</label><select name="lead_source">
+                        {% for opt in options.lead_sources %}
+                        <option value="{{ opt }}" {% if (submitted.lead_source if submitted else defaults.lead_source) == opt %}selected{% endif %}>{{ opt }}</option>
+                        {% endfor %}</select></div>
+
+                    <div><label>Website Visits</label><input type="number" name="website_visits" min="0"
+                         value="{{ (submitted.website_visits if submitted else defaults.website_visits) }}" required></div>
+
+                    <div><label>Page Views</label><input type="number" name="page_views" min="0"
+                         value="{{ (submitted.page_views if submitted else defaults.page_views) }}" required></div>
+
+                    <div><label>Time on Site (min)</label><input type="number" step="0.1" name="time_on_site_minutes" min="0"
+                         value="{{ (submitted.time_on_site_minutes if submitted else defaults.time_on_site_minutes) }}" required></div>
+
+                    <div><label>Email Opens</label><input type="number" name="email_opens" min="0"
+                         value="{{ (submitted.email_opens if submitted else defaults.email_opens) }}" required></div>
+
+                    <div><label>Email Clicks</label><input type="number" name="email_clicks" min="0"
+                         value="{{ (submitted.email_clicks if submitted else defaults.email_clicks) }}" required></div>
+
+                    <div><label>Downloads</label><input type="number" name="downloads" min="0"
+                         value="{{ (submitted.downloads if submitted else defaults.downloads) }}" required></div>
+
+                    <div><label>Demo Requested</label><select name="demo_requested">
+                        <option value="0" {% if (submitted.demo_requested if submitted else defaults.demo_requested)|string == "0" %}selected{% endif %}>No</option>
+                        <option value="1" {% if (submitted.demo_requested if submitted else defaults.demo_requested)|string == "1" %}selected{% endif %}>Yes</option>
+                    </select></div>
+
+                    <div><label>Days Since Last Visit</label><input type="number" name="days_since_last_visit" min="0"
+                         value="{{ (submitted.days_since_last_visit if submitted else defaults.days_since_last_visit) }}" required></div>
+
+                    <div><label>Previous Purchases</label><input type="number" name="previous_purchases" min="0"
+                         value="{{ (submitted.previous_purchases if submitted else defaults.previous_purchases) }}" required></div>
+
+                    <div><label>Total Spend (USD)</label><input type="number" name="total_spend_history" min="0"
+                         value="{{ (submitted.total_spend_history if submitted else defaults.total_spend_history) }}" required></div>
+
+                    <div><label>Days in Pipeline</label><input type="number" name="days_in_pipeline" min="0"
+                         value="{{ (submitted.days_in_pipeline if submitted else defaults.days_in_pipeline) }}" required></div>
+
+                </div>
+                <button type="submit">Score This Lead</button>
+            </form>
+        </div>
+
+        <div class="card result">
+            {% if prediction and prediction.error %}
+                <div class="alert alert-error"><strong>Error:</strong> {{ prediction.error }}</div>
+            {% elif prediction %}
+                <div class="muted">Lead Score</div>
+                <div class="score">{{ prediction.score }}</div>
+                <div><span class="badge badge-{{ prediction.bucket|lower }}">{{ prediction.bucket }}</span></div>
+                <div class="reco">Recommendation:<br><strong>{{ prediction.recommendation }}</strong></div>
+            {% else %}
+                <div class="muted" style="padding-top: 40px;">
+                    <p style="font-size: 15px;">Fill the form on the left and click<br><strong>Score This Lead</strong>.</p>
+                    <p style="font-size: 12px;">Score ranges:<br>
+                       <span class="bucket-tag bucket-Hot">Hot</span> 70-100 &nbsp;
+                       <span class="bucket-tag bucket-Warm">Warm</span> 40-69 &nbsp;
+                       <span class="bucket-tag bucket-Cold">Cold</span> 0-39
+                    </p>
+                </div>
+            {% endif %}
+        </div>
+    </div>
+
+    {# ------------------ Top leads + forecast preview ------------------ #}
+    <div class="two-tables">
+        <div class="card">
+            <h2>Top 10 Leads</h2>
+            {% if top_leads %}
+            <table>
+                <thead>
+                <tr><th>ID</th><th>Score</th><th>Bucket</th><th>Source</th><th>Region</th></tr>
+                </thead>
+                <tbody>
+                {% for r in top_leads %}
+                <tr>
+                    <td>{{ r.lead_id }}</td>
+                    <td class="score-cell">{{ r.score }}</td>
+                    <td><span class="bucket-tag bucket-{{ r.bucket }}">{{ r.bucket }}</span></td>
+                    <td>{{ r.lead_source }}</td>
+                    <td>{{ r.region }}</td>
+                </tr>
+                {% endfor %}
+                </tbody>
+            </table>
+            {% else %}
+            <p class="muted">scored_leads.csv not found. Run <code>python score_leads.py</code>.</p>
+            {% endif %}
+        </div>
+
+        <div class="card">
+            <h2>Next 6 Months Forecast</h2>
+            {% if forecast_rows %}
+            <table>
+                <thead>
+                <tr><th>Month</th><th>Revenue</th></tr>
+                </thead>
+                <tbody>
+                {% for r in forecast_rows %}
+                <tr>
+                    <td>{{ r.month if r.month else r.date }}</td>
+                    <td>${{ "{:,.0f}".format(r.revenue) }}</td>
+                </tr>
+                {% endfor %}
+                </tbody>
+            </table>
+            {% else %}
+            <p class="muted">monthly_forecast.csv not found. Run <code>python forecasting.py</code>.</p>
+            {% endif %}
+        </div>
+    </div>
+
+    {# ------------------ Downloads ------------------ #}
+    <div class="card">
+        <h2>Generated Artifacts</h2>
+        {% if not outputs_exists %}
+            <p class="muted">The <code>outputs/</code> folder doesn't exist yet. Run the pipeline scripts.</p>
+        {% elif files|length == 0 %}
+            <p class="muted">No files in <code>outputs/</code> yet.</p>
+        {% else %}
+            <ul class="file-list">
+                {% for f in files %}
+                <li>
+                    <a href="/outputs/{{ f.name }}" target="_blank">{{ f.name }}</a>
+                    <span class="muted">{{ f.size_kb }} KB</span>
+                </li>
+                {% endfor %}
+            </ul>
+        {% endif %}
+    </div>
+
+</div>
+</body>
+</html>

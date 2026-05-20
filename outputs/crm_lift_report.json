@@ -1,0 +1,25 @@
+{
+  "capacity_fraction": 0.3,
+  "n_leads": 1500,
+  "strategy_a_rule_based": {
+    "called_n": 450,
+    "captured_converters": 175,
+    "total_converters": 419,
+    "recall": 0.41766109785202865,
+    "precision_conversion_rate": 0.3888888888888889
+  },
+  "strategy_b_ml_scored": {
+    "called_n": 450,
+    "captured_converters": 226,
+    "total_converters": 419,
+    "recall": 0.5393794749403341,
+    "precision_conversion_rate": 0.5022222222222222
+  },
+  "conversion_rate_lift_pct": 29.142857142857142,
+  "recall_lift_pct": 29.14285714285714,
+  "bucket_counts": {
+    "Cold": 1173,
+    "Warm": 284,
+    "Hot": 43
+  }
+}

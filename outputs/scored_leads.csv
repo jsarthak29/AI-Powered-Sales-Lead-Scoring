@@ -1,0 +1,1501 @@
+lead_id,created_date,age,income,industry,company_size,job_title,country,region,lead_source,website_visits,page_views,time_on_site_minutes,email_opens,email_clicks,downloads,demo_requested,days_since_last_visit,previous_purchases,total_spend_history,days_in_pipeline,converted,score,bucket
+1,2026-02-13,25,144190,Education,51-200,Owner,Germany,North,Webinar,4,8,13.4,6,2,1,0,68,0,0,96,0,10,Cold
+2,2026-05-05,55,83578,Manufacturing,201-1000,Analyst,India,East,Webinar,5,10,1.3,2,1,1,1,86,0,0,15,0,24,Cold
+3,2026-02-05,50,76529,Agriculture,11-50,Engineer,UAE,West,Organic,10,40,1.0,2,1,1,0,35,1,45508,104,0,16,Cold
+4,2025-11-26,40,97560,Agriculture,51-200,VP,Germany,North,Organic,8,8,12.4,5,0,1,1,29,2,85982,175,0,50,Warm
+5,2026-04-23,40,159429,Manufacturing,1000+,Engineer,Singapore,South,Cold Email,5,5,9.5,4,0,2,0,79,0,0,27,0,18,Cold
+6,2026-02-20,58,79558,Healthcare,51-200,VP,UAE,South,Webinar,10,20,1.4,2,0,2,1,13,0,0,89,1,65,Warm
+7,2025-12-09,25,230689,Manufacturing,1000+,Manager,Singapore,North,Webinar,8,40,1.7,2,0,1,1,35,1,6695,162,0,75,Hot
+8,2026-03-17,51,132969,Healthcare,201-1000,Engineer,Germany,Central,Paid Ads,6,12,19.0,6,0,0,0,85,1,31016,64,0,10,Cold
+9,2026-02-03,30,219236,Manufacturing,1-10,CXO,India,East,Webinar,4,4,10.7,2,0,0,0,79,0,0,106,0,13,Cold
+10,2025-12-31,26,178733,Education,11-50,VP,India,West,Organic,7,21,2.7,1,0,0,0,72,1,28656,140,0,22,Cold
+11,2025-12-29,44,100004,Healthcare,51-200,Director,Germany,East,Paid Ads,8,32,14.2,2,0,1,0,79,0,0,142,0,10,Cold
+12,2026-01-19,63,76356,Finance,1000+,Director,UK,Central,Webinar,9,27,1.4,3,0,1,1,21,2,16922,121,0,71,Hot
+13,2026-05-08,53,192387,SaaS,11-50,VP,Singapore,Central,Cold Email,7,7,0.9,8,2,0,0,5,0,0,12,0,42,Warm
+14,2026-05-12,54,99415,Education,1-10,Manager,UK,West,Cold Email,4,20,3.7,5,1,2,0,77,1,20645,8,0,10,Cold
+15,2026-01-04,52,80545,Finance,51-200,Manager,Australia,South,Social,3,15,11.8,0,0,1,0,44,0,0,136,0,12,Cold
+16,2025-11-29,55,234336,Finance,1-10,Manager,USA,East,Trade Show,4,20,7.9,7,0,1,0,22,0,0,172,0,19,Cold
+17,2026-04-02,44,133591,Finance,201-1000,Analyst,UK,Central,Referral,7,35,10.5,3,1,0,0,42,1,32652,48,0,28,Cold
+18,2026-02-09,27,35928,Retail,51-200,Owner,Singapore,East,Trade Show,3,6,9.7,6,2,0,0,74,1,10649,100,0,10,Cold
+19,2026-05-07,58,136322,Manufacturing,51-200,Manager,India,East,Organic,7,21,15.6,4,0,0,1,44,1,20612,13,1,39,Cold
+20,2026-04-16,41,128673,Education,201-1000,Manager,UK,North,Social,5,25,8.8,2,0,2,0,56,0,0,34,0,15,Cold
+21,2026-02-22,43,219392,Healthcare,51-200,Manager,Singapore,Central,Referral,3,9,7.0,2,0,2,0,46,1,13509,87,0,39,Cold
+22,2026-05-17,37,185100,SaaS,51-200,Owner,UAE,West,Trade Show,11,55,2.7,4,0,0,0,43,2,16538,3,0,32,Cold
+23,2026-02-03,29,68055,Healthcare,201-1000,VP,Singapore,South,Social,12,48,9.2,3,1,0,1,85,2,83950,106,0,60,Warm
+24,2026-02-10,61,58852,Retail,201-1000,Director,Germany,East,Cold Email,5,25,1.7,4,1,1,0,83,0,0,99,0,11,Cold
+25,2026-05-03,55,160808,Healthcare,201-1000,Director,Australia,East,Social,9,9,4.5,5,2,0,0,38,1,27452,17,1,43,Warm
+26,2026-02-02,49,35659,Manufacturing,1-10,Analyst,Australia,North,Organic,11,44,7.1,4,1,0,1,72,1,18555,107,0,16,Cold
+27,2026-02-27,39,96778,SaaS,51-200,Director,Australia,Central,Paid Ads,7,35,4.6,4,2,0,0,65,1,44205,82,1,17,Cold
+28,2026-05-02,57,56096,Education,11-50,Manager,India,Central,Cold Email,5,5,13.0,2,0,0,0,11,0,0,18,0,14,Cold
+29,2026-04-10,45,29626,Retail,201-1000,Engineer,UAE,Central,Webinar,7,28,17.0,5,1,2,0,76,1,5036,40,0,9,Cold
+30,2026-02-11,41,231735,Agriculture,51-200,Analyst,India,South,Organic,4,4,17.8,5,0,0,0,63,0,0,98,0,9,Cold
+31,2025-12-25,41,45209,Education,11-50,Director,USA,South,Trade Show,9,45,18.4,6,2,0,0,77,1,26280,146,0,7,Cold
+32,2026-03-03,31,27083,Retail,1-10,Engineer,UK,North,Organic,1,5,10.6,4,1,0,0,71,0,0,78,0,5,Cold
+33,2026-01-26,25,234900,Finance,11-50,Engineer,UAE,West,Social,9,9,16.8,3,0,3,0,84,2,41352,114,1,22,Cold
+34,2026-03-02,45,67372,SaaS,51-200,VP,Germany,South,Paid Ads,8,24,10.7,3,1,2,0,48,2,51590,79,0,23,Cold
+35,2025-12-16,60,208725,SaaS,11-50,Manager,Australia,Central,Webinar,3,6,21.5,3,0,3,0,5,1,30819,155,1,30,Cold
+36,2025-11-26,24,32038,Agriculture,1-10,Director,UK,Central,Trade Show,4,20,3.4,6,1,0,1,24,2,96320,175,0,38,Cold
+37,2026-03-05,58,59550,Education,201-1000,Manager,UAE,North,Webinar,5,10,7.4,5,0,1,0,13,0,0,76,0,19,Cold
+38,2026-03-28,57,49891,Retail,201-1000,CXO,Singapore,Central,Trade Show,6,24,6.4,8,1,1,1,21,0,0,53,0,54,Warm
+39,2026-02-05,33,183909,Retail,1-10,Director,Australia,North,Cold Email,3,3,9.9,5,1,0,0,51,0,0,104,0,16,Cold
+40,2025-12-12,49,164533,Retail,11-50,CXO,USA,East,Social,7,14,8.7,7,3,1,1,87,3,15810,159,1,49,Warm
+41,2026-02-01,29,131987,Healthcare,1000+,CXO,Singapore,East,Webinar,8,40,3.2,5,1,0,0,68,0,0,108,1,41,Warm
+42,2026-03-19,54,79368,Healthcare,51-200,Owner,India,Central,Social,5,10,11.3,6,3,2,0,39,1,39975,62,0,17,Cold
+43,2026-01-01,52,44993,Healthcare,51-200,Director,Germany,West,Webinar,3,12,15.9,4,2,0,0,44,0,0,139,0,15,Cold
+44,2026-04-17,37,153072,Finance,11-50,Owner,UK,Central,Social,6,30,8.7,2,0,1,0,46,0,0,33,0,11,Cold
+45,2026-04-01,24,76910,Retail,11-50,Director,Australia,East,Trade Show,7,35,4.0,1,0,2,1,36,2,91224,49,1,67,Warm
+46,2026-04-22,63,157793,Agriculture,1-10,CXO,Singapore,Central,Organic,10,10,6.0,6,1,0,0,53,2,34824,28,0,19,Cold
+47,2025-12-07,41,179680,Education,51-200,CXO,Australia,Central,Cold Email,7,14,9.0,6,3,0,0,84,0,0,164,0,16,Cold
+48,2025-12-02,60,216122,Education,1-10,Engineer,Singapore,Central,Social,3,12,3.6,4,1,0,0,9,0,0,169,0,29,Cold
+49,2025-11-29,51,136146,Retail,1-10,VP,UK,East,Organic,4,20,3.9,5,0,3,0,32,0,0,172,0,19,Cold
+50,2026-05-15,55,26066,Manufacturing,51-200,Engineer,Singapore,South,Trade Show,4,20,23.9,5,0,2,0,7,1,48538,5,0,18,Cold
+51,2025-12-10,54,88150,Education,1000+,Director,India,Central,Organic,10,40,2.0,2,0,1,0,76,0,0,161,0,17,Cold
+52,2026-04-10,30,217008,Retail,201-1000,VP,Germany,West,Social,3,3,8.2,2,0,1,0,17,0,0,40,0,46,Warm
+53,2025-11-30,37,144981,Education,11-50,VP,India,Central,Trade Show,7,28,23.3,2,0,1,0,58,1,12658,171,0,12,Cold
+54,2026-03-20,42,164301,Healthcare,11-50,CXO,Singapore,East,Paid Ads,5,10,4.1,4,2,2,0,5,0,0,61,1,42,Warm
+55,2026-03-26,43,128010,Education,11-50,CXO,Australia,Central,Trade Show,6,30,12.8,3,0,3,0,42,3,104922,55,0,36,Cold
+56,2026-01-22,23,61617,Finance,11-50,Analyst,UAE,West,Organic,13,39,4.1,9,3,0,1,80,2,35174,118,1,33,Cold
+57,2025-12-29,45,226758,Education,51-200,Engineer,Singapore,West,Webinar,9,9,11.7,6,2,0,0,85,0,0,142,0,22,Cold
+58,2026-03-13,28,198910,Retail,11-50,Engineer,USA,North,Social,5,25,4.1,3,0,0,0,13,0,0,68,1,32,Cold
+59,2025-12-23,53,248916,Healthcare,51-200,Analyst,Australia,East,Paid Ads,7,35,19.3,3,0,2,1,59,0,0,148,1,44,Warm
+60,2026-05-16,51,217485,Retail,201-1000,Owner,Germany,West,Paid Ads,3,9,3.3,4,0,1,1,20,0,0,4,1,57,Warm
+61,2025-12-10,61,90504,Retail,1000+,CXO,UAE,West,Referral,8,40,4.8,2,1,0,0,65,1,26874,161,1,40,Warm
+62,2026-02-16,54,82209,Healthcare,1-10,Analyst,Singapore,Central,Referral,5,5,12.9,2,0,2,0,48,1,45550,93,1,20,Cold
+63,2026-02-12,37,80906,Healthcare,11-50,VP,UAE,South,Organic,5,10,7.0,5,1,0,1,71,1,35611,97,1,34,Cold
+64,2025-12-12,63,231728,SaaS,1-10,Engineer,UK,South,Webinar,9,9,10.4,5,2,1,0,80,0,0,159,0,14,Cold
+65,2026-05-10,39,150310,Manufacturing,11-50,Manager,UAE,Central,Paid Ads,4,8,13.9,3,0,2,0,31,0,0,10,0,9,Cold
+66,2025-12-12,36,127252,Finance,11-50,Owner,UAE,Central,Organic,2,4,4.6,4,0,1,0,4,1,7254,159,0,17,Cold
+67,2026-04-13,60,242858,Education,1-10,Director,Australia,North,Paid Ads,5,15,6.3,5,0,1,0,28,0,0,37,0,20,Cold
+68,2025-11-23,37,160770,Manufacturing,201-1000,Manager,Germany,South,Organic,9,18,7.4,4,1,1,1,19,0,0,178,0,50,Warm
+69,2026-01-11,25,229622,Retail,11-50,Director,Germany,Central,Social,11,33,18.1,2,0,1,0,11,1,45678,129,1,47,Warm
+70,2026-03-19,42,246546,SaaS,1000+,VP,Germany,North,Social,4,8,8.4,5,1,0,0,64,1,12510,62,0,38,Cold
+71,2026-05-08,56,42875,Healthcare,1-10,CXO,India,West,Referral,5,10,3.6,4,0,2,1,81,0,0,12,1,32,Cold
+72,2026-04-28,30,106345,Finance,1-10,Owner,India,North,Social,6,30,2.5,5,2,0,0,46,1,10069,22,0,12,Cold
+73,2026-04-28,41,190181,Retail,11-50,Manager,India,North,Webinar,8,24,5.3,4,1,1,0,47,0,0,22,0,22,Cold
+74,2026-05-07,27,207960,Education,1-10,Owner,UAE,West,Social,5,5,4.6,4,0,1,0,53,2,33432,13,1,24,Cold
+75,2026-01-29,51,58409,Manufacturing,11-50,VP,UK,West,Paid Ads,5,10,14.9,8,1,1,0,80,1,24254,111,0,5,Cold
+76,2025-12-15,42,96639,Education,1000+,Analyst,Australia,East,Paid Ads,10,50,13.1,10,3,0,0,1,0,0,156,0,34,Cold
+77,2025-12-27,36,148338,SaaS,11-50,Owner,UAE,Central,Trade Show,4,4,4.9,7,1,1,0,47,0,0,144,0,10,Cold
+78,2026-01-06,31,204823,Education,1-10,Director,India,South,Paid Ads,5,25,5.9,3,0,1,1,78,0,0,134,0,27,Cold
+79,2025-11-25,46,50417,Retail,51-200,CXO,India,East,Trade Show,5,10,2.5,2,0,1,0,14,0,0,176,0,29,Cold
+80,2026-01-27,50,160165,Finance,11-50,CXO,UK,West,Referral,8,32,10.3,1,0,0,1,52,4,161332,113,1,84,Hot
+81,2026-05-02,62,91699,Finance,51-200,Analyst,Australia,West,Referral,9,27,4.8,1,0,0,0,0,0,0,18,0,38,Cold
+82,2026-02-20,40,73680,Education,11-50,Manager,India,South,Webinar,4,16,5.1,4,0,0,1,75,0,0,89,0,21,Cold
+83,2026-01-04,28,140964,Retail,201-1000,CXO,USA,West,Trade Show,4,16,7.0,3,0,1,0,58,1,47603,136,0,32,Cold
+84,2026-02-27,57,118155,Retail,1-10,Director,India,East,Organic,6,6,12.6,2,0,0,0,86,0,0,82,0,8,Cold
+85,2026-03-26,49,168035,Healthcare,11-50,Analyst,UK,East,Trade Show,7,14,7.0,4,1,0,0,26,1,36130,55,0,33,Cold
+86,2026-02-20,52,96468,Healthcare,51-200,Analyst,Australia,Central,Trade Show,9,27,2.7,8,1,1,0,65,1,27077,89,1,16,Cold
+87,2025-12-31,26,210237,Retail,201-1000,Engineer,UAE,South,Trade Show,5,10,7.4,5,1,0,1,69,1,40763,140,1,54,Warm
+88,2026-03-15,35,42574,Retail,11-50,Manager,Germany,West,Social,5,10,0.9,5,0,1,1,2,0,0,66,1,52,Warm
+89,2026-03-17,55,218922,Retail,51-200,Analyst,USA,Central,Trade Show,2,10,8.0,2,0,1,0,68,0,0,64,0,14,Cold
+90,2026-02-24,57,31712,Finance,1-10,VP,UK,West,Webinar,2,4,6.1,3,1,1,0,64,1,32462,85,0,10,Cold
+91,2026-03-05,40,190576,Healthcare,1-10,Analyst,Germany,Central,Webinar,9,9,4.6,1,0,2,0,55,0,0,76,0,20,Cold
+92,2026-04-12,56,102957,Healthcare,1-10,CXO,USA,East,Referral,4,12,9.1,5,1,1,0,50,0,0,38,0,20,Cold
+93,2026-03-30,58,111250,Education,51-200,VP,UAE,South,Trade Show,7,7,8.1,5,0,0,1,72,0,0,51,0,30,Cold
+94,2026-04-28,38,29282,Retail,11-50,CXO,Australia,Central,Referral,4,4,8.3,5,0,2,0,9,0,0,22,0,26,Cold
+95,2026-01-05,60,182972,Agriculture,51-200,VP,USA,West,Cold Email,6,30,2.4,3,1,0,1,35,1,29987,135,0,55,Warm
+96,2026-04-12,34,62234,Education,1-10,Engineer,USA,South,Organic,5,10,12.3,1,0,0,1,24,0,0,38,0,34,Cold
+97,2025-11-25,32,173310,Retail,201-1000,CXO,India,South,Referral,6,6,1.3,4,0,1,0,76,2,32818,176,1,39,Cold
+98,2025-11-27,51,188166,Healthcare,201-1000,Director,Singapore,South,Paid Ads,4,16,3.8,4,1,1,0,15,1,30624,174,1,44,Warm
+99,2026-01-19,49,215178,Retail,1-10,Analyst,Germany,Central,Webinar,6,18,4.3,3,0,1,0,5,0,0,121,0,32,Cold
+100,2025-11-23,28,184320,Retail,1-10,Manager,USA,North,Webinar,8,24,10.1,4,0,0,1,83,0,0,178,0,28,Cold
+101,2025-12-16,57,92837,Healthcare,1-10,Analyst,USA,West,Trade Show,3,9,7.8,5,2,2,0,35,1,8540,155,0,15,Cold
+102,2026-01-05,30,191180,SaaS,201-1000,Analyst,India,East,Webinar,6,6,3.8,3,0,1,0,71,0,0,135,1,22,Cold
+103,2026-03-17,56,210838,SaaS,11-50,Manager,Germany,North,Paid Ads,9,45,4.3,3,0,0,0,20,1,48924,64,1,32,Cold
+104,2025-12-21,22,96359,Finance,51-200,Manager,UAE,West,Webinar,3,3,0.7,4,1,0,0,63,0,0,150,0,14,Cold
+105,2026-03-19,56,52939,Manufacturing,11-50,Analyst,USA,West,Organic,5,15,14.2,2,1,0,0,83,0,0,62,0,4,Cold
+106,2026-05-01,55,225254,Healthcare,201-1000,Director,India,West,Trade Show,5,10,9.8,6,0,1,1,68,0,0,19,1,50,Warm
+107,2026-02-07,55,58286,Agriculture,11-50,VP,Germany,East,Trade Show,10,40,17.3,3,0,0,0,26,1,33046,102,0,13,Cold
+108,2026-04-27,50,158611,Healthcare,51-200,Manager,UAE,South,Paid Ads,7,21,2.8,3,0,1,0,54,0,0,23,0,17,Cold
+109,2026-05-03,42,78163,Agriculture,1000+,Manager,UK,North,Paid Ads,1,2,6.8,4,0,0,0,74,1,34012,17,0,8,Cold
+110,2026-05-03,52,53355,Retail,1-10,Analyst,USA,North,Organic,4,12,9.9,2,0,0,1,76,1,27963,17,1,20,Cold
+111,2025-12-07,33,199693,Finance,201-1000,Analyst,USA,South,Referral,5,10,3.2,8,3,1,0,26,0,0,164,0,34,Cold
+112,2026-05-08,55,57336,Education,1-10,Manager,Singapore,West,Organic,5,5,8.5,6,0,4,0,20,1,42645,12,0,22,Cold
+113,2026-03-10,45,175800,SaaS,11-50,VP,Australia,North,Social,7,35,18.0,3,1,2,0,39,0,0,71,1,20,Cold
+114,2026-01-06,41,180946,Agriculture,201-1000,CXO,Singapore,Central,Organic,3,12,5.2,4,1,0,0,22,2,99604,134,0,44,Warm
+115,2025-12-27,43,38551,Healthcare,51-200,Engineer,Germany,East,Cold Email,7,28,13.2,7,3,1,0,64,0,0,144,0,12,Cold
+116,2026-05-09,46,63912,Finance,51-200,CXO,Singapore,South,Webinar,8,40,1.4,4,0,2,1,53,1,39026,11,0,59,Warm
+117,2025-12-11,23,203731,Manufacturing,11-50,CXO,UK,Central,Paid Ads,7,35,2.6,5,1,0,1,43,1,20421,160,0,48,Warm
+118,2025-12-01,28,139140,Manufacturing,11-50,Owner,India,North,Trade Show,3,9,4.4,0,0,0,0,72,3,121671,170,0,15,Cold
+119,2025-11-27,32,52304,SaaS,11-50,Manager,UK,Central,Organic,6,24,1.4,7,1,1,0,19,0,0,174,0,15,Cold
+120,2026-01-22,26,248149,Agriculture,51-200,Engineer,UAE,South,Social,10,30,8.0,2,0,0,0,75,0,0,118,0,15,Cold
+121,2026-02-17,40,84622,Manufacturing,11-50,Owner,UAE,South,Trade Show,10,20,0.2,1,0,1,0,50,0,0,92,0,8,Cold
+122,2026-04-19,50,25901,Agriculture,11-50,VP,Australia,East,Cold Email,10,40,5.4,3,1,0,0,87,1,39512,31,0,7,Cold
+123,2026-04-27,50,232937,Finance,11-50,Engineer,Australia,Central,Social,5,25,21.9,10,5,0,0,53,0,0,23,1,14,Cold
+124,2025-12-24,42,28730,Manufacturing,11-50,Analyst,USA,South,Referral,3,15,5.8,8,0,0,0,68,0,0,147,0,5,Cold
+125,2025-12-18,58,149505,Finance,11-50,Owner,India,Central,Paid Ads,6,18,10.5,3,1,1,0,17,1,20030,153,0,14,Cold
+126,2025-12-23,46,248444,Agriculture,1-10,VP,USA,South,Paid Ads,6,30,15.5,6,2,0,0,20,1,24072,148,0,18,Cold
+127,2026-01-29,25,155007,Education,201-1000,Manager,Australia,South,Social,5,5,3.2,2,0,0,0,50,0,0,111,0,22,Cold
+128,2026-02-08,54,156543,Agriculture,51-200,Analyst,Singapore,West,Referral,5,5,16.6,5,1,2,0,20,1,30019,101,0,30,Cold
+129,2026-04-15,46,112339,Finance,1-10,Engineer,India,West,Trade Show,9,27,1.0,8,3,1,0,3,1,10576,35,1,30,Cold
+130,2026-05-03,49,53554,Education,51-200,VP,USA,South,Referral,9,18,5.3,6,3,2,0,40,1,29725,17,0,31,Cold
+131,2026-04-14,46,153855,Healthcare,201-1000,Director,Germany,North,Social,9,45,7.9,4,0,0,0,23,0,0,36,1,32,Cold
+132,2026-03-09,45,226892,Finance,11-50,Director,UAE,South,Social,5,5,21.6,3,0,0,0,58,2,63754,72,1,24,Cold
+133,2026-03-27,25,45498,Education,1-10,Owner,Australia,East,Referral,5,15,11.2,3,0,1,1,51,0,0,54,0,28,Cold
+134,2026-02-10,46,223085,SaaS,1-10,Director,Singapore,North,Webinar,6,24,9.7,6,0,0,0,46,0,0,99,1,23,Cold
+135,2025-12-31,56,118385,Manufacturing,1-10,Analyst,USA,North,Trade Show,6,6,2.5,2,0,2,1,74,1,5674,140,1,18,Cold
+136,2026-01-06,35,145645,SaaS,201-1000,Manager,India,Central,Paid Ads,4,4,7.1,2,0,1,0,6,0,0,134,0,26,Cold
+137,2025-12-22,47,62216,Manufacturing,1000+,Manager,UAE,North,Organic,6,18,15.8,1,0,6,0,70,1,20837,149,0,11,Cold
+138,2026-03-27,23,164903,Finance,1-10,CXO,Germany,East,Referral,6,30,0.9,0,0,1,0,43,1,42252,54,0,41,Warm
+139,2025-12-03,36,66029,Finance,51-200,Engineer,Australia,West,Cold Email,7,7,9.5,2,1,0,0,62,3,95502,168,0,29,Cold
+140,2025-12-14,40,86467,Finance,1-10,Engineer,UAE,South,Organic,8,8,8.5,6,1,1,1,73,0,0,157,0,19,Cold
+141,2026-03-18,64,187362,Finance,51-200,CXO,Germany,East,Referral,9,45,2.4,8,2,1,0,27,0,0,63,0,43,Warm
+142,2026-04-05,31,36366,Healthcare,201-1000,Engineer,UK,North,Social,3,12,18.3,2,0,0,0,21,0,0,45,0,17,Cold
+143,2025-12-12,33,125615,Finance,11-50,Director,India,West,Organic,4,16,6.4,4,1,0,0,67,1,34501,159,1,14,Cold
+144,2025-11-22,39,158777,Finance,1-10,CXO,Australia,West,Organic,5,10,15.1,7,1,0,0,57,2,71128,179,0,23,Cold
+145,2026-02-25,64,54706,Education,51-200,Analyst,Singapore,Central,Referral,6,12,10.9,3,0,0,0,16,2,61430,84,1,37,Cold
+146,2026-04-29,58,91319,Finance,1000+,VP,USA,Central,Organic,9,27,16.6,7,3,1,1,24,0,0,21,1,56,Warm
+147,2026-01-31,23,102287,Manufacturing,11-50,VP,UAE,South,Organic,7,14,2.3,6,1,1,0,76,0,0,109,0,8,Cold
+148,2025-12-21,32,174314,Education,1-10,Analyst,UK,North,Paid Ads,6,18,4.4,6,0,2,0,50,1,43509,150,0,15,Cold
+149,2026-02-25,57,244759,Agriculture,1-10,VP,Germany,South,Organic,5,25,9.1,4,1,0,0,82,1,37538,84,0,10,Cold
+150,2026-04-26,24,213155,SaaS,51-200,Engineer,Singapore,North,Trade Show,5,20,9.2,6,1,2,0,63,0,0,24,0,22,Cold
+151,2026-01-08,58,67697,Manufacturing,51-200,Director,Singapore,East,Organic,9,45,10.8,4,0,1,1,18,0,0,132,0,45,Warm
+152,2026-01-04,34,29086,Retail,201-1000,VP,USA,North,Webinar,6,18,12.6,3,0,0,0,18,0,0,136,1,21,Cold
+153,2025-12-14,61,36680,Retail,201-1000,Director,UK,Central,Cold Email,8,32,9.0,5,0,0,1,86,1,13404,157,0,25,Cold
+154,2025-12-16,34,159035,Education,201-1000,Manager,Singapore,West,Cold Email,3,9,0.5,4,1,1,0,66,0,0,155,0,21,Cold
+155,2026-02-23,40,60158,SaaS,201-1000,Analyst,Australia,South,Cold Email,8,32,20.4,4,0,1,0,53,1,23120,86,0,15,Cold
+156,2026-03-24,50,77038,Education,11-50,Director,India,Central,Referral,6,24,11.2,4,0,0,0,60,0,0,57,0,11,Cold
+157,2026-04-20,27,215663,Education,51-200,Engineer,Singapore,West,Social,4,20,5.5,4,1,0,1,37,1,45215,30,1,76,Hot
+158,2026-05-01,45,221624,Agriculture,11-50,Owner,Germany,East,Organic,4,20,19.3,1,0,1,0,28,0,0,19,0,11,Cold
+159,2025-12-22,43,213781,Manufacturing,11-50,CXO,UAE,North,Organic,3,3,8.9,0,0,1,0,74,0,0,149,0,10,Cold
+160,2025-11-22,55,82074,Agriculture,1000+,CXO,India,South,Trade Show,6,24,3.9,5,2,0,0,80,1,36700,179,0,14,Cold
+161,2026-01-24,64,164429,SaaS,51-200,CXO,UAE,East,Organic,4,16,12.5,6,1,0,0,81,1,44377,116,0,18,Cold
+162,2025-11-27,50,162423,Agriculture,1000+,VP,UAE,West,Paid Ads,6,24,5.9,3,0,1,1,70,0,0,174,0,35,Cold
+163,2026-03-25,39,66680,Retail,11-50,Director,UAE,South,Paid Ads,6,6,3.1,4,1,1,1,78,1,33463,56,0,28,Cold
+164,2026-01-04,39,149546,Healthcare,51-200,CXO,Singapore,West,Organic,9,27,3.0,2,0,1,0,46,0,0,136,0,37,Cold
+165,2026-03-09,39,143182,SaaS,11-50,Engineer,Australia,South,Organic,9,45,5.6,3,0,1,0,28,1,34378,72,0,30,Cold
+166,2026-03-11,57,114137,Healthcare,1-10,Director,Singapore,South,Cold Email,6,30,9.5,3,1,0,0,7,0,0,70,0,28,Cold
+167,2026-01-25,35,194124,Education,11-50,VP,Singapore,East,Cold Email,4,8,2.5,4,0,0,0,27,0,0,115,0,34,Cold
+168,2026-04-25,29,177464,Retail,51-200,VP,Australia,North,Organic,4,12,3.4,1,0,1,0,39,0,0,25,0,29,Cold
+169,2026-03-07,36,144847,Education,1-10,Manager,UAE,East,Social,6,30,19.8,5,0,2,0,7,0,0,74,1,21,Cold
+170,2026-03-06,22,188298,Manufacturing,1000+,Director,UAE,South,Organic,7,35,23.5,1,0,1,0,29,0,0,75,0,29,Cold
+171,2026-03-03,26,196699,Manufacturing,1-10,Analyst,Germany,South,Cold Email,6,12,11.0,2,0,3,1,83,3,55317,78,0,38,Cold
+172,2026-01-11,25,152561,Agriculture,1-10,VP,Singapore,West,Trade Show,7,35,12.2,1,0,1,0,23,0,0,129,0,18,Cold
+173,2026-03-31,55,85226,Finance,201-1000,CXO,India,South,Webinar,3,15,19.5,1,0,1,1,35,0,0,50,0,43,Warm
+174,2026-04-22,53,195645,Healthcare,1-10,CXO,Germany,West,Webinar,7,7,5.9,5,2,0,0,57,0,0,28,0,26,Cold
+175,2026-01-30,51,186463,Agriculture,1000+,Owner,UK,West,Organic,13,13,1.2,3,0,1,1,79,1,9575,110,0,43,Warm
+176,2026-05-16,41,246268,Finance,51-200,Analyst,Australia,West,Paid Ads,6,6,21.8,8,1,1,1,82,0,0,4,0,30,Cold
+177,2025-11-24,52,58701,Manufacturing,1-10,Engineer,India,South,Trade Show,4,4,23.1,3,0,1,0,73,3,144654,177,0,10,Cold
+178,2025-12-09,28,119336,Healthcare,51-200,Engineer,UAE,Central,Referral,7,28,37.2,3,0,0,0,13,1,6444,162,0,28,Cold
+179,2026-03-12,60,232951,Retail,51-200,VP,USA,South,Organic,6,12,27.8,4,0,0,0,10,0,0,69,0,33,Cold
+180,2026-01-14,43,140781,Retail,201-1000,Manager,Australia,South,Trade Show,9,36,7.9,5,0,2,1,66,0,0,126,0,38,Cold
+181,2026-02-16,62,237090,Retail,201-1000,Director,Singapore,Central,Cold Email,2,2,6.7,7,2,0,0,79,1,28812,93,1,25,Cold
+182,2026-01-15,28,27805,Retail,51-200,CXO,USA,South,Organic,5,20,11.4,3,1,1,0,55,1,48270,125,1,20,Cold
+183,2026-04-10,43,32913,Education,51-200,Owner,Australia,West,Organic,10,40,1.8,3,0,2,1,82,1,35430,40,1,29,Cold
+184,2025-12-01,51,204106,SaaS,11-50,CXO,Germany,North,Organic,11,55,3.7,7,2,0,0,60,2,43190,170,1,31,Cold
+185,2025-12-13,43,105647,Manufacturing,51-200,VP,Australia,West,Organic,4,8,6.0,6,2,0,0,31,2,65988,158,1,29,Cold
+186,2026-02-15,41,142051,Agriculture,1000+,CXO,Singapore,Central,Cold Email,7,21,14.2,5,2,2,0,76,1,36961,94,1,23,Cold
+187,2025-12-13,29,121302,Education,51-200,Analyst,India,West,Organic,5,15,14.6,2,0,2,0,68,0,0,158,0,12,Cold
+188,2026-03-24,38,116791,Healthcare,51-200,CXO,USA,East,Cold Email,6,12,6.2,9,2,0,0,33,0,0,57,1,31,Cold
+189,2025-12-30,32,236381,SaaS,11-50,Analyst,UK,Central,Paid Ads,4,16,2.0,4,2,2,0,53,0,0,141,0,16,Cold
+190,2025-12-08,34,46166,Education,201-1000,Owner,USA,South,Social,6,18,12.1,2,1,0,0,52,0,0,163,0,9,Cold
+191,2026-01-15,51,198748,SaaS,1000+,Owner,India,South,Trade Show,5,25,1.8,9,5,0,0,8,3,44112,125,0,58,Warm
+192,2025-11-24,49,225172,Manufacturing,1-10,VP,Australia,North,Referral,6,6,4.3,4,1,1,1,24,0,0,177,0,55,Warm
+193,2026-04-11,48,172917,Manufacturing,11-50,Director,Australia,West,Webinar,8,16,7.9,4,1,0,0,20,0,0,39,0,26,Cold
+194,2026-05-16,37,113876,Retail,51-200,Engineer,Germany,West,Organic,11,33,1.6,2,1,0,1,25,0,0,4,1,65,Warm
+195,2026-02-14,63,61003,Education,11-50,CXO,USA,West,Organic,4,12,3.5,5,1,2,0,47,1,13389,95,0,16,Cold
+196,2026-03-21,25,178580,Retail,51-200,CXO,USA,West,Webinar,5,25,13.4,5,0,1,0,46,0,0,60,0,32,Cold
+197,2026-01-25,36,130479,Retail,1-10,VP,Australia,North,Organic,5,20,11.4,1,0,2,0,77,0,0,115,0,9,Cold
+198,2026-03-16,27,58609,Education,11-50,Manager,UK,West,Cold Email,8,8,2.2,6,3,1,0,0,1,47982,65,1,38,Cold
+199,2025-12-15,36,105921,Agriculture,51-200,Analyst,India,West,Referral,6,18,8.6,3,0,2,0,74,0,0,156,0,9,Cold
+200,2026-04-30,63,241348,Retail,51-200,Manager,UK,South,Organic,8,40,1.2,7,0,1,0,22,0,0,20,1,36,Cold
+201,2025-11-28,37,84711,Agriculture,51-200,VP,Germany,East,Webinar,5,25,10.5,1,0,1,0,31,0,0,173,0,15,Cold
+202,2026-04-10,61,65149,Agriculture,51-200,Director,UAE,Central,Webinar,8,40,3.8,7,1,0,0,13,1,16114,40,1,18,Cold
+203,2026-03-22,43,178444,Education,51-200,VP,UK,East,Trade Show,7,21,5.6,0,0,0,1,1,1,30744,59,1,80,Hot
+204,2026-05-15,52,69896,SaaS,201-1000,Manager,Australia,West,Paid Ads,6,6,7.2,3,0,0,0,10,3,33156,5,0,36,Cold
+205,2026-01-18,41,231979,Healthcare,51-200,Owner,UAE,East,Webinar,7,14,2.4,3,0,0,0,20,2,17482,122,1,48,Warm
+206,2026-01-15,33,218271,Manufacturing,51-200,Director,Australia,West,Trade Show,9,45,3.5,8,3,2,1,34,0,0,125,1,58,Warm
+207,2025-12-04,54,246294,Agriculture,51-200,Engineer,UK,West,Paid Ads,7,14,19.9,1,0,0,0,28,0,0,167,0,18,Cold
+208,2026-04-30,63,230331,Education,1-10,Director,UAE,West,Trade Show,6,24,5.3,3,0,3,1,9,1,7819,20,0,67,Warm
+209,2026-02-22,33,79846,Healthcare,11-50,VP,UK,West,Trade Show,6,6,7.5,5,0,2,0,30,1,44446,87,0,28,Cold
+210,2025-12-12,55,72733,Retail,51-200,CXO,UAE,Central,Webinar,3,9,7.6,4,0,1,0,13,1,33946,159,0,32,Cold
+211,2026-05-14,33,102093,Agriculture,201-1000,Manager,Singapore,South,Social,9,45,16.1,1,0,3,1,61,1,38228,6,1,38,Cold
+212,2026-02-04,52,130705,Retail,51-200,Manager,UK,Central,Social,9,18,11.9,1,0,1,0,60,1,32455,105,0,20,Cold
+213,2026-04-08,55,222999,Healthcare,1-10,Director,Australia,West,Paid Ads,9,9,2.5,3,0,2,0,5,0,0,42,1,39,Cold
+214,2026-03-17,41,190036,Agriculture,51-200,Engineer,Australia,East,Social,4,8,17.5,5,2,5,0,58,0,0,64,0,12,Cold
+215,2026-01-04,53,169997,Finance,11-50,Manager,Australia,South,Organic,6,6,22.0,3,1,0,0,81,1,20515,136,0,8,Cold
+216,2025-12-26,33,222632,Retail,51-200,VP,USA,East,Organic,4,16,2.5,5,1,0,0,85,0,0,145,0,19,Cold
+217,2026-05-18,25,170324,SaaS,201-1000,CXO,Singapore,West,Organic,6,6,5.1,4,0,2,0,5,0,0,2,1,56,Warm
+218,2026-01-23,26,110286,Finance,51-200,CXO,India,South,Referral,6,12,6.1,2,1,1,0,82,1,42641,117,0,24,Cold
+219,2026-03-10,41,117925,Agriculture,51-200,VP,India,South,Social,7,21,5.2,1,0,1,0,36,0,0,71,0,16,Cold
+220,2026-01-05,60,141329,Finance,11-50,Analyst,Australia,Central,Cold Email,6,12,10.6,3,1,1,1,78,1,6711,135,0,24,Cold
+221,2025-12-20,27,44973,Manufacturing,11-50,Analyst,USA,East,Cold Email,5,20,5.7,7,1,2,1,18,0,0,151,0,32,Cold
+222,2025-12-13,41,191886,Retail,201-1000,VP,Australia,West,Organic,6,30,4.3,2,0,0,0,62,0,0,158,0,25,Cold
+223,2026-05-01,52,171874,Education,51-200,Engineer,Germany,North,Webinar,7,35,10.9,3,0,2,1,72,1,34829,19,1,46,Warm
+224,2025-12-26,30,189505,Education,51-200,Analyst,UK,North,Referral,7,28,0.8,3,0,2,1,23,0,0,145,1,67,Warm
+225,2025-11-28,53,145137,Manufacturing,11-50,Owner,India,Central,Webinar,5,25,7.9,9,3,1,0,66,0,0,173,0,5,Cold
+226,2025-12-31,35,201166,Education,1-10,CXO,UAE,North,Paid Ads,6,24,9.7,1,0,0,0,16,0,0,140,0,24,Cold
+227,2026-03-13,56,238693,Manufacturing,1-10,Analyst,Singapore,West,Paid Ads,8,8,16.8,8,1,0,0,63,0,0,68,0,10,Cold
+228,2026-01-09,46,153235,Healthcare,1-10,Director,Germany,Central,Social,5,25,7.1,2,0,1,0,85,0,0,131,0,9,Cold
+229,2026-05-07,45,124986,Education,11-50,Manager,Singapore,East,Webinar,9,27,1.3,2,0,1,1,26,0,0,13,1,60,Warm
+230,2026-03-13,29,48538,Education,1000+,Owner,UK,Central,Referral,11,11,7.4,3,1,0,0,86,1,31719,68,0,19,Cold
+231,2025-12-23,41,200202,Education,51-200,VP,Germany,East,Organic,7,28,1.2,8,4,3,0,60,2,50740,148,1,38,Cold
+232,2026-01-23,58,228393,Retail,11-50,Director,UK,Central,Trade Show,9,18,9.0,2,0,2,1,45,1,46614,117,1,61,Warm
+233,2026-04-02,22,182385,Manufacturing,1-10,Manager,UAE,South,Webinar,5,15,14.9,3,1,0,0,29,0,0,48,0,15,Cold
+234,2026-02-07,54,219753,SaaS,11-50,VP,India,East,Referral,8,32,6.4,6,1,0,1,49,0,0,102,0,61,Warm
+235,2026-05-19,43,218769,Manufacturing,201-1000,Analyst,Germany,South,Cold Email,5,5,5.7,3,0,1,1,88,1,48296,1,1,40,Warm
+236,2025-11-28,52,204571,Finance,11-50,Manager,Germany,West,Organic,5,15,11.7,6,0,0,0,0,1,18940,173,0,31,Cold
+237,2026-02-10,50,138148,Healthcare,201-1000,Manager,Germany,North,Webinar,3,3,8.7,5,2,0,0,77,0,0,99,0,12,Cold
+238,2026-02-19,40,47469,Agriculture,201-1000,CXO,Germany,Central,Social,13,13,11.1,4,0,1,0,13,1,36458,90,0,26,Cold
+239,2026-03-21,35,25730,Agriculture,1-10,CXO,UAE,North,Webinar,4,8,27.4,8,4,1,0,78,0,0,60,0,3,Cold
+240,2026-04-10,48,70989,SaaS,51-200,VP,Germany,South,Organic,5,20,4.6,4,1,2,1,49,0,0,40,0,39,Cold
+241,2026-03-22,28,121980,Retail,1000+,Analyst,USA,East,Paid Ads,7,21,9.4,2,0,1,0,80,0,0,59,0,17,Cold
+242,2026-02-27,47,192310,Retail,11-50,Director,USA,North,Organic,8,8,17.8,3,0,0,0,16,1,48071,82,1,35,Cold
+243,2026-03-04,26,127556,Agriculture,1-10,Engineer,UAE,East,Webinar,2,8,17.9,7,2,2,0,4,1,36416,77,1,19,Cold
+244,2026-03-06,49,30206,Finance,1000+,Manager,Australia,Central,Referral,6,18,10.1,7,1,0,0,43,1,8777,75,0,22,Cold
+245,2026-02-18,49,72327,Education,201-1000,Manager,Singapore,Central,Organic,9,9,5.5,5,2,0,0,70,1,15942,91,0,15,Cold
+246,2026-02-25,25,245325,Education,51-200,Analyst,UAE,North,Cold Email,6,18,11.0,3,1,1,0,71,0,0,84,0,18,Cold
+247,2026-03-25,54,247305,Education,51-200,Engineer,Australia,East,Paid Ads,6,12,11.1,2,0,1,0,68,0,0,56,0,18,Cold
+248,2026-02-04,39,109857,SaaS,11-50,Analyst,Australia,East,Referral,6,24,12.5,5,2,2,1,72,0,0,105,0,33,Cold
+249,2026-04-05,55,206121,SaaS,201-1000,CXO,Germany,North,Social,2,10,2.7,5,0,2,0,69,1,34095,45,0,27,Cold
+250,2025-12-01,23,186845,Healthcare,11-50,Owner,India,West,Organic,11,22,21.6,4,2,2,0,77,1,20629,170,0,14,Cold
+251,2026-01-20,29,234535,Healthcare,1-10,CXO,UAE,East,Paid Ads,7,28,17.8,4,0,1,0,15,0,0,120,0,33,Cold
+252,2026-03-30,43,224703,Education,51-200,Director,UAE,West,Referral,11,11,6.5,6,2,0,0,21,2,65574,51,1,68,Warm
+253,2026-01-16,30,166466,Retail,1000+,Manager,USA,South,Webinar,4,12,16.6,6,1,0,0,0,0,0,124,1,45,Warm
+254,2025-11-27,36,113791,Healthcare,201-1000,Analyst,Singapore,South,Paid Ads,4,20,6.2,7,0,2,0,38,0,0,174,1,18,Cold
+255,2026-01-03,50,165998,Retail,11-50,Manager,Australia,West,Social,7,7,19.3,1,0,0,0,23,1,18304,137,0,28,Cold
+256,2025-12-31,28,96804,Retail,1-10,Owner,UK,West,Organic,7,35,7.4,5,1,0,0,56,0,0,140,0,9,Cold
+257,2026-04-10,51,103320,Retail,1000+,Manager,Germany,North,Social,5,5,3.2,9,3,1,1,49,2,17752,40,1,61,Warm
+258,2026-04-17,26,161966,Retail,1000+,Analyst,USA,South,Webinar,4,12,25.0,2,0,1,1,52,1,40000,33,1,63,Warm
+259,2026-02-08,29,153564,Finance,51-200,Engineer,USA,East,Organic,4,4,12.1,1,0,0,0,59,1,39588,101,0,21,Cold
+260,2026-03-30,47,155722,Healthcare,51-200,Director,USA,Central,Organic,8,8,5.9,5,0,0,0,89,3,26715,51,0,21,Cold
+261,2026-04-28,56,111552,Finance,11-50,Director,UK,South,Organic,5,10,20.4,3,1,1,0,9,1,29861,22,0,23,Cold
+262,2025-12-08,29,117056,Finance,11-50,Engineer,USA,South,Referral,2,6,11.0,1,0,2,0,24,1,19768,163,0,25,Cold
+263,2026-03-19,34,27293,Education,1-10,VP,USA,Central,Referral,5,20,5.3,3,0,1,0,37,1,36389,62,1,19,Cold
+264,2025-12-27,61,160399,Agriculture,1-10,Owner,Germany,West,Cold Email,4,8,20.6,1,0,3,0,6,1,31771,144,0,14,Cold
+265,2026-01-09,64,154551,Finance,11-50,VP,UAE,Central,Referral,8,24,12.4,7,1,0,0,73,1,40980,131,0,16,Cold
+266,2026-04-24,46,235460,Manufacturing,201-1000,CXO,UK,West,Trade Show,5,5,8.9,1,0,0,0,34,1,33068,26,0,40,Warm
+267,2026-04-16,41,138462,Education,1-10,Owner,Germany,Central,Referral,6,24,7.0,2,1,0,0,15,1,13995,34,1,25,Cold
+268,2026-02-04,36,130219,Manufacturing,11-50,VP,USA,North,Paid Ads,6,6,3.1,4,1,1,0,46,2,69962,105,0,19,Cold
+269,2026-01-28,48,40228,SaaS,51-200,Manager,UAE,South,Paid Ads,7,35,0.5,7,2,0,0,17,0,0,112,0,16,Cold
+270,2026-03-31,47,69266,Agriculture,11-50,Owner,UAE,South,Referral,6,6,11.6,2,0,2,0,34,0,0,50,0,8,Cold
+271,2026-04-22,34,101058,Retail,1-10,Manager,Australia,North,Trade Show,3,12,2.5,3,1,2,0,58,2,73330,28,1,19,Cold
+272,2026-01-27,22,109871,Healthcare,51-200,Analyst,India,West,Paid Ads,3,6,3.1,8,3,3,0,28,1,23062,113,0,27,Cold
+273,2026-04-07,28,106604,Manufacturing,11-50,CXO,Singapore,West,Paid Ads,3,15,6.1,1,0,0,1,74,2,55816,43,0,41,Warm
+274,2026-04-18,63,113674,Healthcare,51-200,Owner,UK,North,Social,5,10,6.2,9,3,1,0,23,2,22374,32,0,26,Cold
+275,2026-03-13,39,198006,Retail,1000+,Analyst,India,North,Cold Email,1,5,3.5,5,0,1,0,10,1,33661,68,1,53,Warm
+276,2026-03-18,42,54499,Agriculture,1-10,Engineer,UAE,North,Paid Ads,5,25,11.6,4,0,3,0,38,0,0,63,0,4,Cold
+277,2026-03-08,42,99758,SaaS,1000+,Engineer,USA,East,Social,2,6,1.4,4,0,0,0,17,0,0,73,0,38,Cold
+278,2026-03-11,55,61646,Retail,1000+,Owner,USA,East,Paid Ads,6,18,11.4,4,0,0,1,62,1,27961,70,1,37,Cold
+279,2026-02-07,24,94253,Agriculture,201-1000,Director,Australia,South,Paid Ads,6,12,5.5,6,1,1,0,47,3,79593,102,0,21,Cold
+280,2026-02-12,25,179026,Education,51-200,Manager,USA,Central,Webinar,8,24,3.3,5,0,2,1,13,1,22268,97,1,71,Hot
+281,2026-05-13,33,35521,SaaS,51-200,VP,Germany,South,Cold Email,10,30,1.5,4,0,1,0,30,1,34126,7,0,32,Cold
+282,2026-04-07,42,101382,Education,51-200,Analyst,USA,East,Paid Ads,5,5,7.9,2,0,0,0,77,0,0,43,0,9,Cold
+283,2026-02-18,50,30329,Agriculture,51-200,Engineer,India,East,Trade Show,4,8,2.3,7,0,0,0,73,0,0,91,0,5,Cold
+284,2026-01-09,43,239852,SaaS,1-10,CXO,India,South,Paid Ads,7,35,2.0,2,0,2,0,57,0,0,131,0,21,Cold
+285,2026-05-14,40,188633,Healthcare,1000+,VP,India,Central,Trade Show,10,50,17.6,4,1,1,0,81,1,29826,6,0,30,Cold
+286,2025-12-26,62,79809,Finance,51-200,VP,Germany,Central,Organic,10,10,1.8,2,0,0,0,9,1,25337,145,0,31,Cold
+287,2026-05-03,28,69594,SaaS,201-1000,CXO,Germany,North,Webinar,7,28,1.3,4,0,3,0,65,1,45366,17,0,26,Cold
+288,2026-01-25,46,47258,Retail,11-50,VP,India,East,Cold Email,5,10,10.8,5,1,1,0,2,1,43806,115,0,32,Cold
+289,2026-04-10,45,131397,Retail,1-10,Engineer,UK,North,Paid Ads,18,72,8.4,5,1,0,0,53,3,22329,40,0,23,Cold
+290,2025-12-09,42,194538,Retail,51-200,Owner,USA,East,Cold Email,6,24,4.3,1,0,2,0,4,0,0,162,1,37,Cold
+291,2026-01-15,56,156447,Healthcare,51-200,Owner,Germany,West,Cold Email,5,25,2.9,3,0,0,1,30,0,0,125,1,51,Warm
+292,2025-12-29,33,223233,Finance,11-50,CXO,Australia,East,Cold Email,4,16,3.7,7,1,0,0,8,0,0,142,1,40,Warm
+293,2025-12-25,63,102358,Retail,11-50,Engineer,UAE,South,Referral,8,40,4.4,4,1,1,0,22,0,0,146,0,25,Cold
+294,2026-05-12,36,87575,Healthcare,11-50,Director,Australia,South,Trade Show,7,35,9.9,4,1,1,0,57,0,0,8,0,13,Cold
+295,2025-12-19,45,132561,Retail,51-200,Analyst,USA,South,Trade Show,5,20,8.1,3,0,1,0,70,3,120687,152,0,29,Cold
+296,2026-05-04,44,70469,Education,11-50,Director,USA,South,Referral,5,15,5.1,2,0,0,0,84,1,15560,16,0,12,Cold
+297,2026-02-11,58,244520,Retail,1000+,Owner,Singapore,South,Trade Show,5,10,5.0,1,0,0,0,88,1,10981,98,0,26,Cold
+298,2026-01-21,40,66797,Agriculture,1-10,Analyst,UK,West,Social,6,12,11.1,1,0,0,0,11,0,0,119,0,11,Cold
+299,2025-12-09,34,132745,Finance,11-50,VP,Singapore,North,Trade Show,3,6,3.3,3,1,2,0,82,1,42709,162,0,13,Cold
+300,2026-01-10,22,142452,Education,11-50,Manager,Germany,North,Trade Show,6,12,1.5,5,1,1,0,25,0,0,130,0,19,Cold
+301,2026-01-12,37,37835,Manufacturing,51-200,VP,USA,East,Trade Show,5,10,16.3,5,2,1,0,79,0,0,128,0,6,Cold
+302,2025-11-27,57,130393,Retail,11-50,Manager,Singapore,West,Trade Show,7,21,5.1,6,1,0,0,77,1,29156,174,0,15,Cold
+303,2026-05-17,22,127308,Manufacturing,51-200,Engineer,Germany,South,Referral,6,12,23.3,4,0,0,0,82,1,15231,3,0,12,Cold
+304,2026-05-19,60,83373,Retail,1000+,Engineer,Singapore,South,Trade Show,4,8,4.5,3,1,1,0,45,2,86628,1,1,46,Warm
+305,2026-04-15,45,53792,SaaS,11-50,Engineer,Germany,West,Paid Ads,8,32,6.7,6,0,2,0,67,1,31929,35,0,11,Cold
+306,2026-04-07,28,35163,Retail,51-200,CXO,India,South,Referral,5,10,3.1,6,2,0,0,38,0,0,43,1,28,Cold
+307,2026-02-19,34,26930,Retail,1-10,Manager,UAE,West,Social,4,4,8.2,3,0,0,0,7,0,0,90,0,17,Cold
+308,2025-12-22,45,133335,SaaS,11-50,VP,India,North,Paid Ads,6,6,5.1,5,0,1,0,42,0,0,149,0,14,Cold
+309,2026-03-10,35,45214,SaaS,11-50,Analyst,UAE,North,Trade Show,8,32,5.6,4,0,0,0,18,3,37347,71,1,25,Cold
+310,2025-12-11,26,240849,Agriculture,1-10,Director,UK,East,Referral,6,30,7.3,6,1,0,0,9,1,6409,160,0,35,Cold
+311,2026-01-25,50,80068,Finance,51-200,VP,Singapore,South,Paid Ads,7,28,4.6,3,1,2,0,12,0,0,115,0,25,Cold
+312,2026-02-25,50,171816,Healthcare,51-200,CXO,Australia,West,Organic,2,2,8.0,4,0,1,0,19,4,174884,84,1,74,Hot
+313,2025-12-29,27,176534,Agriculture,51-200,Analyst,UK,East,Webinar,11,33,3.7,5,0,0,0,71,3,117336,142,0,33,Cold
+314,2026-02-22,34,136488,Retail,51-200,Engineer,Australia,South,Webinar,5,10,7.7,3,0,0,0,86,0,0,87,0,13,Cold
+315,2026-05-12,32,223812,Healthcare,51-200,VP,India,North,Webinar,8,16,1.2,5,2,2,0,76,0,0,8,0,28,Cold
+316,2025-12-18,50,49905,Education,11-50,Owner,India,North,Organic,2,10,1.8,4,1,0,1,57,0,0,153,0,16,Cold
+317,2026-04-26,53,77657,Manufacturing,1-10,VP,Australia,West,Paid Ads,6,30,3.0,6,2,0,1,79,3,119964,24,1,37,Cold
+318,2026-02-26,53,81798,Healthcare,1-10,VP,UAE,South,Organic,14,56,2.2,5,1,0,0,25,1,39955,83,0,29,Cold
+319,2026-04-22,62,55468,Retail,51-200,CXO,Germany,East,Referral,6,18,2.4,0,0,0,0,81,0,0,28,0,18,Cold
+320,2025-12-30,55,91324,SaaS,1000+,Engineer,USA,Central,Social,4,12,9.5,0,0,1,1,85,0,0,141,1,33,Cold
+321,2026-01-25,35,95354,SaaS,1-10,Manager,UK,Central,Paid Ads,4,20,5.2,7,0,0,0,13,3,80223,115,0,27,Cold
+322,2025-12-01,26,197080,Retail,51-200,VP,UAE,South,Cold Email,5,20,4.6,5,0,0,0,35,0,0,170,0,31,Cold
+323,2025-12-15,48,92865,Education,201-1000,Analyst,Singapore,North,Organic,12,36,8.0,4,2,0,0,25,1,44585,156,1,33,Cold
+324,2026-04-03,61,222259,Manufacturing,201-1000,VP,Australia,West,Webinar,6,6,8.5,7,2,1,0,12,1,8388,47,0,42,Warm
+325,2026-04-04,63,198851,Finance,51-200,Engineer,UK,West,Social,6,30,4.1,5,0,1,0,15,0,0,46,1,34,Cold
+326,2026-03-31,31,227869,Education,51-200,Owner,Germany,South,Referral,4,20,13.6,1,0,0,0,86,1,38687,50,0,19,Cold
+327,2026-04-22,32,48675,Retail,51-200,Manager,USA,East,Paid Ads,1,2,5.5,4,0,0,0,16,1,14600,28,1,21,Cold
+328,2025-12-02,23,246527,Retail,201-1000,Director,India,North,Webinar,6,12,10.1,2,0,0,0,59,2,15758,169,0,37,Cold
+329,2026-05-05,28,163141,Healthcare,1-10,VP,Germany,West,Paid Ads,7,35,3.7,2,0,1,0,78,1,18900,15,0,17,Cold
+330,2026-03-05,45,246032,Agriculture,1000+,Director,UAE,West,Social,10,50,7.8,6,2,0,0,67,1,17471,76,0,31,Cold
+331,2026-03-30,45,104839,Manufacturing,1-10,Manager,India,South,Trade Show,8,24,10.8,2,0,0,0,40,0,0,51,0,9,Cold
+332,2026-05-17,37,239424,Education,201-1000,Director,UK,East,Cold Email,9,18,9.9,3,1,0,0,2,0,0,3,1,55,Warm
+333,2025-12-22,35,157436,Retail,1-10,Director,UAE,South,Cold Email,5,20,9.3,5,0,2,0,37,0,0,149,0,18,Cold
+334,2026-02-19,57,41159,Education,1-10,VP,Singapore,North,Cold Email,6,24,3.6,7,2,0,1,25,1,45113,90,0,49,Warm
+335,2025-12-13,41,117278,SaaS,1-10,Owner,Australia,North,Trade Show,4,20,2.1,6,3,1,0,77,1,8864,158,0,7,Cold
+336,2026-01-29,56,56003,Retail,11-50,VP,UK,Central,Webinar,7,21,1.9,6,1,1,0,85,0,0,111,1,8,Cold
+337,2026-02-20,63,236787,Finance,11-50,Director,UK,East,Social,5,15,4.4,2,0,0,0,20,1,19689,89,0,38,Cold
+338,2026-04-06,35,93504,SaaS,1-10,CXO,Australia,North,Referral,5,5,4.1,3,1,0,0,13,0,0,44,0,32,Cold
+339,2026-02-03,30,75031,Agriculture,11-50,Engineer,UAE,North,Organic,3,12,8.6,4,1,0,0,73,0,0,106,0,4,Cold
+340,2026-01-09,62,149402,Agriculture,11-50,VP,USA,South,Cold Email,6,12,6.5,7,0,2,0,78,0,0,131,0,6,Cold
+341,2026-05-15,49,120661,Finance,201-1000,VP,UAE,Central,Cold Email,10,20,1.9,6,0,1,1,88,0,0,5,0,31,Cold
+342,2026-04-08,34,46820,Healthcare,201-1000,Manager,USA,South,Social,5,20,12.2,2,0,0,0,69,0,0,42,0,10,Cold
+343,2026-03-16,48,208711,SaaS,51-200,Owner,Germany,Central,Referral,6,12,7.5,6,3,1,0,41,1,35054,65,0,33,Cold
+344,2026-04-28,44,215304,Manufacturing,1-10,Owner,UK,East,Referral,4,8,3.3,9,0,2,1,34,0,0,22,1,42,Warm
+345,2026-05-04,60,192166,Finance,11-50,Manager,Australia,West,Webinar,5,25,3.9,3,0,0,0,5,1,22838,16,0,39,Cold
+346,2026-04-05,33,163770,Education,1000+,Director,India,West,Referral,9,45,16.3,5,0,0,0,79,2,50492,45,0,42,Warm
+347,2026-03-19,64,115575,Manufacturing,1-10,Manager,Singapore,North,Trade Show,9,27,2.2,2,0,1,0,89,0,0,62,0,5,Cold
+348,2026-02-13,62,147031,SaaS,11-50,Owner,USA,North,Referral,7,14,16.8,2,0,1,0,83,1,34608,96,0,10,Cold
+349,2025-12-25,29,142224,SaaS,1000+,Analyst,India,Central,Trade Show,7,7,5.1,4,1,1,0,51,1,18279,146,0,31,Cold
+350,2025-12-17,29,62195,Education,1000+,Manager,UAE,Central,Referral,10,40,5.4,2,0,2,0,78,0,0,154,1,18,Cold
+351,2026-03-12,44,43407,Retail,11-50,Director,UAE,North,Paid Ads,8,32,8.1,2,0,0,0,0,1,25992,69,0,23,Cold
+352,2026-02-14,23,81982,Agriculture,51-200,VP,India,West,Social,6,24,1.4,3,0,1,0,36,2,92686,95,0,32,Cold
+353,2026-05-17,34,127225,SaaS,11-50,Manager,India,Central,Webinar,7,28,7.5,4,1,1,0,9,0,0,3,1,27,Cold
+354,2025-12-19,40,61070,Education,201-1000,VP,India,Central,Cold Email,7,21,10.7,4,0,1,0,52,1,45866,152,1,19,Cold
+355,2026-04-07,63,49000,Agriculture,1-10,Engineer,UK,South,Cold Email,5,20,4.3,2,0,4,1,0,1,28704,43,0,40,Warm
+356,2026-05-08,64,216684,Finance,1-10,Engineer,India,Central,Referral,4,16,6.1,1,0,1,0,27,0,0,12,1,25,Cold
+357,2026-02-01,28,109374,SaaS,51-200,Analyst,UAE,West,Social,8,32,23.7,6,1,0,0,37,0,0,108,0,17,Cold
+358,2026-03-14,60,156451,Agriculture,11-50,Analyst,India,Central,Referral,7,28,11.5,3,0,3,0,11,1,46255,67,0,24,Cold
+359,2026-03-07,25,142906,Retail,51-200,Analyst,Singapore,North,Social,5,5,2.8,5,1,3,1,7,0,0,74,0,68,Warm
+360,2026-03-03,54,190404,Finance,11-50,Owner,Australia,West,Webinar,3,12,4.1,2,0,1,0,81,0,0,78,0,9,Cold
+361,2026-01-27,58,191457,Agriculture,201-1000,CXO,Singapore,North,Organic,8,40,5.0,0,0,2,0,24,0,0,113,0,28,Cold
+362,2025-12-27,60,91607,Education,201-1000,VP,Australia,South,Organic,2,6,12.0,1,0,2,0,88,0,0,144,0,7,Cold
+363,2026-02-06,31,215779,SaaS,11-50,Engineer,Australia,North,Social,5,15,2.8,7,0,1,0,33,2,49328,103,0,37,Cold
+364,2026-01-30,60,108531,Education,201-1000,CXO,India,East,Webinar,9,36,9.9,7,3,2,0,5,0,0,110,0,40,Warm
+365,2025-12-26,26,212921,Retail,11-50,Manager,UK,Central,Referral,10,30,10.0,3,1,1,0,9,0,0,145,1,42,Warm
+366,2025-12-30,44,116092,Education,11-50,VP,Singapore,West,Trade Show,6,18,6.4,3,1,1,1,61,0,0,141,0,39,Cold
+367,2026-04-19,42,49973,Manufacturing,1-10,CXO,UK,South,Cold Email,6,30,12.3,1,0,4,1,1,0,0,31,1,44,Warm
+368,2026-03-20,35,196003,Healthcare,201-1000,Analyst,Singapore,East,Cold Email,4,4,3.1,1,0,1,1,85,1,10069,61,0,55,Warm
+369,2026-02-20,22,31786,Healthcare,201-1000,CXO,Singapore,South,Cold Email,12,60,14.0,5,1,1,0,22,0,0,89,1,34,Cold
+370,2025-12-03,55,198779,SaaS,1000+,VP,Australia,West,Paid Ads,7,7,1.1,2,0,2,1,54,1,39028,168,1,73,Hot
+371,2026-01-31,36,34711,Agriculture,201-1000,Analyst,UK,South,Organic,9,18,2.8,6,3,1,0,39,2,29988,109,0,15,Cold
+372,2025-12-25,50,71533,Retail,1000+,Manager,UK,North,Trade Show,3,12,1.1,3,1,2,0,4,1,24909,146,0,40,Warm
+373,2025-12-28,39,160757,Healthcare,11-50,VP,India,East,Organic,7,28,3.2,2,1,0,1,63,0,0,143,1,45,Warm
+374,2025-12-07,38,236846,Finance,1000+,Director,USA,Central,Trade Show,7,35,10.1,2,1,3,1,1,2,53800,164,0,87,Hot
+375,2026-02-16,60,116907,Manufacturing,51-200,Director,USA,East,Organic,8,16,8.3,4,1,1,0,71,0,0,93,0,10,Cold
+376,2026-04-02,26,52147,Finance,11-50,CXO,Germany,South,Paid Ads,6,6,7.4,2,0,1,0,45,2,78566,48,0,22,Cold
+377,2026-03-07,53,77404,Finance,51-200,Director,UK,North,Cold Email,4,8,3.2,6,2,0,0,27,1,39394,74,0,24,Cold
+378,2026-05-18,54,226627,Manufacturing,11-50,VP,Singapore,Central,Cold Email,4,12,6.0,4,0,0,1,84,1,16420,2,0,36,Cold
+379,2026-01-17,38,188515,Agriculture,11-50,Engineer,Singapore,West,Trade Show,5,10,14.1,6,2,2,1,18,0,0,123,1,45,Warm
+380,2026-01-29,33,47589,Healthcare,11-50,Analyst,Singapore,North,Cold Email,8,16,3.3,4,1,0,0,25,1,9371,111,0,24,Cold
+381,2026-04-20,22,111601,Education,1-10,Director,India,North,Organic,12,60,3.4,4,1,1,0,58,1,46452,30,0,20,Cold
+382,2026-02-20,62,84521,Education,11-50,Analyst,Germany,North,Trade Show,2,6,3.6,4,0,0,0,31,1,48098,89,0,15,Cold
+383,2026-01-11,62,65012,Agriculture,201-1000,Owner,Singapore,South,Paid Ads,8,32,7.1,3,1,1,0,43,5,101270,129,0,22,Cold
+384,2025-12-31,32,215457,Agriculture,51-200,Manager,USA,Central,Organic,5,20,9.5,6,3,1,0,71,1,36484,140,0,12,Cold
+385,2026-01-01,23,163985,Education,51-200,Engineer,UK,North,Social,6,18,11.1,7,0,1,1,82,0,0,139,1,30,Cold
+386,2026-05-02,27,65385,Retail,11-50,Manager,Singapore,Central,Paid Ads,4,16,5.0,5,0,1,0,72,1,34346,18,0,10,Cold
+387,2026-03-14,24,171406,Education,11-50,Director,Singapore,North,Webinar,6,30,4.6,3,1,1,0,7,0,0,67,1,39,Cold
+388,2026-02-02,57,118052,Education,11-50,CXO,Singapore,West,Webinar,7,28,3.9,4,1,0,0,84,0,0,107,0,15,Cold
+389,2026-05-01,60,38832,Healthcare,201-1000,Engineer,Germany,South,Trade Show,9,18,9.1,6,2,0,0,37,0,0,19,0,17,Cold
+390,2026-04-14,28,126218,Manufacturing,1-10,Manager,UK,Central,Organic,4,16,1.5,3,1,1,0,75,0,0,36,0,6,Cold
+391,2025-12-02,54,66677,Retail,51-200,Manager,UK,East,Organic,4,8,5.5,4,0,1,0,25,0,0,169,0,18,Cold
+392,2026-02-16,29,80183,Finance,201-1000,Owner,UAE,South,Referral,4,4,5.6,3,0,0,0,53,0,0,93,0,13,Cold
+393,2026-02-05,37,222774,Education,51-200,Director,UK,South,Webinar,5,15,10.1,4,2,1,0,86,0,0,104,0,17,Cold
+394,2026-04-21,47,184805,Retail,201-1000,Manager,UK,Central,Trade Show,5,15,1.9,4,0,2,1,84,1,13014,29,1,40,Warm
+395,2026-01-26,52,55170,Healthcare,11-50,Engineer,USA,East,Cold Email,4,12,10.7,3,0,1,0,58,0,0,114,0,10,Cold
+396,2025-12-07,59,216550,Education,201-1000,Analyst,Germany,South,Paid Ads,7,14,8.7,1,0,0,1,55,1,19322,164,1,47,Warm
+397,2025-11-29,23,154219,Finance,51-200,Owner,USA,West,Social,6,12,20.2,2,0,0,0,2,3,33393,172,1,39,Cold
+398,2026-04-17,30,221779,Agriculture,201-1000,Owner,Germany,East,Webinar,7,35,17.7,5,1,1,0,54,0,0,33,1,13,Cold
+399,2026-04-10,34,193091,SaaS,51-200,Engineer,Australia,West,Social,9,18,13.4,4,1,0,0,37,2,44814,40,0,46,Warm
+400,2026-02-06,35,101347,Education,201-1000,Director,Singapore,East,Social,2,8,0.8,4,1,1,0,1,0,0,103,0,40,Warm
+401,2025-12-12,64,145345,Education,1000+,Analyst,Germany,North,Organic,9,18,2.1,6,2,1,0,85,4,114632,159,0,38,Cold
+402,2026-05-18,55,144441,Agriculture,11-50,Director,Australia,North,Webinar,7,7,12.3,3,0,3,1,40,0,0,2,1,31,Cold
+403,2026-04-09,35,186986,Retail,201-1000,Director,Australia,North,Referral,7,7,5.4,4,2,0,0,69,1,35777,41,0,36,Cold
+404,2026-04-21,63,80891,Agriculture,51-200,Owner,Germany,East,Webinar,8,16,17.6,5,0,0,0,3,0,0,29,0,13,Cold
+405,2025-12-29,43,99944,Healthcare,11-50,CXO,Singapore,East,Referral,7,35,6.5,6,0,1,0,22,0,0,142,0,37,Cold
+406,2026-02-19,43,80079,Healthcare,1000+,Owner,UK,West,Webinar,9,27,9.8,3,0,0,0,80,1,34247,90,0,21,Cold
+407,2026-01-12,40,91632,Healthcare,11-50,Engineer,Australia,Central,Webinar,8,32,9.3,4,2,0,1,84,2,43018,128,0,36,Cold
+408,2026-05-12,28,61282,Manufacturing,51-200,Engineer,UK,North,Paid Ads,4,20,6.4,2,0,1,0,0,1,11714,8,1,20,Cold
+409,2026-04-26,62,33222,Manufacturing,1-10,Analyst,USA,Central,Referral,3,3,12.5,7,2,0,0,80,1,9572,24,0,4,Cold
+410,2026-02-11,22,236504,Finance,11-50,Analyst,India,Central,Paid Ads,4,4,10.4,5,1,3,0,27,0,0,98,0,19,Cold
+411,2026-03-05,29,41720,SaaS,201-1000,Analyst,Singapore,West,Trade Show,5,25,2.3,4,0,0,0,19,0,0,76,1,25,Cold
+412,2026-04-17,31,224797,Agriculture,11-50,CXO,UK,East,Cold Email,3,9,24.7,5,2,0,0,89,1,22147,33,0,10,Cold
+413,2026-04-03,34,25692,Retail,11-50,Manager,Singapore,North,Referral,10,40,2.1,2,0,0,0,48,0,0,47,0,18,Cold
+414,2026-01-09,27,199905,SaaS,11-50,Owner,India,North,Referral,4,8,3.4,4,1,0,0,71,0,0,131,0,14,Cold
+415,2026-05-17,22,98890,Manufacturing,11-50,Analyst,Germany,North,Organic,8,40,9.7,5,2,0,1,12,0,0,3,0,38,Cold
+416,2025-12-15,51,141473,Healthcare,201-1000,Owner,UK,West,Referral,5,20,8.5,6,2,1,0,68,0,0,156,0,17,Cold
+417,2026-04-21,63,88499,Manufacturing,201-1000,CXO,Germany,East,Social,3,6,11.0,5,0,1,1,32,1,48849,29,1,52,Warm
+418,2026-01-04,27,135386,Agriculture,1-10,Analyst,USA,North,Organic,10,40,5.3,3,0,2,0,64,0,0,136,0,6,Cold
+419,2026-01-27,34,126601,SaaS,51-200,Analyst,India,North,Paid Ads,5,5,8.9,2,0,0,0,59,1,43862,113,0,16,Cold
+420,2026-05-08,43,144192,Retail,11-50,Director,UK,North,Trade Show,5,10,3.6,5,2,2,0,4,0,0,12,1,30,Cold
+421,2026-01-03,61,113488,Finance,51-200,Director,Germany,West,Webinar,7,14,6.5,3,1,0,0,78,2,26058,137,0,18,Cold
+422,2026-02-20,51,145727,Education,11-50,Director,Singapore,West,Organic,6,24,16.2,10,2,2,0,25,1,9494,89,0,25,Cold
+423,2026-03-27,54,210728,Manufacturing,11-50,VP,Germany,West,Webinar,8,32,2.1,3,1,0,0,32,1,46363,54,1,36,Cold
+424,2026-04-30,46,122776,Healthcare,11-50,Analyst,USA,North,Trade Show,5,5,13.0,3,0,2,1,71,0,0,20,0,24,Cold
+425,2026-04-29,39,106309,Manufacturing,51-200,Analyst,USA,North,Referral,1,5,5.6,7,0,1,0,78,0,0,21,0,8,Cold
+426,2026-03-07,30,54644,Agriculture,51-200,CXO,UAE,North,Referral,2,10,3.0,2,0,0,0,80,2,17206,74,0,11,Cold
+427,2026-03-28,59,105936,Finance,11-50,Owner,Germany,West,Cold Email,3,9,3.2,2,1,1,0,40,0,0,53,0,11,Cold
+428,2025-12-20,56,53274,Agriculture,201-1000,Manager,Australia,West,Cold Email,6,12,5.5,8,0,2,0,31,1,29368,151,0,14,Cold
+429,2026-02-11,23,66063,Education,51-200,Owner,Germany,South,Social,5,15,13.4,5,0,0,0,73,3,69747,98,0,14,Cold
+430,2026-05-12,52,239256,Healthcare,11-50,Director,Germany,North,Paid Ads,3,9,8.9,1,0,1,0,23,1,36506,8,0,33,Cold
+431,2025-12-14,25,45118,Retail,201-1000,Director,India,South,Paid Ads,7,28,2.0,1,0,1,1,57,1,42536,157,1,44,Warm
+432,2026-04-04,53,133456,Education,201-1000,Analyst,USA,Central,Paid Ads,9,18,12.5,4,1,0,0,21,1,7544,46,0,23,Cold
+433,2026-01-31,57,212717,Retail,1-10,Director,Singapore,North,Cold Email,6,6,11.1,5,0,0,0,18,1,48666,109,0,39,Cold
+434,2025-12-23,27,239471,Healthcare,51-200,VP,UK,West,Webinar,6,24,1.1,3,1,1,0,49,0,0,148,0,41,Warm
+435,2026-01-20,40,58010,Retail,11-50,CXO,UK,East,Referral,4,16,2.8,5,2,1,0,77,1,30800,120,0,19,Cold
+436,2026-03-08,27,61804,Manufacturing,51-200,Manager,UAE,North,Cold Email,5,10,14.4,5,0,2,0,26,0,0,73,0,11,Cold
+437,2026-05-18,46,108834,Healthcare,11-50,Manager,India,Central,Referral,3,12,6.4,3,1,3,0,65,0,0,2,0,13,Cold
+438,2026-04-07,61,149743,Manufacturing,51-200,VP,Germany,East,Paid Ads,1,3,12.5,1,0,0,0,1,2,31130,43,0,31,Cold
+439,2026-02-07,25,240956,Agriculture,11-50,Analyst,UK,West,Webinar,6,18,0.5,4,2,1,0,62,2,73102,102,1,28,Cold
+440,2025-12-01,39,71736,Education,51-200,Manager,USA,North,Webinar,6,6,0.3,2,0,1,0,35,0,0,170,0,18,Cold
+441,2026-05-13,63,61988,Agriculture,1000+,CXO,UK,South,Referral,7,14,10.2,6,3,0,0,6,1,48448,7,1,46,Warm
+442,2026-04-22,34,81966,SaaS,11-50,Owner,Germany,West,Webinar,5,10,3.9,4,1,0,0,49,0,0,28,1,12,Cold
+443,2026-03-16,27,221721,Finance,201-1000,CXO,USA,West,Social,10,50,10.6,1,0,1,0,21,1,38959,65,0,57,Warm
+444,2025-12-29,43,31762,Retail,1000+,Manager,Germany,North,Paid Ads,7,35,12.6,3,1,2,0,57,0,0,142,0,12,Cold
+445,2025-11-30,43,110530,Agriculture,201-1000,Owner,Singapore,West,Paid Ads,5,25,4.0,3,0,0,0,3,1,18309,171,0,20,Cold
+446,2026-04-18,50,51764,Manufacturing,1-10,VP,USA,Central,Webinar,4,12,6.0,0,0,0,0,30,0,0,32,1,10,Cold
+447,2026-02-05,35,60341,Healthcare,201-1000,Engineer,Australia,West,Organic,5,10,5.0,3,1,0,1,21,0,0,104,1,55,Warm
+448,2025-11-28,63,231290,Finance,1-10,Manager,UAE,South,Paid Ads,6,18,3.9,9,2,3,0,28,2,81860,173,0,29,Cold
+449,2025-11-22,44,25373,Manufacturing,11-50,CXO,Singapore,Central,Webinar,7,28,7.6,2,0,0,0,0,0,0,179,0,21,Cold
+450,2025-12-30,34,97344,Finance,201-1000,Analyst,India,West,Webinar,4,16,11.7,6,3,1,1,25,2,30436,141,0,60,Warm
+451,2025-12-31,63,230970,Finance,51-200,CXO,Singapore,North,Cold Email,8,32,3.4,5,0,0,0,7,0,0,140,1,47,Warm
+452,2026-03-31,61,161829,SaaS,51-200,Manager,UK,North,Organic,4,12,3.4,3,1,1,0,56,1,19307,50,0,19,Cold
+453,2026-03-25,43,41144,Finance,11-50,Owner,UAE,Central,Trade Show,2,8,4.0,4,1,0,0,41,0,0,56,0,6,Cold
+454,2025-11-24,23,129628,Healthcare,201-1000,Analyst,Singapore,South,Webinar,5,25,9.7,1,0,2,0,25,0,0,177,0,32,Cold
+455,2026-01-28,47,243462,Education,51-200,CXO,USA,North,Paid Ads,5,20,12.5,5,1,1,1,55,2,54296,112,0,62,Warm
+456,2026-04-29,45,115101,Agriculture,11-50,Analyst,USA,East,Referral,3,9,4.9,1,0,1,1,82,0,0,21,1,20,Cold
+457,2026-05-07,28,143942,Education,201-1000,CXO,India,East,Paid Ads,8,40,0.8,7,3,1,0,48,0,0,13,0,28,Cold
+458,2025-12-17,49,144674,SaaS,11-50,VP,UAE,East,Webinar,4,20,2.5,5,0,0,1,25,2,18790,154,0,63,Warm
+459,2026-04-26,58,173600,Education,1-10,Owner,Singapore,West,Webinar,5,20,4.7,3,0,0,1,36,1,15222,24,0,51,Warm
+460,2026-01-14,26,67128,Healthcare,51-200,CXO,UK,Central,Webinar,5,25,3.1,0,0,1,0,71,0,0,126,1,17,Cold
+461,2026-03-23,53,213929,Healthcare,1000+,Director,USA,West,Webinar,4,8,1.9,4,1,0,1,8,0,0,58,1,84,Hot
+462,2026-04-18,28,247435,Agriculture,11-50,Analyst,UK,North,Social,5,15,6.7,1,0,1,0,28,2,99630,32,0,36,Cold
+463,2026-04-29,54,57074,Agriculture,11-50,CXO,UK,North,Social,4,8,28.8,2,0,1,1,42,0,0,21,0,18,Cold
+464,2026-02-11,40,209119,SaaS,1-10,VP,Australia,North,Webinar,11,22,2.7,4,0,2,1,57,1,34994,98,1,60,Warm
+465,2025-12-27,22,208804,Healthcare,201-1000,Analyst,India,South,Social,3,12,7.6,4,2,2,0,51,0,0,144,1,25,Cold
+466,2026-05-17,63,191863,Education,11-50,CXO,UK,South,Trade Show,8,32,9.4,3,0,3,0,62,2,14928,3,1,24,Cold
+467,2026-01-14,29,108447,Finance,51-200,Manager,UAE,Central,Trade Show,4,4,10.0,5,2,2,1,84,0,0,126,1,20,Cold
+468,2026-02-06,47,130470,Retail,1000+,Manager,USA,South,Paid Ads,5,20,6.1,2,0,0,0,15,1,39765,103,1,41,Warm
+469,2025-12-28,29,213822,Finance,1-10,Analyst,Australia,North,Webinar,7,7,2.0,3,1,0,0,43,1,46815,143,0,28,Cold
+470,2026-02-04,62,59397,Agriculture,51-200,Director,Australia,Central,Referral,7,7,11.7,7,2,1,0,34,1,21250,105,0,15,Cold
+471,2026-04-27,53,211467,Retail,51-200,Manager,UK,South,Organic,9,27,1.3,7,3,0,0,7,3,71496,23,1,64,Warm
+472,2026-03-07,56,232149,Education,201-1000,Analyst,Singapore,Central,Organic,4,8,5.6,2,0,0,0,11,1,40840,74,1,47,Warm
+473,2025-11-24,40,178420,Education,11-50,VP,Singapore,West,Cold Email,5,25,5.2,5,0,1,0,56,0,0,177,0,21,Cold
+474,2025-12-23,42,101812,Agriculture,11-50,Manager,UAE,Central,Referral,10,10,2.2,5,1,1,1,45,0,0,148,0,30,Cold
+475,2026-03-18,49,150808,Healthcare,1-10,Analyst,USA,Central,Trade Show,4,4,4.0,4,0,2,1,26,0,0,63,0,41,Warm
+476,2025-12-04,55,36274,Retail,51-200,VP,India,North,Cold Email,5,20,9.7,1,0,2,1,81,0,0,167,0,23,Cold
+477,2026-05-18,58,234655,Finance,201-1000,Analyst,UK,West,Organic,3,6,5.6,5,2,0,0,27,1,40567,2,1,39,Cold
+478,2026-02-13,22,102040,Finance,1-10,Owner,India,East,Trade Show,3,12,1.6,8,2,2,0,53,0,0,96,0,8,Cold
+479,2026-01-01,50,37847,Healthcare,11-50,VP,UK,West,Webinar,6,24,10.7,2,1,3,0,88,1,26675,139,0,11,Cold
+480,2026-01-19,26,203752,Education,201-1000,Owner,UAE,West,Webinar,4,4,19.8,0,0,0,0,63,2,24918,121,1,23,Cold
+481,2026-04-17,34,172950,Education,1-10,Owner,UAE,East,Social,5,15,1.8,1,0,0,1,65,0,0,33,0,32,Cold
+482,2026-04-23,57,165109,Retail,11-50,Owner,USA,South,Cold Email,5,15,6.0,5,2,0,0,25,0,0,27,1,19,Cold
+483,2026-01-06,32,37171,Education,51-200,VP,India,Central,Organic,7,7,6.2,8,3,0,1,82,1,29020,134,1,29,Cold
+484,2025-11-22,56,193938,Retail,11-50,Director,USA,West,Paid Ads,8,32,1.8,3,0,1,1,42,2,66424,179,1,65,Warm
+485,2026-01-03,41,168396,Healthcare,11-50,Engineer,Germany,Central,Referral,6,30,14.7,0,0,0,0,27,1,36420,137,0,34,Cold
+486,2025-12-17,32,203567,SaaS,11-50,Analyst,Singapore,South,Organic,6,30,6.3,8,4,2,1,66,2,74432,154,1,59,Warm
+487,2025-12-08,36,211149,Healthcare,1-10,Engineer,UK,Central,Paid Ads,2,2,11.9,5,0,0,1,47,1,15837,163,0,38,Cold
+488,2025-12-01,44,72689,Agriculture,51-200,Director,UK,South,Trade Show,4,4,8.0,5,2,1,0,11,2,25320,170,1,20,Cold
+489,2025-12-29,54,72393,Finance,51-200,Analyst,Germany,East,Organic,2,10,14.3,4,2,1,0,1,1,47811,142,0,26,Cold
+490,2025-12-31,48,232851,Manufacturing,51-200,Manager,India,Central,Paid Ads,9,18,7.9,1,0,2,0,10,1,11157,140,1,30,Cold
+491,2025-12-29,62,144481,SaaS,1-10,Manager,USA,South,Webinar,5,20,4.4,0,0,1,1,14,0,0,142,1,49,Warm
+492,2026-03-23,59,123547,Manufacturing,201-1000,Analyst,India,South,Organic,1,2,9.2,2,0,0,0,20,0,0,58,1,14,Cold
+493,2026-02-12,54,89620,Healthcare,1-10,CXO,Germany,Central,Paid Ads,4,8,3.1,5,1,1,0,31,0,0,97,0,15,Cold
+494,2026-04-10,47,168778,Education,201-1000,Analyst,Germany,Central,Social,9,36,9.8,2,1,2,0,21,1,19651,40,0,35,Cold
+495,2026-02-13,34,194640,Agriculture,11-50,Engineer,UAE,South,Cold Email,5,10,2.7,1,0,1,0,81,3,28557,96,1,14,Cold
+496,2026-02-17,39,25519,Finance,201-1000,VP,UAE,South,Social,6,6,5.8,3,0,0,0,86,3,57957,92,0,15,Cold
+497,2026-05-07,27,149343,SaaS,11-50,Engineer,UK,South,Referral,1,3,5.0,3,0,0,0,87,1,9525,13,0,15,Cold
+498,2026-05-05,38,248507,Finance,1-10,Director,Australia,North,Cold Email,4,4,7.5,3,0,2,1,14,0,0,15,1,60,Warm
+499,2025-11-30,61,88144,SaaS,11-50,Analyst,Australia,East,Paid Ads,7,7,15.9,5,1,2,0,48,0,0,171,0,9,Cold
+500,2026-02-10,40,88201,Finance,1-10,Manager,India,South,Referral,7,28,3.9,6,2,0,0,9,1,48686,99,1,31,Cold
+501,2026-05-14,26,222579,SaaS,11-50,CXO,Australia,Central,Paid Ads,6,18,11.4,5,1,0,0,63,0,0,6,0,18,Cold
+502,2026-03-14,50,38964,Manufacturing,51-200,Engineer,USA,North,Trade Show,6,18,14.7,8,1,0,1,12,1,40913,67,0,39,Cold
+503,2025-12-11,63,114442,Healthcare,201-1000,Manager,USA,West,Paid Ads,6,6,11.2,3,0,0,1,26,0,0,160,0,45,Warm
+504,2026-01-09,59,128108,Retail,1-10,Director,Germany,East,Paid Ads,6,6,7.5,1,0,1,1,18,4,196400,131,1,83,Hot
+505,2025-12-23,33,204522,SaaS,201-1000,Owner,India,West,Webinar,6,12,7.2,2,0,1,0,43,0,0,148,1,26,Cold
+506,2026-01-28,41,54031,Agriculture,201-1000,Engineer,UK,North,Webinar,8,16,3.7,4,1,1,0,33,0,0,112,1,13,Cold
+507,2026-01-14,44,122663,Education,201-1000,Director,USA,East,Referral,2,6,1.3,5,2,1,0,48,1,23462,126,0,31,Cold
+508,2026-04-05,32,59273,Education,51-200,Manager,Germany,West,Referral,11,11,6.5,3,1,0,0,17,0,0,45,0,34,Cold
+509,2025-12-20,33,202217,SaaS,51-200,Director,Singapore,South,Referral,2,10,15.5,3,1,0,0,45,1,14986,151,0,37,Cold
+510,2026-01-08,32,167263,Healthcare,51-200,VP,Australia,Central,Social,7,14,17.0,1,0,0,0,7,0,0,132,1,38,Cold
+511,2026-04-07,64,136766,Agriculture,51-200,VP,USA,East,Cold Email,8,40,1.7,4,1,1,0,3,2,91000,43,1,47,Warm
+512,2026-03-25,54,113408,Manufacturing,1000+,Manager,Germany,South,Social,9,27,16.7,7,2,0,0,12,0,0,56,0,27,Cold
+513,2026-01-02,58,59464,SaaS,1-10,Analyst,Germany,North,Social,10,30,9.5,2,0,1,0,23,0,0,138,1,13,Cold
+514,2026-04-05,57,232416,SaaS,11-50,VP,UK,North,Cold Email,6,6,8.7,4,0,2,1,71,0,0,45,0,41,Warm
+515,2026-01-20,63,170723,Retail,1-10,Engineer,UAE,East,Trade Show,1,4,15.4,6,1,1,0,29,0,0,120,0,15,Cold
+516,2026-03-06,26,96810,Agriculture,1000+,Manager,Australia,East,Organic,6,6,12.6,2,0,1,0,46,0,0,75,1,16,Cold
+517,2026-03-29,59,118135,Retail,11-50,Director,UK,Central,Social,5,20,2.6,5,2,2,0,61,0,0,52,0,13,Cold
+518,2026-04-21,24,188390,Agriculture,51-200,Manager,India,West,Webinar,7,35,3.4,5,2,0,0,67,0,0,29,1,15,Cold
+519,2026-01-10,42,186902,Manufacturing,201-1000,Manager,Australia,North,Cold Email,7,14,1.2,6,0,0,1,52,0,0,130,0,40,Warm
+520,2026-03-22,47,128747,Agriculture,1000+,CXO,Australia,East,Paid Ads,7,35,8.5,3,0,1,0,15,0,0,59,0,30,Cold
+521,2026-02-09,37,93152,Education,1-10,Director,UK,East,Organic,2,8,2.9,4,1,1,0,59,0,0,100,0,10,Cold
+522,2026-04-03,28,173489,Healthcare,201-1000,Manager,Germany,North,Social,5,5,4.3,5,1,0,0,27,0,0,47,0,31,Cold
+523,2026-04-23,30,173102,Education,201-1000,Owner,Australia,West,Webinar,5,10,14.2,4,0,0,0,53,0,0,27,1,18,Cold
+524,2026-05-16,57,159931,Retail,1-10,Manager,Germany,East,Organic,5,20,9.3,5,2,1,0,88,0,0,4,0,8,Cold
+525,2025-12-02,35,41391,Healthcare,201-1000,Manager,Germany,North,Cold Email,8,32,9.5,1,0,3,0,6,1,44234,169,1,33,Cold
+526,2026-03-27,35,131376,Retail,11-50,Owner,Australia,East,Organic,5,5,24.4,2,1,1,0,7,1,6820,54,0,22,Cold
+527,2026-02-05,61,163131,SaaS,51-200,VP,Singapore,West,Webinar,3,12,0.1,6,1,1,0,22,0,0,104,1,39,Cold
+528,2026-02-25,28,238763,SaaS,51-200,Analyst,Germany,South,Cold Email,7,35,3.1,4,2,0,0,39,0,0,84,0,34,Cold
+529,2026-03-14,61,143251,Retail,11-50,Director,USA,South,Trade Show,5,5,5.0,3,1,1,0,43,0,0,67,0,17,Cold
+530,2025-12-22,61,102110,SaaS,1-10,VP,Germany,North,Webinar,5,25,3.3,5,1,0,0,26,2,99864,149,0,33,Cold
+531,2025-12-07,47,150053,Healthcare,1-10,Manager,UAE,South,Referral,5,15,11.9,4,0,1,0,81,0,0,164,1,10,Cold
+532,2026-04-17,29,64877,SaaS,1-10,VP,USA,Central,Trade Show,5,20,5.4,5,0,0,0,0,1,29865,33,0,27,Cold
+533,2026-05-14,28,45406,SaaS,51-200,CXO,Germany,West,Paid Ads,5,5,2.4,5,0,1,0,49,0,0,6,0,17,Cold
+534,2026-03-22,34,177571,Agriculture,11-50,Manager,UAE,North,Organic,12,48,7.9,2,1,1,1,49,0,0,59,0,30,Cold
+535,2026-05-01,46,246891,SaaS,11-50,Engineer,India,East,Paid Ads,5,15,8.9,1,0,0,0,69,0,0,19,0,16,Cold
+536,2026-05-14,28,215351,SaaS,51-200,VP,Germany,North,Trade Show,1,2,2.6,3,1,1,1,49,0,0,6,0,54,Warm
+537,2025-12-26,41,156323,SaaS,51-200,Owner,Singapore,East,Webinar,7,28,5.7,2,0,1,0,12,1,20817,145,0,42,Warm
+538,2026-05-06,26,34057,SaaS,51-200,Analyst,USA,North,Organic,6,12,9.1,6,0,0,0,28,1,13314,14,0,17,Cold
+539,2026-05-07,45,247293,Finance,1000+,Director,Germany,West,Paid Ads,7,7,14.8,1,0,1,0,15,0,0,13,1,48,Warm
+540,2026-03-17,22,126167,Education,11-50,Engineer,UAE,East,Organic,9,27,3.6,1,0,1,0,42,0,0,64,1,21,Cold
+541,2026-02-07,52,90174,Education,201-1000,Owner,India,West,Trade Show,7,28,9.8,4,2,0,0,82,1,20264,102,0,9,Cold
+542,2026-02-19,24,225809,Manufacturing,1-10,Manager,UAE,East,Webinar,6,6,4.1,2,0,0,0,35,0,0,90,0,22,Cold
+543,2026-01-06,30,192940,SaaS,51-200,Owner,USA,South,Organic,6,30,6.9,5,0,0,1,32,0,0,134,0,48,Warm
+544,2026-01-06,29,193664,Education,1000+,Manager,UK,South,Paid Ads,8,32,2.8,2,0,1,1,41,0,0,134,1,63,Warm
+545,2026-05-17,57,87494,SaaS,201-1000,Director,UAE,South,Cold Email,6,30,9.6,1,0,1,0,14,0,0,3,0,27,Cold
+546,2026-01-03,24,248156,Manufacturing,51-200,Director,India,East,Cold Email,8,24,13.1,2,0,0,0,76,1,47830,137,0,25,Cold
+547,2026-05-12,40,126895,Healthcare,51-200,Director,India,East,Trade Show,7,7,5.8,6,0,0,0,59,0,0,8,1,20,Cold
+548,2025-12-07,47,144568,Agriculture,11-50,Owner,Germany,West,Organic,8,8,5.3,3,1,0,0,64,0,0,164,0,6,Cold
+549,2026-03-26,44,193965,Healthcare,51-200,Engineer,Australia,North,Organic,7,21,4.9,2,0,0,0,31,0,0,55,0,31,Cold
+550,2025-12-08,51,173499,Manufacturing,201-1000,Engineer,India,South,Organic,10,30,2.1,2,0,0,0,25,0,0,163,1,25,Cold
+551,2025-11-22,56,63764,Finance,1000+,Manager,Singapore,Central,Referral,5,20,11.0,2,0,0,0,42,2,41802,179,0,34,Cold
+552,2026-05-01,38,93058,Finance,11-50,Owner,India,Central,Trade Show,8,32,14.5,3,0,0,0,21,0,0,19,0,11,Cold
+553,2026-03-12,57,106266,Agriculture,1-10,VP,Germany,Central,Cold Email,9,36,3.4,5,1,0,1,1,2,79778,69,0,60,Warm
+554,2026-04-29,35,238195,Manufacturing,51-200,CXO,Germany,South,Paid Ads,6,18,7.6,1,0,0,0,65,1,43188,21,0,25,Cold
+555,2025-11-27,64,185763,Healthcare,1-10,CXO,Germany,North,Cold Email,8,8,9.4,2,0,0,1,77,1,25101,174,0,42,Warm
+556,2026-02-20,43,107425,Finance,11-50,CXO,India,North,Cold Email,2,6,4.0,3,1,0,1,20,2,91060,89,0,67,Warm
+557,2025-12-21,53,190312,Manufacturing,11-50,CXO,Singapore,North,Paid Ads,6,30,17.0,5,0,0,0,56,1,43803,150,0,15,Cold
+558,2026-02-03,59,191164,Healthcare,51-200,VP,USA,Central,Trade Show,9,45,7.7,6,0,1,0,81,1,25833,106,0,19,Cold
+559,2025-12-19,56,113699,Retail,1-10,CXO,Singapore,Central,Referral,7,35,1.7,5,2,1,0,66,0,0,152,1,19,Cold
+560,2026-02-01,58,115706,Finance,1-10,Owner,UAE,Central,Organic,8,8,13.6,7,3,0,0,74,0,0,108,0,4,Cold
+561,2026-05-11,45,226216,SaaS,1-10,Director,Germany,West,Referral,10,30,6.0,4,2,1,1,80,1,10430,9,1,57,Warm
+562,2026-02-21,23,151409,Retail,201-1000,VP,UK,South,Trade Show,4,16,4.6,4,2,0,0,22,0,0,88,0,34,Cold
+563,2026-01-22,43,58641,Healthcare,51-200,Manager,UAE,East,Cold Email,3,6,10.4,6,1,2,1,6,0,0,118,0,51,Warm
+564,2025-11-25,29,186951,Education,1-10,Director,Australia,Central,Paid Ads,8,24,4.1,1,0,0,0,72,0,0,176,0,11,Cold
+565,2025-12-21,60,157652,Education,1-10,Engineer,Australia,Central,Trade Show,9,9,16.2,4,1,0,0,71,1,49614,150,0,12,Cold
+566,2026-02-17,32,139510,Retail,51-200,CXO,Australia,East,Referral,6,6,13.9,8,3,0,0,17,0,0,92,1,45,Warm
+567,2025-12-26,31,188148,Healthcare,11-50,Manager,USA,Central,Webinar,4,4,17.8,4,1,1,1,81,3,66927,145,0,46,Warm
+568,2025-12-03,32,229094,Retail,51-200,VP,UAE,South,Organic,9,45,23.5,4,2,3,0,2,1,22471,168,0,49,Warm
+569,2025-12-14,49,99348,Education,11-50,Engineer,UK,East,Social,6,30,9.3,9,3,1,0,33,0,0,157,0,16,Cold
+570,2025-11-24,46,119342,Retail,1000+,Analyst,Australia,Central,Trade Show,6,18,6.5,5,0,3,1,86,1,27800,177,0,41,Warm
+571,2026-03-16,62,67636,Education,11-50,Analyst,Australia,South,Paid Ads,9,9,4.0,2,0,0,0,31,0,0,65,0,12,Cold
+572,2026-03-01,39,170591,Education,51-200,Director,Australia,West,Webinar,4,8,10.0,2,0,1,1,68,1,8920,80,1,50,Warm
+573,2026-05-17,34,115610,Manufacturing,1-10,CXO,USA,East,Trade Show,7,21,23.1,2,1,1,0,3,1,19451,3,0,26,Cold
+574,2026-04-26,24,102031,Healthcare,1000+,Director,UK,South,Webinar,5,5,2.1,1,0,0,1,44,2,91866,24,1,83,Hot
+575,2025-12-24,22,181717,Agriculture,1000+,Engineer,UAE,South,Paid Ads,7,28,8.2,5,2,2,0,70,0,0,147,0,14,Cold
+576,2026-03-22,38,116835,Manufacturing,51-200,Engineer,Singapore,West,Social,6,30,1.6,3,1,2,0,75,1,5109,59,1,16,Cold
+577,2026-03-02,61,129482,Manufacturing,11-50,VP,UK,East,Paid Ads,7,35,1.6,7,0,0,0,39,0,0,79,0,12,Cold
+578,2026-03-16,44,124011,Education,11-50,Director,India,South,Referral,4,20,14.8,5,2,1,0,6,1,11223,65,0,33,Cold
+579,2025-12-05,60,83171,Agriculture,201-1000,Analyst,India,West,Referral,3,15,13.2,2,0,0,0,47,1,29102,166,1,13,Cold
+580,2025-12-11,26,53306,SaaS,51-200,Engineer,UAE,North,Social,8,8,3.8,6,1,2,0,66,0,0,160,0,12,Cold
+581,2026-01-07,26,211127,Agriculture,11-50,Owner,Germany,North,Webinar,10,30,2.5,7,0,0,0,40,1,39027,133,1,17,Cold
+582,2025-11-28,57,45637,Education,11-50,VP,Germany,Central,Trade Show,6,18,18.2,4,1,0,0,86,0,0,173,0,4,Cold
+583,2026-02-11,26,98097,Retail,11-50,VP,Singapore,West,Social,1,1,2.7,4,2,0,1,28,0,0,98,0,56,Warm
+584,2026-04-19,24,175185,Healthcare,201-1000,Engineer,India,East,Social,8,8,2.0,2,0,0,0,73,0,0,31,0,26,Cold
+585,2026-01-26,39,54541,Education,51-200,CXO,Singapore,North,Trade Show,8,24,2.8,6,2,0,0,67,2,27470,114,0,22,Cold
+586,2026-05-16,61,172491,Retail,51-200,Analyst,USA,East,Social,5,20,8.8,5,2,3,1,38,0,0,4,0,54,Warm
+587,2026-03-05,51,189939,Finance,51-200,CXO,Australia,East,Social,6,12,25.7,4,0,2,0,8,0,0,76,1,35,Cold
+588,2025-12-22,26,174154,Manufacturing,11-50,Owner,Australia,East,Social,3,9,4.0,4,2,3,1,31,1,10340,149,1,43,Warm
+589,2026-04-17,57,93632,Manufacturing,11-50,Engineer,Germany,North,Cold Email,4,4,14.7,5,0,1,0,69,2,21160,33,0,7,Cold
+590,2026-02-09,58,29447,Agriculture,1-10,VP,UK,East,Organic,11,11,7.1,3,1,0,0,80,0,0,100,0,4,Cold
+591,2025-12-31,56,224654,SaaS,201-1000,VP,USA,East,Organic,8,24,0.8,3,1,0,1,41,1,18904,140,1,71,Hot
+592,2026-01-05,60,98473,Healthcare,11-50,Manager,USA,South,Trade Show,6,18,4.1,3,1,1,0,26,0,0,135,0,17,Cold
+593,2026-02-03,32,206126,Agriculture,11-50,CXO,Australia,North,Referral,13,52,13.3,4,0,0,0,68,0,0,106,0,16,Cold
+594,2026-03-21,64,69507,Finance,11-50,Manager,USA,Central,Trade Show,11,55,12.9,3,0,0,0,84,1,29692,60,0,6,Cold
+595,2026-04-06,35,61542,Retail,11-50,Director,Germany,West,Social,10,10,3.6,1,0,3,0,12,1,9641,44,0,35,Cold
+596,2026-04-21,56,200084,Healthcare,51-200,Manager,Germany,West,Cold Email,6,12,10.9,1,0,2,0,28,1,20939,29,1,40,Warm
+597,2026-01-08,46,236439,Healthcare,11-50,Director,UAE,West,Trade Show,3,15,5.9,5,1,1,0,71,1,14275,132,0,20,Cold
+598,2026-04-02,55,218641,Finance,1-10,Director,Singapore,West,Paid Ads,7,7,8.6,1,0,1,0,11,2,42808,48,1,45,Warm
+599,2026-01-23,48,194030,Retail,201-1000,Analyst,Germany,North,Webinar,9,45,15.3,5,2,1,0,87,0,0,117,0,13,Cold
+600,2026-05-11,49,80503,Manufacturing,11-50,Engineer,Singapore,East,Social,11,55,3.8,5,0,0,0,21,1,10280,9,0,24,Cold
+601,2026-03-28,48,230472,Finance,11-50,VP,Germany,Central,Trade Show,10,10,4.8,3,0,0,0,43,2,59914,53,0,37,Cold
+602,2026-03-11,55,175266,Manufacturing,11-50,Owner,Germany,South,Paid Ads,5,5,15.5,4,0,0,0,46,1,28265,70,0,9,Cold
+603,2026-01-01,53,63737,Retail,201-1000,Manager,USA,Central,Social,12,48,23.9,6,0,2,0,33,0,0,139,0,14,Cold
+604,2026-05-02,27,54106,Manufacturing,11-50,CXO,USA,North,Webinar,6,18,12.2,5,2,1,0,11,2,48176,18,1,28,Cold
+605,2026-02-24,57,221011,Agriculture,201-1000,Manager,Germany,South,Trade Show,6,30,8.2,4,0,0,0,2,0,0,85,0,24,Cold
+606,2026-02-25,45,86909,SaaS,1000+,VP,India,South,Webinar,5,15,12.1,2,0,0,1,34,1,37798,84,1,69,Warm
+607,2026-03-23,35,197325,Healthcare,51-200,VP,UK,West,Cold Email,7,28,4.1,0,0,0,1,24,1,16765,58,1,79,Hot
+608,2025-12-27,44,56197,Manufacturing,11-50,VP,Germany,North,Paid Ads,6,12,6.8,2,1,2,0,81,0,0,144,0,4,Cold
+609,2025-11-25,63,88121,Manufacturing,51-200,CXO,Germany,South,Referral,11,22,1.6,3,0,1,0,59,1,35495,176,0,24,Cold
+610,2026-05-11,58,88792,Manufacturing,11-50,Engineer,Singapore,West,Trade Show,4,4,4.2,2,0,0,0,8,1,11180,9,0,23,Cold
+611,2025-12-04,57,88248,Finance,11-50,Director,Australia,South,Trade Show,3,3,8.9,4,1,1,0,67,0,0,167,0,7,Cold
+612,2025-12-10,41,176815,Manufacturing,51-200,Engineer,Singapore,Central,Organic,7,7,7.6,2,0,0,0,55,1,31165,161,0,21,Cold
+613,2025-12-20,55,230737,Manufacturing,11-50,Manager,India,Central,Organic,5,25,0.5,1,0,0,0,11,1,31299,151,1,28,Cold
+614,2026-04-27,38,229823,SaaS,1-10,Director,UK,South,Cold Email,8,8,5.4,3,0,0,0,36,0,0,23,1,30,Cold
+615,2026-03-11,51,191848,Education,11-50,Director,Singapore,East,Webinar,4,12,7.5,2,0,1,1,66,2,52456,70,0,61,Warm
+616,2026-01-22,49,70567,Finance,1-10,Owner,UAE,South,Trade Show,4,12,7.7,7,0,0,1,58,0,0,118,1,14,Cold
+617,2026-04-13,32,241130,SaaS,11-50,Analyst,Germany,South,Organic,10,10,1.9,4,0,1,0,51,0,0,37,0,25,Cold
+618,2026-04-06,33,146967,Healthcare,51-200,Director,Germany,West,Referral,3,15,11.1,5,1,1,0,44,1,40551,44,1,39,Cold
+619,2026-02-08,24,147842,Finance,1000+,Director,UK,South,Organic,3,9,21.7,4,1,2,0,62,0,0,101,0,18,Cold
+620,2025-12-19,28,182812,SaaS,1-10,Engineer,UAE,North,Cold Email,3,3,12.0,5,2,0,0,78,0,0,152,0,9,Cold
+621,2026-04-20,40,198046,Agriculture,51-200,VP,USA,South,Social,6,6,6.8,4,0,1,0,15,0,0,30,1,27,Cold
+622,2026-05-18,42,239407,Retail,11-50,Owner,Germany,Central,Paid Ads,6,24,18.5,2,0,2,0,36,0,0,2,0,15,Cold
+623,2025-11-22,29,156035,Healthcare,1-10,Engineer,USA,South,Referral,9,36,4.1,7,0,2,0,76,2,88762,179,0,29,Cold
+624,2026-03-05,39,162263,Finance,11-50,CXO,UAE,South,Trade Show,2,6,10.1,4,1,0,0,45,5,110090,76,1,43,Warm
+625,2026-05-06,47,192743,Education,1-10,Engineer,Australia,West,Organic,5,15,6.3,5,2,2,0,15,1,22724,14,0,34,Cold
+626,2025-11-28,32,82399,Education,11-50,Manager,Germany,North,Social,7,7,18.7,2,0,0,0,11,0,0,173,0,16,Cold
+627,2026-04-01,36,94235,Education,11-50,VP,UK,South,Social,3,3,2.9,4,0,2,0,65,0,0,49,1,12,Cold
+628,2026-04-29,37,165732,Retail,11-50,CXO,Australia,North,Paid Ads,3,9,2.9,2,0,1,1,44,0,0,21,0,46,Warm
+629,2026-01-20,43,39428,Education,51-200,Manager,UAE,Central,Organic,7,14,15.7,5,2,0,0,71,2,93114,120,0,13,Cold
+630,2026-01-03,37,97110,Education,1-10,Analyst,UK,Central,Cold Email,2,4,9.6,2,0,1,1,10,2,66242,137,0,55,Warm
+631,2026-04-27,53,186549,Finance,1-10,Analyst,India,West,Organic,7,14,16.6,2,0,0,0,54,1,6112,23,0,15,Cold
+632,2026-01-09,36,244628,Finance,1-10,Engineer,India,South,Webinar,6,24,3.2,4,1,1,0,52,0,0,131,1,21,Cold
+633,2026-03-13,40,141886,SaaS,51-200,CXO,USA,West,Organic,8,16,3.7,4,0,0,0,41,1,21651,68,0,37,Cold
+634,2026-03-23,38,114927,Education,11-50,Manager,USA,West,Webinar,6,12,8.4,1,0,0,0,38,0,0,58,0,18,Cold
+635,2026-01-20,29,124084,Agriculture,51-200,Engineer,Singapore,Central,Referral,6,12,1.6,5,2,0,0,24,0,0,120,1,25,Cold
+636,2026-05-09,51,179221,Finance,11-50,CXO,Germany,North,Cold Email,3,12,8.0,4,2,0,0,70,1,30214,11,0,17,Cold
+637,2026-04-19,32,147506,Finance,1-10,Engineer,Australia,West,Social,6,6,4.7,2,1,0,0,29,1,37935,31,0,30,Cold
+638,2025-12-21,34,30226,Finance,1000+,Owner,Germany,North,Webinar,4,20,6.2,6,3,2,0,37,2,80108,150,0,28,Cold
+639,2025-11-24,56,146328,SaaS,1-10,Owner,Australia,East,Cold Email,4,12,11.0,5,0,0,0,77,1,19514,177,0,8,Cold
+640,2025-12-09,62,115013,Manufacturing,1-10,Manager,Germany,Central,Cold Email,3,6,11.4,1,0,0,0,56,1,49476,162,0,8,Cold
+641,2025-12-30,50,182680,Education,1-10,Engineer,UK,North,Social,4,16,21.0,7,1,3,0,3,0,0,141,0,20,Cold
+642,2026-04-27,61,221899,Agriculture,1000+,Director,Singapore,North,Paid Ads,8,40,14.1,4,0,1,0,5,2,48980,23,1,49,Warm
+643,2026-03-25,58,241550,Agriculture,51-200,Director,Germany,Central,Paid Ads,15,15,0.9,7,1,0,0,48,2,26258,56,0,27,Cold
+644,2025-12-19,42,162301,Finance,51-200,CXO,USA,North,Referral,5,10,3.1,3,0,1,0,63,1,49557,152,1,31,Cold
+645,2026-01-12,55,106576,Agriculture,1000+,CXO,Germany,West,Trade Show,2,2,3.4,4,1,1,0,42,1,22733,128,0,25,Cold
+646,2025-12-21,36,124887,Finance,1-10,Director,UAE,East,Social,6,6,13.1,2,0,2,0,86,1,12698,150,0,9,Cold
+647,2026-03-07,41,64703,Manufacturing,1000+,Owner,UK,South,Paid Ads,7,28,19.0,5,0,1,0,76,0,0,74,0,5,Cold
+648,2026-02-05,45,235585,Manufacturing,11-50,Manager,UAE,Central,Organic,2,2,2.2,3,0,3,0,40,1,48118,104,0,20,Cold
+649,2026-01-08,63,215645,Agriculture,51-200,Analyst,Australia,Central,Cold Email,5,10,13.4,1,0,1,0,21,1,14633,132,0,21,Cold
+650,2025-12-30,58,217146,Education,11-50,Analyst,UK,South,Cold Email,5,25,6.8,7,2,2,0,0,1,31534,141,1,39,Cold
+651,2026-01-10,43,98827,SaaS,11-50,Engineer,UK,North,Referral,4,16,6.1,4,1,1,0,3,0,0,130,0,28,Cold
+652,2026-05-12,50,97498,SaaS,1000+,Director,UK,North,Paid Ads,5,20,4.1,4,1,0,0,54,1,34815,8,0,26,Cold
+653,2026-04-13,30,217738,Healthcare,1-10,VP,Singapore,North,Trade Show,7,7,5.4,3,1,0,0,30,1,24652,37,0,41,Warm
+654,2026-02-20,56,147523,Finance,1000+,CXO,USA,Central,Trade Show,7,35,8.0,3,1,1,0,13,0,0,89,0,41,Warm
+655,2026-01-14,45,183547,Manufacturing,11-50,VP,Australia,East,Trade Show,5,5,4.5,5,0,1,0,6,0,0,126,0,26,Cold
+656,2025-11-27,44,135210,Finance,51-200,CXO,UK,West,Cold Email,5,20,9.2,4,1,0,0,42,0,0,174,0,23,Cold
+657,2026-03-27,54,124623,Finance,1000+,Analyst,Singapore,South,Paid Ads,6,24,6.1,6,1,0,0,52,1,28089,54,0,26,Cold
+658,2026-01-01,49,167245,Agriculture,1-10,Manager,Singapore,Central,Referral,9,27,5.6,6,0,0,0,2,0,0,139,0,24,Cold
+659,2026-01-21,25,207920,Healthcare,1000+,Owner,Singapore,West,Organic,6,30,10.5,7,3,0,0,37,0,0,119,0,41,Warm
+660,2026-04-02,34,100175,Finance,51-200,VP,Australia,West,Paid Ads,10,50,8.6,2,0,2,0,39,1,23470,48,0,25,Cold
+661,2026-04-18,29,207057,Finance,51-200,Manager,USA,East,Webinar,5,5,0.6,4,2,0,0,5,0,0,32,0,45,Warm
+662,2026-01-28,53,79946,Finance,1-10,Director,UAE,West,Webinar,3,15,9.5,3,0,2,0,78,3,133155,112,1,19,Cold
+663,2026-03-22,23,115636,Agriculture,51-200,Director,India,East,Organic,9,18,8.2,2,0,2,0,20,0,0,59,1,22,Cold
+664,2026-04-11,30,230351,Agriculture,51-200,Manager,UK,South,Social,3,12,14.7,2,0,1,0,12,0,0,39,1,24,Cold
+665,2026-04-10,47,239751,Finance,11-50,Director,India,East,Paid Ads,7,35,8.5,4,2,0,0,12,0,0,40,1,31,Cold
+666,2026-04-10,51,232871,Finance,1-10,Engineer,UAE,South,Webinar,3,9,5.2,2,0,0,0,44,1,30631,40,0,25,Cold
+667,2026-05-03,43,96109,Manufacturing,11-50,Analyst,UAE,Central,Webinar,2,10,3.9,2,0,0,0,63,0,0,17,0,7,Cold
+668,2026-04-16,59,214747,Retail,201-1000,Director,Singapore,West,Webinar,9,45,1.3,4,0,1,0,22,1,28560,34,1,60,Warm
+669,2025-11-26,61,235619,Healthcare,1-10,VP,USA,West,Trade Show,2,6,6.8,3,1,3,0,68,0,0,175,0,16,Cold
+670,2026-04-15,27,245095,Retail,51-200,VP,UK,West,Trade Show,1,1,3.4,3,0,0,0,23,1,41334,35,0,53,Warm
+671,2026-03-07,62,29703,Retail,1000+,Owner,UAE,East,Social,8,24,16.3,4,0,0,0,16,2,56488,74,0,35,Cold
+672,2026-02-19,48,192623,SaaS,1-10,Owner,Singapore,Central,Referral,6,30,7.0,7,4,0,0,57,3,138963,90,0,42,Warm
+673,2026-01-14,49,249267,Manufacturing,1-10,Director,Australia,South,Paid Ads,3,6,2.6,7,2,0,0,69,0,0,126,0,9,Cold
+674,2026-03-25,26,197050,SaaS,51-200,VP,India,East,Referral,4,20,1.0,5,0,1,0,67,0,0,56,1,31,Cold
+675,2025-12-23,48,77464,Manufacturing,1-10,Analyst,UK,North,Webinar,6,6,1.4,1,0,0,1,50,1,31374,148,0,29,Cold
+676,2025-12-31,53,196582,Finance,51-200,CXO,India,South,Referral,6,24,9.0,4,0,0,1,78,0,0,140,1,46,Warm
+677,2026-02-17,46,48679,Healthcare,51-200,Manager,Singapore,East,Webinar,6,24,17.5,2,0,3,0,76,1,18282,92,0,14,Cold
+678,2025-12-10,25,133136,Education,51-200,Analyst,India,East,Paid Ads,4,4,10.3,10,0,1,0,25,0,0,161,0,17,Cold
+679,2026-03-18,44,165901,Finance,11-50,CXO,Singapore,Central,Cold Email,5,15,6.2,7,1,1,0,56,1,27993,63,0,24,Cold
+680,2026-02-21,62,127701,Education,51-200,Manager,USA,West,Cold Email,4,4,24.2,1,0,1,1,6,1,34825,88,0,60,Warm
+681,2026-02-01,53,182462,Manufacturing,51-200,VP,India,East,Webinar,7,14,12.0,2,1,2,0,7,0,0,108,1,35,Cold
+682,2026-04-15,27,79050,SaaS,11-50,Analyst,Australia,East,Social,6,30,8.5,5,0,0,0,39,0,0,35,0,15,Cold
+683,2026-05-05,63,161399,Retail,51-200,Engineer,Germany,West,Social,7,7,5.1,8,3,1,0,63,1,10118,15,1,24,Cold
+684,2025-11-22,63,170084,Finance,201-1000,Engineer,UK,West,Social,5,25,18.1,3,0,1,0,52,0,0,179,0,16,Cold
+685,2026-05-11,29,167604,Agriculture,51-200,CXO,UAE,South,Organic,9,36,5.5,5,2,1,1,14,2,21370,9,1,69,Warm
+686,2026-05-11,56,90097,Retail,11-50,Engineer,USA,East,Social,10,40,3.4,5,0,0,0,66,1,29743,9,0,17,Cold
+687,2026-05-01,39,93710,SaaS,11-50,VP,UAE,East,Referral,3,6,6.4,6,3,1,1,54,2,56092,19,1,60,Warm
+688,2026-02-10,47,83006,Agriculture,1-10,Manager,Germany,North,Webinar,7,35,7.5,8,4,1,0,68,0,0,99,0,4,Cold
+689,2026-04-01,41,128899,Agriculture,11-50,Manager,USA,Central,Referral,5,10,12.7,6,0,1,0,55,1,42115,49,0,11,Cold
+690,2026-04-10,55,156841,Retail,1-10,Manager,UK,East,Paid Ads,3,9,3.3,6,0,1,0,77,0,0,40,0,8,Cold
+691,2025-12-16,64,106570,Healthcare,1000+,Manager,India,South,Social,5,5,3.9,7,4,1,0,32,1,25992,155,0,37,Cold
+692,2025-12-03,56,117246,Manufacturing,11-50,Director,UK,West,Cold Email,5,25,4.1,4,1,1,1,2,0,0,168,1,49,Warm
+693,2025-12-14,62,89442,Retail,201-1000,Manager,UAE,West,Social,8,32,6.2,5,2,1,0,53,0,0,157,0,16,Cold
+694,2026-03-22,62,74242,Healthcare,1-10,CXO,India,Central,Social,6,6,2.6,3,1,1,0,88,0,0,59,0,8,Cold
+695,2026-05-04,25,172923,Healthcare,11-50,Manager,India,North,Referral,7,28,16.1,2,0,0,0,8,0,0,16,0,35,Cold
+696,2025-11-29,32,208612,Manufacturing,11-50,CXO,UAE,East,Trade Show,8,8,1.4,3,0,0,1,87,1,43727,172,0,43,Warm
+697,2026-02-11,53,90408,Healthcare,11-50,Director,UK,North,Webinar,7,21,18.5,5,1,1,0,69,1,34856,98,0,12,Cold
+698,2025-11-26,47,218628,Healthcare,201-1000,CXO,India,East,Webinar,11,33,11.8,2,0,1,0,3,0,0,175,1,59,Warm
+699,2026-04-20,24,153470,Healthcare,1000+,VP,Singapore,East,Trade Show,6,30,3.1,4,1,1,1,48,1,42613,30,1,81,Hot
+700,2025-12-02,26,62732,Education,201-1000,Owner,Singapore,East,Cold Email,9,18,5.8,3,1,0,0,28,0,0,169,0,23,Cold
+701,2026-03-25,44,107349,Retail,1-10,VP,India,Central,Social,8,8,3.6,4,1,2,1,58,1,17172,56,1,42,Warm
+702,2025-12-29,48,26689,Retail,201-1000,Director,USA,East,Trade Show,5,15,12.0,5,2,1,0,68,0,0,142,0,10,Cold
+703,2026-04-30,29,33813,Retail,1-10,CXO,UK,East,Cold Email,4,20,17.2,1,0,1,1,33,0,0,20,0,40,Warm
+704,2026-01-07,29,100629,Agriculture,1000+,CXO,Singapore,North,Social,8,32,39.0,2,0,2,0,43,1,39873,133,0,22,Cold
+705,2026-02-24,27,127254,Agriculture,51-200,VP,India,South,Organic,4,4,9.9,8,0,2,0,3,1,22378,85,0,25,Cold
+706,2025-11-30,46,204439,Finance,11-50,VP,Singapore,Central,Trade Show,7,7,1.5,3,0,0,0,0,1,33198,171,1,46,Warm
+707,2026-04-23,22,55218,Retail,1-10,VP,UK,East,Referral,12,48,2.9,4,0,1,0,68,0,0,27,0,18,Cold
+708,2026-04-09,46,213814,Education,1-10,Director,India,Central,Webinar,5,20,9.5,2,1,0,0,31,2,50434,41,0,36,Cold
+709,2026-01-26,42,77767,Finance,11-50,Director,Australia,East,Trade Show,9,27,6.0,5,1,2,0,79,0,0,114,0,8,Cold
+710,2025-12-26,42,56124,Education,1000+,Owner,India,East,Paid Ads,5,5,11.7,3,0,1,0,52,3,124830,145,0,31,Cold
+711,2025-12-11,51,182475,Healthcare,201-1000,CXO,India,East,Social,5,10,8.6,2,0,0,1,35,0,0,160,0,66,Warm
+712,2026-04-29,44,199225,Agriculture,1000+,Analyst,Australia,East,Webinar,1,5,3.2,3,1,0,1,79,2,73398,21,0,57,Warm
+713,2026-05-18,53,161105,Education,1-10,Owner,Germany,North,Referral,5,5,5.3,5,1,0,0,5,0,0,2,1,24,Cold
+714,2026-03-16,54,51033,Retail,51-200,CXO,Germany,North,Referral,3,6,12.1,4,0,1,0,74,0,0,65,0,12,Cold
+715,2026-05-02,61,50952,Education,11-50,Analyst,UAE,East,Referral,6,18,9.0,5,0,0,0,6,0,0,18,0,22,Cold
+716,2026-03-09,56,112764,Healthcare,51-200,Engineer,UAE,East,Social,7,28,11.8,6,0,1,0,85,1,27501,72,0,14,Cold
+717,2026-02-23,44,126385,Healthcare,11-50,CXO,UAE,East,Organic,13,65,2.0,6,1,1,1,50,1,13421,86,0,59,Warm
+718,2025-11-22,43,249687,Retail,11-50,Owner,India,East,Webinar,5,15,3.4,2,0,5,0,42,0,0,179,0,25,Cold
+719,2026-05-14,32,89456,Manufacturing,51-200,VP,Germany,South,Trade Show,6,18,15.3,2,0,1,1,58,1,26294,6,0,34,Cold
+720,2026-03-23,47,68332,Retail,1-10,VP,USA,West,Webinar,2,4,2.1,5,2,0,0,71,1,40486,58,0,15,Cold
+721,2026-03-20,27,237827,Manufacturing,11-50,Director,Singapore,West,Webinar,7,7,11.3,3,0,1,0,25,2,56232,61,0,49,Warm
+722,2026-02-09,62,59641,Manufacturing,51-200,Director,Germany,North,Referral,9,18,1.9,6,0,2,1,9,0,0,100,1,51,Warm
+723,2026-03-23,58,30940,Education,1-10,CXO,India,East,Organic,5,10,7.4,7,3,3,0,87,1,17347,58,0,8,Cold
+724,2026-01-26,27,120130,Agriculture,1000+,Engineer,Australia,West,Cold Email,10,10,4.6,1,0,1,0,46,0,0,114,0,26,Cold
+725,2025-12-19,55,115243,SaaS,51-200,Owner,USA,West,Social,3,12,3.1,4,1,1,0,25,1,18862,152,1,23,Cold
+726,2026-01-18,27,164425,Agriculture,201-1000,Engineer,USA,South,Webinar,2,4,7.8,3,1,0,0,82,1,10035,122,0,10,Cold
+727,2026-01-21,53,222490,SaaS,51-200,CXO,Australia,Central,Webinar,4,12,14.8,3,1,0,0,3,1,28538,119,1,52,Warm
+728,2026-04-28,25,234902,Finance,51-200,VP,Singapore,West,Organic,8,16,3.8,3,1,2,0,75,1,49605,22,0,39,Cold
+729,2025-12-12,42,90168,Healthcare,51-200,Director,Australia,East,Social,3,9,0.7,8,1,1,0,1,0,0,159,0,34,Cold
+730,2026-02-08,50,245684,Manufacturing,201-1000,Engineer,UAE,West,Social,4,4,6.1,3,1,1,0,59,0,0,101,0,20,Cold
+731,2026-04-20,53,167348,Education,51-200,Director,Australia,Central,Social,5,20,3.1,2,0,2,0,3,3,93807,30,0,62,Warm
+732,2026-01-26,40,40669,Agriculture,11-50,Manager,India,South,Referral,10,40,12.3,5,0,0,0,13,0,0,114,0,13,Cold
+733,2026-02-21,61,236150,Healthcare,1-10,Owner,UAE,North,Cold Email,12,24,4.6,4,1,2,1,29,1,44176,88,1,62,Warm
+734,2025-12-09,55,56049,Agriculture,51-200,CXO,UK,East,Webinar,12,24,3.9,3,0,2,0,16,0,0,162,0,23,Cold
+735,2026-01-24,30,157434,Healthcare,1-10,Director,UK,North,Paid Ads,5,20,5.1,4,1,1,1,4,0,0,116,0,54,Warm
+736,2025-11-29,50,202916,Retail,11-50,Owner,USA,Central,Paid Ads,6,12,14.8,2,0,0,0,61,0,0,172,0,8,Cold
+737,2025-11-26,53,81123,Healthcare,1-10,Owner,USA,Central,Referral,8,8,9.3,2,0,1,0,68,0,0,175,0,8,Cold
+738,2026-04-07,36,85892,Finance,51-200,Director,Germany,West,Webinar,5,10,2.7,2,0,1,0,29,1,9876,43,0,29,Cold
+739,2026-03-28,53,132139,Manufacturing,1-10,VP,Australia,Central,Organic,6,30,2.0,4,1,1,0,62,4,158908,53,0,30,Cold
+740,2026-04-12,60,224091,Education,51-200,VP,UAE,North,Cold Email,3,9,18.3,3,1,1,0,29,0,0,38,0,26,Cold
+741,2026-04-08,57,75310,Retail,201-1000,CXO,UK,West,Webinar,5,10,3.8,4,0,1,0,19,1,36006,42,0,43,Warm
+742,2026-01-17,54,174276,Healthcare,201-1000,Owner,Germany,East,Social,6,18,15.1,2,0,2,0,76,2,62010,123,0,22,Cold
+743,2025-12-01,49,126833,Agriculture,11-50,VP,Germany,South,Paid Ads,4,8,5.9,2,0,0,1,47,2,52426,170,0,33,Cold
+744,2026-02-21,33,50165,Finance,51-200,Engineer,USA,South,Organic,7,28,3.4,4,1,0,0,1,1,21993,88,0,30,Cold
+745,2025-12-26,56,184947,Retail,51-200,CXO,Germany,East,Referral,6,18,3.7,5,2,1,0,62,2,98542,145,1,54,Warm
+746,2026-01-06,37,212319,Agriculture,11-50,Owner,UAE,West,Social,3,9,6.2,8,1,0,0,35,1,40885,134,0,15,Cold
+747,2026-04-03,44,154517,Finance,51-200,Director,USA,North,Referral,7,21,0.7,3,1,0,0,6,0,0,47,0,42,Warm
+748,2025-12-19,35,64680,Agriculture,11-50,Director,UAE,West,Cold Email,9,27,3.5,4,2,0,1,21,0,0,152,0,37,Cold
+749,2026-02-23,35,60038,Agriculture,1000+,Director,UAE,Central,Trade Show,6,18,22.9,4,1,1,0,28,1,10837,86,1,15,Cold
+750,2026-05-18,28,120286,Agriculture,1-10,Owner,Germany,North,Paid Ads,5,10,27.5,5,0,1,0,2,1,41554,2,0,9,Cold
+751,2026-01-11,63,138944,Manufacturing,201-1000,CXO,UK,Central,Cold Email,5,25,3.9,5,1,0,1,65,0,0,129,0,33,Cold
+752,2025-12-13,28,149241,Education,51-200,Manager,Germany,West,Paid Ads,7,14,10.9,4,2,2,0,19,1,23266,158,1,31,Cold
+753,2026-04-06,25,79822,Agriculture,11-50,Analyst,Singapore,South,Referral,7,35,9.2,3,0,1,1,14,0,0,44,1,44,Warm
+754,2026-04-02,62,137672,Retail,51-200,VP,USA,West,Referral,4,16,2.3,3,0,1,0,16,1,26698,48,0,49,Warm
+755,2026-01-08,45,91392,SaaS,1-10,Engineer,UAE,West,Cold Email,9,27,11.0,1,0,2,1,64,0,0,132,1,30,Cold
+756,2025-11-27,40,179386,Healthcare,201-1000,VP,UAE,West,Social,6,12,5.0,4,0,0,0,45,0,0,174,0,30,Cold
+757,2026-04-03,53,204206,Manufacturing,51-200,VP,UK,North,Paid Ads,5,15,7.1,5,1,1,0,73,1,38105,47,0,14,Cold
+758,2026-03-03,38,171854,Finance,1-10,Engineer,UK,North,Referral,5,25,12.6,4,2,0,0,39,0,0,78,0,19,Cold
+759,2026-01-18,27,25280,SaaS,1-10,VP,Australia,West,Trade Show,6,6,5.3,6,3,1,0,61,0,0,122,0,10,Cold
+760,2025-12-18,53,248209,Finance,201-1000,Owner,UK,South,Webinar,6,18,5.2,6,2,0,1,42,0,0,153,0,51,Warm
+761,2026-05-13,29,30347,Retail,11-50,CXO,UAE,South,Webinar,5,20,10.2,2,1,0,0,53,0,0,7,0,14,Cold
+762,2026-04-14,45,249869,Finance,201-1000,Engineer,USA,East,Cold Email,8,32,15.4,6,2,1,0,79,1,43582,36,0,26,Cold
+763,2025-12-10,62,32149,Manufacturing,201-1000,Engineer,Australia,West,Organic,11,11,9.8,8,4,2,0,55,1,8120,161,0,12,Cold
+764,2026-02-14,62,141203,Manufacturing,51-200,CXO,UAE,North,Social,4,12,5.4,3,1,0,0,44,0,0,95,1,16,Cold
+765,2026-01-04,37,48843,Healthcare,11-50,Analyst,Singapore,Central,Referral,6,6,14.3,5,2,0,0,77,1,18861,136,0,12,Cold
+766,2026-05-08,55,46419,Healthcare,51-200,Director,UAE,East,Cold Email,4,20,8.9,2,0,0,0,57,2,25348,12,0,20,Cold
+767,2026-05-03,48,178764,Manufacturing,1000+,Analyst,UK,North,Webinar,4,8,17.7,2,0,0,0,83,1,12070,17,0,15,Cold
+768,2026-01-08,42,188764,Education,1-10,VP,UK,North,Trade Show,9,27,21.0,2,0,0,0,58,0,0,132,1,12,Cold
+769,2026-03-13,28,51603,Education,11-50,Manager,UAE,Central,Cold Email,9,45,9.6,4,1,1,0,61,0,0,68,0,8,Cold
+770,2025-12-02,38,244749,Healthcare,11-50,VP,Australia,North,Paid Ads,1,3,16.9,4,2,2,0,46,1,35462,169,1,23,Cold
+771,2026-03-03,50,97103,Healthcare,11-50,Director,India,East,Paid Ads,3,3,17.2,3,1,2,0,76,3,59277,78,0,14,Cold
+772,2025-12-20,64,96623,Healthcare,51-200,Analyst,Singapore,West,Social,3,15,6.4,1,0,1,0,27,1,43606,151,0,33,Cold
+773,2026-02-11,22,91819,Finance,11-50,Analyst,Singapore,East,Webinar,9,36,17.2,2,0,1,0,48,1,11563,98,1,19,Cold
+774,2026-01-18,52,128771,SaaS,51-200,VP,India,South,Paid Ads,5,20,7.4,2,0,1,1,81,0,0,122,1,27,Cold
+775,2026-01-22,58,65012,Finance,11-50,Analyst,India,North,Paid Ads,7,7,11.8,1,0,2,0,19,0,0,118,0,10,Cold
+776,2026-04-28,62,120574,Retail,1-10,Engineer,UAE,West,Organic,6,18,6.8,3,1,0,0,39,0,0,22,0,16,Cold
+777,2025-12-28,40,72245,Finance,11-50,Engineer,Singapore,East,Social,6,18,1.7,9,0,0,1,2,1,18323,143,1,60,Warm
+778,2025-11-24,27,36569,Education,201-1000,CXO,UK,North,Social,12,24,25.1,0,0,2,0,51,0,0,177,0,15,Cold
+779,2026-03-11,33,107965,Agriculture,51-200,Manager,UAE,North,Referral,4,12,11.5,2,0,1,0,31,2,46518,70,0,22,Cold
+780,2026-03-19,58,176259,Finance,11-50,Engineer,Australia,East,Paid Ads,2,4,12.2,3,0,0,0,50,1,45712,62,0,16,Cold
+781,2026-02-02,59,196695,SaaS,201-1000,CXO,UK,North,Referral,3,9,8.0,5,1,2,1,21,0,0,107,1,71,Hot
+782,2026-01-26,49,104500,Retail,1-10,Director,USA,South,Organic,6,30,17.2,2,0,1,0,74,0,0,114,0,7,Cold
+783,2026-03-12,27,97842,SaaS,11-50,Analyst,Australia,North,Webinar,3,12,6.3,4,1,0,0,88,0,0,69,0,7,Cold
+784,2026-04-01,27,202179,Education,11-50,VP,USA,West,Cold Email,5,10,6.6,3,1,0,0,48,0,0,49,0,26,Cold
+785,2025-11-27,42,178267,Agriculture,1000+,Engineer,Germany,West,Social,7,14,2.7,4,0,0,0,54,1,39450,174,0,30,Cold
+786,2025-12-22,47,212227,Finance,51-200,Analyst,Germany,West,Referral,8,8,8.6,5,2,1,0,41,1,22858,149,0,38,Cold
+787,2026-02-06,23,228872,Retail,51-200,Analyst,Germany,North,Paid Ads,6,12,16.6,7,0,0,0,26,0,0,103,0,24,Cold
+788,2026-03-13,51,209776,SaaS,1-10,Director,USA,South,Organic,6,6,6.4,1,0,1,0,41,1,47324,68,0,29,Cold
+789,2026-03-17,45,235709,Agriculture,1-10,VP,UAE,South,Referral,8,8,2.4,3,0,0,1,44,1,46674,64,1,59,Warm
+790,2026-03-11,22,118749,Healthcare,51-200,VP,UAE,West,Cold Email,7,35,14.2,1,0,0,0,70,1,37404,70,0,24,Cold
+791,2026-02-02,26,113801,SaaS,11-50,Director,USA,Central,Organic,4,20,10.2,6,3,1,0,62,1,9376,107,0,12,Cold
+792,2026-05-19,41,97347,Retail,1000+,Manager,Germany,South,Trade Show,5,15,23.2,4,0,0,1,29,0,0,1,1,51,Warm
+793,2026-01-22,53,77925,Retail,201-1000,Analyst,India,West,Webinar,7,28,3.7,3,1,1,0,55,0,0,118,0,18,Cold
+794,2026-02-06,57,193484,Manufacturing,11-50,Analyst,USA,East,Trade Show,6,18,11.5,2,1,2,0,84,1,29758,103,0,10,Cold
+795,2026-04-24,40,185751,Agriculture,51-200,Analyst,Australia,Central,Webinar,8,32,2.3,3,1,0,0,37,1,33057,26,0,25,Cold
+796,2026-04-05,34,205312,Retail,1000+,CXO,Germany,North,Paid Ads,7,35,7.0,9,1,1,0,76,2,34456,45,1,36,Cold
+797,2026-03-31,63,62662,Manufacturing,11-50,Engineer,UAE,Central,Organic,5,5,8.1,2,0,0,0,42,0,0,50,0,7,Cold
+798,2025-12-05,41,135532,SaaS,51-200,VP,Australia,East,Webinar,1,2,1.5,3,0,1,1,12,1,42501,166,0,74,Hot
+799,2025-12-03,35,74940,SaaS,1000+,Analyst,UAE,South,Webinar,5,5,15.7,3,1,0,0,16,0,0,168,0,29,Cold
+800,2025-12-30,41,225931,SaaS,11-50,Director,Singapore,North,Trade Show,7,28,12.8,3,0,1,0,28,1,40227,141,0,37,Cold
+801,2026-01-17,22,85167,Agriculture,201-1000,Owner,UAE,Central,Social,5,25,10.2,2,0,0,0,52,0,0,123,0,6,Cold
+802,2025-11-30,34,57379,Manufacturing,1-10,Manager,Germany,Central,Paid Ads,4,16,2.4,6,3,1,0,81,1,27254,171,0,4,Cold
+803,2026-01-08,44,153219,Education,51-200,VP,UAE,North,Referral,11,44,4.0,0,0,1,0,35,0,0,132,1,35,Cold
+804,2026-03-11,61,222790,SaaS,201-1000,VP,UK,East,Paid Ads,5,15,13.9,3,1,0,0,25,0,0,70,0,31,Cold
+805,2026-03-16,53,231039,SaaS,51-200,Director,Australia,West,Organic,5,5,6.9,3,1,0,0,58,2,71650,65,1,42,Warm
+806,2026-01-21,55,46621,Education,11-50,VP,USA,East,Organic,5,20,5.9,4,0,0,0,28,1,43370,119,1,20,Cold
+807,2026-03-07,45,98326,SaaS,51-200,VP,Australia,North,Organic,6,30,16.9,3,0,0,1,39,0,0,74,0,40,Warm
+808,2026-02-28,26,59543,Retail,1-10,VP,Australia,South,Webinar,4,20,7.8,3,0,0,0,19,0,0,81,0,20,Cold
+809,2025-11-26,38,94269,Finance,11-50,Engineer,India,South,Paid Ads,7,14,2.6,4,1,1,0,26,1,33699,175,0,19,Cold
+810,2025-12-08,64,145114,Manufacturing,11-50,CXO,UAE,South,Paid Ads,9,18,13.8,0,0,1,0,4,1,27735,163,1,25,Cold
+811,2026-01-31,23,88128,Retail,51-200,Analyst,Australia,Central,Organic,4,16,2.3,6,0,0,0,51,2,20642,109,1,19,Cold
+812,2026-03-22,59,40191,Finance,11-50,Analyst,UAE,South,Trade Show,4,4,7.0,2,0,0,0,43,1,37276,59,1,10,Cold
+813,2026-03-01,51,139756,Manufacturing,11-50,Director,UK,West,Cold Email,3,3,8.7,5,1,0,0,15,1,18987,80,0,23,Cold
+814,2026-03-22,34,36881,Finance,201-1000,Owner,Australia,Central,Social,10,50,11.8,4,2,3,0,67,0,0,59,0,8,Cold
+815,2026-03-05,55,76006,Healthcare,11-50,Analyst,Germany,West,Organic,5,25,1.8,6,1,0,0,18,0,0,76,0,19,Cold
+816,2026-03-15,57,25116,SaaS,11-50,Analyst,India,West,Paid Ads,8,24,0.5,5,2,2,0,59,1,20698,66,0,10,Cold
+817,2026-03-01,23,44534,Finance,11-50,CXO,USA,North,Webinar,5,15,0.6,3,1,0,0,10,0,0,80,0,24,Cold
+818,2026-02-19,26,123171,Education,1-10,VP,UAE,North,Cold Email,4,12,18.4,5,2,1,1,2,2,94964,90,0,69,Warm
+819,2026-01-24,50,216410,Manufacturing,51-200,Manager,Germany,West,Organic,6,6,1.5,4,1,1,0,11,1,18028,116,1,37,Cold
+820,2025-12-12,64,199290,Agriculture,11-50,Manager,USA,West,Paid Ads,5,10,21.6,9,0,2,1,47,1,38132,159,0,24,Cold
+821,2026-02-14,23,47236,SaaS,1-10,CXO,Singapore,West,Referral,3,6,14.8,5,1,0,0,16,0,0,95,0,28,Cold
+822,2026-04-12,50,32838,SaaS,1000+,VP,India,East,Organic,5,25,3.1,4,0,2,0,29,0,0,38,1,29,Cold
+823,2026-04-16,27,101069,Finance,201-1000,CXO,USA,East,Referral,8,24,0.8,3,0,1,1,48,1,31175,34,1,70,Hot
+824,2026-01-23,49,171757,Retail,51-200,Manager,Germany,North,Trade Show,5,20,7.4,1,0,1,0,57,0,0,117,0,16,Cold
+825,2025-11-22,48,193014,Manufacturing,201-1000,VP,India,South,Webinar,7,7,4.6,5,0,2,1,70,0,0,179,0,39,Cold
+826,2026-03-26,25,210203,Agriculture,1000+,Owner,UK,East,Webinar,7,35,17.1,6,0,2,0,36,1,22808,55,0,29,Cold
+827,2026-05-04,51,101996,Healthcare,11-50,Director,Australia,North,Webinar,8,40,8.6,3,1,1,1,9,0,0,16,1,57,Warm
+828,2026-05-05,60,62800,Finance,51-200,Director,Australia,North,Social,6,18,7.1,2,1,0,0,88,1,15394,15,0,9,Cold
+829,2026-03-31,59,30928,Manufacturing,51-200,Manager,Australia,North,Webinar,5,10,5.9,3,1,1,0,69,1,28761,50,0,8,Cold
+830,2025-11-30,23,58044,Retail,11-50,CXO,UK,South,Webinar,12,60,11.8,1,0,0,0,74,1,49772,171,0,19,Cold
+831,2025-12-31,32,39661,Agriculture,11-50,Analyst,India,Central,Social,9,45,6.6,5,1,0,0,83,0,0,140,1,3,Cold
+832,2025-12-30,32,218680,Retail,1-10,Manager,Singapore,West,Paid Ads,4,12,24.5,1,0,1,0,63,2,22220,141,0,18,Cold
+833,2026-03-21,41,85392,Education,51-200,CXO,UK,Central,Organic,12,24,1.4,5,1,0,0,89,1,42001,60,0,18,Cold
+834,2025-11-30,28,210203,Manufacturing,201-1000,Analyst,Singapore,South,Webinar,6,24,5.4,2,0,0,0,46,1,19142,171,0,29,Cold
+835,2026-03-08,58,149460,SaaS,201-1000,Owner,India,East,Referral,4,8,10.6,5,2,0,0,50,1,24100,73,1,24,Cold
+836,2026-03-09,55,146261,Education,11-50,Director,UAE,Central,Paid Ads,6,24,9.6,5,0,0,1,53,0,0,72,1,27,Cold
+837,2025-12-03,56,127328,Retail,11-50,Director,UAE,South,Organic,5,25,24.5,2,1,3,0,45,0,0,168,0,11,Cold
+838,2026-01-04,30,209319,Manufacturing,11-50,VP,Australia,West,Social,7,21,3.7,3,0,0,0,39,1,10952,136,0,28,Cold
+839,2026-03-29,22,34776,Agriculture,51-200,CXO,India,West,Cold Email,5,5,0.2,3,0,0,0,29,1,14067,52,0,21,Cold
+840,2026-01-23,61,45870,Agriculture,1000+,VP,UK,Central,Cold Email,7,21,14.1,5,2,1,0,71,1,21926,117,0,11,Cold
+841,2026-03-18,34,120262,Agriculture,201-1000,Owner,Australia,Central,Organic,4,20,8.3,7,1,1,0,29,1,43594,63,0,13,Cold
+842,2026-01-29,50,113758,Finance,1000+,Owner,UK,West,Referral,3,6,14.1,6,1,1,0,81,0,0,111,0,13,Cold
+843,2026-04-25,61,147759,Finance,201-1000,Manager,UAE,East,Cold Email,4,20,9.3,8,1,2,0,67,0,0,25,0,12,Cold
+844,2026-05-12,23,191004,Healthcare,1000+,CXO,USA,Central,Webinar,11,22,0.4,2,0,0,0,89,0,0,8,1,37,Cold
+845,2025-11-28,22,157197,Agriculture,11-50,Director,Singapore,West,Cold Email,7,28,9.7,2,0,0,0,58,2,47128,173,0,21,Cold
+846,2026-05-07,22,82926,Finance,1-10,Owner,USA,South,Cold Email,5,20,3.7,1,0,0,0,53,0,0,13,0,9,Cold
+847,2026-03-09,28,98640,Education,1-10,Manager,UAE,West,Referral,6,6,5.4,9,1,3,0,30,0,0,72,0,20,Cold
+848,2026-04-15,24,194274,Healthcare,11-50,Director,Australia,East,Trade Show,2,2,6.4,8,4,1,1,61,1,29755,35,1,54,Warm
+849,2026-05-17,57,70330,Education,11-50,CXO,UAE,South,Paid Ads,6,30,2.3,2,0,2,0,52,1,19952,3,0,15,Cold
+850,2026-01-05,48,138440,Retail,1-10,Engineer,Germany,East,Organic,9,36,3.6,4,2,2,1,35,0,0,135,0,48,Warm
+851,2026-03-30,64,146228,Education,1000+,Analyst,USA,West,Social,5,20,12.4,7,3,1,0,6,1,36110,51,1,49,Warm
+852,2025-12-28,56,193809,SaaS,1-10,VP,UK,Central,Organic,5,10,12.3,1,0,0,0,0,1,44190,143,0,37,Cold
+853,2026-02-10,63,185729,SaaS,1000+,Director,Singapore,East,Paid Ads,8,8,1.3,4,1,0,0,20,0,0,99,1,50,Warm
+854,2026-01-24,32,129552,Healthcare,201-1000,CXO,USA,North,Organic,4,8,8.4,8,4,1,0,63,0,0,116,1,18,Cold
+855,2026-01-20,34,94562,Finance,51-200,VP,UAE,Central,Paid Ads,5,15,13.3,0,0,0,0,82,1,24651,120,0,9,Cold
+856,2026-04-15,58,107778,Manufacturing,51-200,Owner,Germany,East,Referral,3,12,7.8,3,0,0,0,84,1,30624,35,0,9,Cold
+857,2026-02-27,32,117607,Healthcare,11-50,Owner,UK,South,Organic,7,14,8.8,5,1,0,0,47,0,0,82,0,12,Cold
+858,2025-12-31,24,74317,SaaS,51-200,CXO,Singapore,West,Webinar,7,14,1.4,4,0,1,1,77,1,34398,140,1,57,Warm
+859,2026-04-08,50,165716,Healthcare,1-10,CXO,UK,South,Social,5,10,16.6,7,2,0,0,0,0,0,42,0,33,Cold
+860,2026-04-29,56,71885,Finance,1000+,Owner,UK,South,Organic,5,25,2.5,5,2,0,0,79,0,0,21,0,10,Cold
+861,2026-03-06,63,170952,Finance,11-50,Manager,Germany,Central,Social,7,28,5.2,2,0,0,0,86,1,18121,75,0,10,Cold
+862,2025-12-10,61,194085,Manufacturing,11-50,Engineer,Singapore,Central,Referral,6,30,13.4,4,0,1,1,36,0,0,161,1,44,Warm
+863,2026-03-23,27,241413,Retail,51-200,Engineer,Australia,East,Cold Email,6,6,20.7,3,0,0,1,4,2,42680,58,1,84,Hot
+864,2026-03-12,55,51754,Manufacturing,51-200,Analyst,UAE,South,Webinar,4,12,5.6,4,0,0,1,64,1,31897,69,0,26,Cold
+865,2026-04-27,58,195939,Manufacturing,11-50,Owner,UAE,Central,Referral,4,12,28.7,4,0,0,1,1,0,0,23,1,39,Cold
+866,2026-01-09,52,44346,Education,51-200,CXO,Singapore,North,Organic,7,21,8.0,6,2,1,0,57,0,0,131,0,14,Cold
+867,2026-03-20,57,100880,Finance,1-10,Director,USA,West,Cold Email,6,12,7.3,2,0,2,0,28,0,0,61,0,17,Cold
+868,2026-04-19,58,64665,Education,51-200,VP,USA,East,Social,4,4,2.9,4,1,0,0,48,0,0,31,0,17,Cold
+869,2026-05-01,41,61513,Retail,11-50,VP,Germany,Central,Webinar,8,8,5.3,3,1,1,1,82,0,0,19,0,27,Cold
+870,2026-03-24,23,64452,Manufacturing,11-50,Owner,UAE,East,Cold Email,4,16,8.5,8,2,1,0,13,0,0,57,0,11,Cold
+871,2026-04-13,41,34886,SaaS,1-10,Owner,UAE,Central,Cold Email,4,12,10.7,5,0,0,0,3,0,0,37,0,11,Cold
+872,2026-02-20,30,210199,SaaS,11-50,Engineer,USA,North,Referral,5,5,10.3,6,2,1,0,51,0,0,89,0,23,Cold
+873,2026-03-04,26,38753,Agriculture,11-50,CXO,Singapore,West,Organic,10,20,4.8,12,3,0,1,62,0,0,77,0,27,Cold
+874,2026-02-20,27,114663,Finance,11-50,Analyst,UK,North,Webinar,8,40,18.2,5,0,2,0,26,0,0,89,0,15,Cold
+875,2026-03-15,51,182311,Manufacturing,1-10,Owner,Australia,West,Social,6,18,7.5,3,1,1,1,14,1,41454,66,0,52,Warm
+876,2026-05-02,43,247837,Manufacturing,1-10,Analyst,Singapore,North,Referral,7,35,7.1,3,0,1,1,63,0,0,18,1,43,Warm
+877,2025-12-31,45,217083,Manufacturing,51-200,Manager,Australia,Central,Social,7,7,2.7,5,0,0,0,62,0,0,140,0,15,Cold
+878,2026-02-10,54,55872,Retail,1-10,Analyst,UAE,West,Trade Show,3,3,11.5,1,0,2,0,85,1,23754,99,0,6,Cold
+879,2026-04-16,45,247241,Retail,51-200,Owner,Germany,North,Paid Ads,8,24,6.8,4,0,1,0,77,1,43180,34,0,18,Cold
+880,2026-05-06,49,172046,SaaS,1000+,VP,USA,Central,Cold Email,8,32,5.6,4,1,2,0,65,1,38925,14,1,38,Cold
+881,2025-12-02,25,65402,Agriculture,11-50,Manager,UK,South,Trade Show,5,25,1.9,2,0,0,0,1,2,26660,169,1,19,Cold
+882,2025-12-05,58,125964,Retail,1000+,Analyst,Australia,East,Webinar,7,21,2.0,0,0,1,0,23,1,43057,166,1,52,Warm
+883,2026-04-16,41,231523,Manufacturing,1-10,Director,UK,North,Cold Email,6,12,9.2,5,1,0,0,58,1,9630,34,0,16,Cold
+884,2026-03-05,28,113406,Finance,1-10,Engineer,India,North,Social,5,15,20.1,3,0,1,0,41,0,0,76,0,10,Cold
+885,2026-02-04,56,66318,Retail,51-200,Owner,USA,South,Cold Email,5,10,6.0,6,0,0,0,4,1,28979,105,0,25,Cold
+886,2026-03-02,53,221893,Healthcare,201-1000,VP,UAE,East,Trade Show,6,6,6.0,3,1,1,0,50,1,34449,79,1,39,Cold
+887,2025-12-21,24,239419,SaaS,201-1000,CXO,UAE,East,Trade Show,5,5,11.6,2,0,1,0,68,0,0,150,0,27,Cold
+888,2026-02-05,30,244509,Retail,1-10,Engineer,Australia,Central,Trade Show,10,40,16.2,2,0,0,0,65,0,0,104,0,16,Cold
+889,2026-04-02,22,240034,SaaS,201-1000,Owner,Australia,North,Trade Show,9,36,4.4,1,0,2,0,83,2,35582,48,0,25,Cold
+890,2025-12-31,33,221393,Education,11-50,Manager,Germany,West,Paid Ads,6,6,2.8,1,0,0,1,13,1,21087,140,1,66,Warm
+891,2025-12-14,26,127260,Finance,11-50,Owner,Germany,North,Organic,3,9,6.6,1,0,0,0,85,0,0,157,0,5,Cold
+892,2026-05-07,52,68267,Agriculture,1-10,VP,Singapore,South,Paid Ads,4,20,10.2,6,2,2,0,47,3,142707,13,0,19,Cold
+893,2025-12-18,44,163860,Finance,1000+,Owner,India,North,Paid Ads,3,15,0.6,1,0,1,1,27,3,132147,153,1,77,Hot
+894,2026-01-14,64,74679,Retail,1-10,Analyst,UAE,North,Cold Email,7,21,5.0,8,2,1,0,77,0,0,126,0,6,Cold
+895,2025-12-06,54,131459,Manufacturing,201-1000,Analyst,Germany,East,Webinar,7,7,6.1,7,3,0,0,9,2,70782,165,1,41,Warm
+896,2025-12-08,48,172616,Agriculture,51-200,Owner,Singapore,Central,Webinar,5,20,5.5,4,1,0,1,2,0,0,163,0,48,Warm
+897,2026-05-11,43,237980,Finance,51-200,CXO,Singapore,West,Organic,8,24,1.7,1,0,1,0,65,1,39500,9,0,45,Warm
+898,2026-03-02,24,90043,SaaS,51-200,Manager,UAE,Central,Cold Email,5,25,5.0,3,0,0,0,65,4,33676,79,1,23,Cold
+899,2026-05-07,25,81680,Healthcare,201-1000,Owner,UAE,East,Referral,2,6,6.2,3,0,1,0,8,0,0,13,0,31,Cold
+900,2026-05-17,48,190313,Agriculture,1-10,Analyst,UAE,North,Trade Show,11,44,3.2,2,0,3,1,79,0,0,3,0,20,Cold
+901,2025-12-06,22,26453,Finance,1-10,CXO,UAE,South,Organic,8,24,8.6,2,1,1,0,75,4,110840,165,0,21,Cold
+902,2026-04-05,23,152444,Agriculture,51-200,Manager,USA,Central,Referral,4,12,12.9,5,0,2,0,71,1,28533,45,0,12,Cold
+903,2026-05-09,31,192831,Finance,11-50,Analyst,USA,North,Organic,8,16,13.2,3,1,1,0,35,2,57670,11,0,30,Cold
+904,2025-12-02,60,148954,SaaS,1-10,Engineer,Singapore,North,Paid Ads,2,6,3.9,4,0,1,0,83,0,0,169,0,6,Cold
+905,2026-03-08,41,111389,Agriculture,1-10,Engineer,UAE,Central,Social,5,10,10.1,0,0,1,0,11,0,0,73,0,12,Cold
+906,2026-04-28,52,211423,Education,11-50,Analyst,USA,North,Webinar,8,24,9.5,2,0,0,1,70,2,75888,22,0,54,Warm
+907,2026-04-04,39,108482,Education,1-10,Analyst,Australia,Central,Webinar,6,30,23.2,4,1,0,0,75,1,6474,46,1,7,Cold
+908,2026-05-17,29,184869,Agriculture,1-10,CXO,Australia,West,Paid Ads,6,12,10.1,2,0,2,1,46,0,0,3,1,35,Cold
+909,2026-01-18,37,129431,Retail,1000+,Analyst,UAE,West,Paid Ads,3,9,10.6,4,1,0,0,31,1,18731,122,0,32,Cold
+910,2025-12-03,25,30979,Agriculture,11-50,Engineer,USA,East,Cold Email,9,45,14.7,3,1,1,0,42,0,0,168,0,7,Cold
+911,2026-03-10,55,144366,Retail,1000+,Owner,Australia,North,Social,4,4,2.2,3,1,0,1,4,1,31831,71,1,75,Hot
+912,2025-12-16,29,36128,Agriculture,1000+,Engineer,USA,East,Trade Show,5,10,7.3,6,2,2,1,2,0,0,155,1,51,Warm
+913,2026-03-19,38,234465,Retail,1-10,Manager,Germany,Central,Trade Show,6,18,21.0,4,1,1,0,30,0,0,62,0,19,Cold
+914,2026-02-26,64,160350,Finance,51-200,Manager,Australia,Central,Webinar,4,12,21.2,5,1,2,0,1,1,43891,83,0,32,Cold
+915,2026-04-11,47,108707,Education,51-200,CXO,Germany,East,Organic,6,12,5.0,2,0,1,0,57,2,72812,39,0,34,Cold
+916,2026-05-19,41,134393,SaaS,51-200,Analyst,USA,Central,Trade Show,2,8,20.6,5,1,3,0,57,0,0,1,0,10,Cold
+917,2026-04-20,45,164315,SaaS,1-10,VP,India,West,Trade Show,7,21,5.6,9,4,0,0,76,0,0,30,0,13,Cold
+918,2026-02-04,55,83541,Education,1-10,VP,UK,North,Webinar,4,8,8.8,8,0,0,1,24,1,23236,105,1,42,Warm
+919,2026-05-02,32,89888,SaaS,1-10,Engineer,UAE,West,Organic,9,27,1.5,4,0,0,1,73,1,35922,18,0,37,Cold
+920,2025-12-24,49,119197,Manufacturing,51-200,Manager,Singapore,West,Cold Email,9,45,17.7,2,0,1,0,27,0,0,147,0,20,Cold
+921,2025-12-06,59,83178,Agriculture,1000+,Engineer,USA,East,Social,6,30,5.4,6,3,1,0,48,1,43566,165,1,21,Cold
+922,2026-03-29,46,195529,Manufacturing,51-200,CXO,USA,West,Paid Ads,7,14,1.8,2,0,1,0,72,1,20839,52,0,21,Cold
+923,2026-04-01,41,48358,Finance,51-200,Manager,UAE,Central,Paid Ads,3,3,6.3,4,2,1,0,31,0,0,49,1,10,Cold
+924,2026-04-19,28,210987,Healthcare,1000+,Director,USA,East,Trade Show,8,8,0.4,5,1,0,0,10,1,27842,31,1,70,Hot
+925,2026-03-07,32,103418,Manufacturing,51-200,Analyst,India,South,Referral,3,9,11.2,6,1,0,1,73,2,16002,74,0,33,Cold
+926,2025-12-09,62,151275,Manufacturing,1-10,VP,Germany,Central,Trade Show,4,16,15.5,3,1,2,0,25,0,0,162,0,11,Cold
+927,2026-03-11,45,60495,Finance,201-1000,Manager,Germany,Central,Cold Email,5,5,2.8,9,2,2,0,19,2,22566,70,0,25,Cold
+928,2026-01-02,34,111708,Retail,11-50,Analyst,USA,West,Paid Ads,8,24,2.7,3,1,1,0,61,1,32508,138,1,16,Cold
+929,2026-03-23,39,194784,Manufacturing,1-10,VP,USA,West,Organic,7,14,10.7,5,2,0,0,48,0,0,58,0,15,Cold
+930,2026-02-28,46,85906,Education,51-200,VP,USA,North,Webinar,12,60,11.6,2,0,1,1,2,0,0,81,1,62,Warm
+931,2026-02-20,45,54762,Manufacturing,1000+,Analyst,UK,East,Referral,10,40,4.1,6,0,0,0,82,1,5360,89,0,17,Cold
+932,2025-12-09,52,142431,SaaS,11-50,Manager,India,North,Trade Show,6,18,3.2,4,2,1,0,46,1,41741,162,0,19,Cold
+933,2026-02-19,33,61560,Manufacturing,11-50,Analyst,India,East,Referral,6,18,13.6,7,2,1,0,24,1,20061,90,0,18,Cold
+934,2026-01-31,49,95818,Education,1-10,CXO,UK,Central,Paid Ads,4,4,1.6,2,1,0,0,7,0,0,109,0,20,Cold
+935,2025-12-18,41,126353,Retail,1-10,Director,India,South,Social,5,15,4.8,1,0,0,0,61,3,103872,153,0,30,Cold
+936,2025-12-02,62,151921,Education,1-10,Analyst,UK,Central,Trade Show,5,10,3.1,6,2,0,0,68,2,80514,169,0,15,Cold
+937,2025-12-10,28,168859,Finance,51-200,Manager,UAE,North,Cold Email,4,4,10.5,2,0,3,0,67,0,0,161,0,12,Cold
+938,2026-05-01,28,177246,Finance,201-1000,Owner,India,North,Social,2,4,3.4,6,1,0,0,57,0,0,19,0,13,Cold
+939,2026-04-29,41,214964,Education,1-10,Manager,UAE,Central,Trade Show,12,48,14.9,6,0,1,1,78,0,0,21,0,27,Cold
+940,2026-03-02,43,39867,Finance,11-50,CXO,UAE,North,Social,3,9,4.6,3,0,0,0,54,2,66912,79,1,17,Cold
+941,2026-03-18,51,106522,Finance,1-10,VP,UAE,West,Trade Show,6,30,9.2,2,0,0,0,21,0,0,63,0,17,Cold
+942,2026-01-18,39,25240,Healthcare,1-10,Manager,UAE,West,Referral,3,6,3.4,1,0,0,0,19,0,0,122,0,19,Cold
+943,2026-03-03,61,27124,Agriculture,51-200,Director,Singapore,South,Organic,9,36,8.0,2,1,0,0,34,2,65238,78,0,20,Cold
+944,2026-03-07,42,72762,Agriculture,51-200,Analyst,India,North,Cold Email,3,9,3.8,5,2,2,1,65,2,45034,74,1,28,Cold
+945,2026-05-03,27,159582,SaaS,51-200,Engineer,USA,South,Trade Show,7,35,2.6,5,0,1,0,2,0,0,17,1,39,Cold
+946,2026-03-18,27,226265,Education,11-50,Director,UK,North,Social,5,25,11.6,4,1,0,1,27,2,73818,63,1,73,Hot
+947,2026-02-06,63,199046,SaaS,51-200,VP,UAE,West,Cold Email,5,20,3.3,3,0,0,0,38,2,45730,103,0,44,Warm
+948,2026-01-15,27,170415,Healthcare,1-10,Manager,Australia,Central,Webinar,5,15,3.4,6,2,0,0,51,2,85918,125,1,31,Cold
+949,2026-04-19,62,200086,Agriculture,1-10,Engineer,Australia,Central,Cold Email,5,15,7.4,4,2,0,0,13,1,8197,31,0,19,Cold
+950,2026-01-31,33,63691,Retail,1000+,Manager,UAE,Central,Organic,9,36,8.4,3,1,2,0,8,1,42394,109,0,44,Warm
+951,2026-02-06,26,213962,Healthcare,201-1000,VP,UK,West,Organic,9,45,2.5,5,2,1,0,81,0,0,103,1,27,Cold
+952,2026-03-30,35,225309,Retail,1000+,Owner,UK,Central,Organic,5,10,9.9,5,1,0,0,8,1,15398,51,0,49,Warm
+953,2025-12-11,48,46387,Education,1000+,CXO,India,West,Social,4,20,3.6,7,2,0,0,7,0,0,160,0,40,Warm
+954,2026-03-01,40,130740,Finance,51-200,CXO,Germany,West,Trade Show,6,30,1.9,7,1,0,0,17,0,0,80,0,32,Cold
+955,2026-04-02,55,211758,Manufacturing,1000+,Owner,Germany,Central,Paid Ads,6,6,5.3,0,0,0,0,30,3,25014,48,0,34,Cold
+956,2026-01-13,48,132120,Agriculture,11-50,Manager,USA,South,Referral,4,8,5.3,3,0,3,0,19,1,17018,127,0,19,Cold
+957,2026-04-16,39,214106,Finance,1-10,Owner,Singapore,East,Webinar,4,8,9.3,3,1,1,0,73,0,0,34,0,13,Cold
+958,2026-01-27,49,235496,Education,1-10,VP,Singapore,Central,Paid Ads,8,24,23.7,6,1,1,0,11,0,0,113,0,25,Cold
+959,2026-01-17,63,131799,SaaS,1-10,Director,UK,South,Referral,5,10,7.3,6,2,2,1,12,0,0,123,0,56,Warm
+960,2026-02-27,39,38384,Retail,1-10,Manager,Australia,South,Referral,8,16,10.3,5,2,1,0,10,0,0,82,0,22,Cold
+961,2026-04-13,28,101511,Agriculture,11-50,Engineer,India,North,Cold Email,5,5,1.4,6,1,1,1,58,1,41390,37,0,29,Cold
+962,2026-04-03,39,73415,Agriculture,51-200,Owner,Australia,South,Trade Show,4,4,15.4,5,1,1,0,79,1,40548,47,0,5,Cold
+963,2026-04-10,58,131675,Manufacturing,201-1000,CXO,Singapore,East,Organic,7,21,6.1,3,1,0,1,14,1,22018,40,0,70,Hot
+964,2026-04-29,31,156798,Healthcare,51-200,Analyst,USA,Central,Webinar,6,12,2.1,1,0,0,0,49,1,47186,21,0,33,Cold
+965,2025-11-22,62,129377,Retail,1-10,VP,UAE,North,Social,3,9,15.0,3,0,0,0,33,0,0,179,0,13,Cold
+966,2025-12-20,47,68984,Education,51-200,Engineer,UK,West,Social,6,12,6.3,7,2,0,1,55,1,18049,151,1,42,Warm
+967,2026-02-15,47,92762,Education,11-50,Director,Singapore,West,Trade Show,7,14,13.3,4,1,1,0,58,0,0,94,0,13,Cold
+968,2025-12-24,35,177893,Retail,1-10,Engineer,USA,Central,Trade Show,5,25,25.5,3,0,1,1,25,0,0,147,0,38,Cold
+969,2026-01-22,61,31071,Manufacturing,11-50,CXO,USA,West,Organic,3,15,1.6,3,0,1,1,54,0,0,118,0,23,Cold
+970,2026-01-30,23,73170,Manufacturing,11-50,Analyst,UK,North,Social,7,14,3.5,5,1,1,0,4,0,0,110,0,17,Cold
+971,2026-01-11,34,225776,Finance,11-50,VP,USA,East,Trade Show,6,6,11.7,9,1,0,0,43,1,40970,129,0,28,Cold
+972,2026-02-06,39,47310,Agriculture,201-1000,Manager,UK,Central,Social,6,30,6.6,4,1,0,0,87,1,30471,103,1,6,Cold
+973,2026-02-08,42,118317,SaaS,201-1000,VP,UAE,Central,Social,9,36,0.4,3,0,1,0,80,1,21184,101,0,19,Cold
+974,2026-04-25,42,71571,Retail,51-200,Director,UAE,West,Paid Ads,7,21,4.9,6,0,0,0,4,1,28623,25,0,34,Cold
+975,2026-01-30,28,48546,SaaS,1-10,Engineer,Germany,Central,Organic,7,28,5.5,2,0,0,0,5,0,0,110,0,18,Cold
+976,2026-03-01,31,120115,Manufacturing,201-1000,Owner,USA,West,Cold Email,3,6,6.3,6,0,1,0,74,1,19368,80,1,9,Cold
+977,2026-04-05,26,142324,Manufacturing,51-200,VP,USA,North,Webinar,4,12,3.4,2,0,2,1,18,0,0,45,1,55,Warm
+978,2026-02-22,46,64631,Agriculture,1-10,VP,Australia,Central,Organic,6,12,18.1,2,0,0,0,59,0,0,87,0,4,Cold
+979,2025-12-21,37,42503,Finance,51-200,CXO,USA,North,Paid Ads,4,16,1.4,4,0,1,0,48,3,77379,150,0,23,Cold
+980,2026-02-26,46,55305,Retail,11-50,CXO,India,South,Social,7,7,8.9,6,1,2,0,36,0,0,83,0,18,Cold
+981,2026-02-23,47,171597,Finance,11-50,CXO,Germany,South,Referral,5,15,4.1,3,1,1,0,27,1,43431,86,0,42,Warm
+982,2026-04-06,52,218563,SaaS,1-10,Engineer,India,West,Paid Ads,1,5,3.9,3,1,1,0,67,0,0,44,0,12,Cold
+983,2025-12-26,45,65565,Manufacturing,51-200,Owner,UK,North,Cold Email,5,5,16.5,7,0,1,0,23,1,10321,145,0,10,Cold
+984,2026-04-27,49,97089,Manufacturing,1-10,Engineer,Singapore,West,Cold Email,7,7,5.3,4,0,0,0,68,3,45027,23,0,18,Cold
+985,2025-12-21,47,102358,Agriculture,1-10,Analyst,USA,Central,Referral,5,25,8.9,6,3,1,0,20,0,0,150,0,11,Cold
+986,2025-12-04,50,106170,Healthcare,1-10,VP,UAE,West,Trade Show,7,35,12.3,3,0,0,0,79,2,54584,167,0,14,Cold
+987,2026-04-18,48,79967,Healthcare,1000+,VP,Germany,South,Cold Email,10,30,6.9,9,1,0,1,63,4,40256,32,1,72,Hot
+988,2026-02-09,35,37435,SaaS,11-50,VP,UK,Central,Paid Ads,3,3,16.7,7,0,1,0,49,2,90082,100,0,14,Cold
+989,2026-02-04,32,143160,Healthcare,11-50,VP,UAE,South,Referral,3,9,1.9,2,0,1,0,8,1,25742,105,0,46,Warm
+990,2025-12-16,55,105408,Finance,11-50,Engineer,UAE,West,Trade Show,5,10,9.3,3,1,3,0,19,1,35199,155,0,22,Cold
+991,2026-03-22,36,102008,Education,201-1000,Director,UK,East,Organic,4,12,23.9,4,0,1,0,56,1,38866,59,1,17,Cold
+992,2026-01-19,45,84581,Education,51-200,Manager,USA,North,Organic,3,3,8.7,4,0,0,0,51,0,0,121,0,10,Cold
+993,2026-05-02,30,234101,SaaS,1000+,VP,Australia,North,Cold Email,4,20,1.1,7,3,1,0,9,2,40010,18,1,72,Hot
+994,2025-12-24,40,162359,Retail,11-50,Engineer,USA,North,Webinar,5,20,9.5,3,0,1,0,8,1,38050,147,0,35,Cold
+995,2026-01-04,44,119205,Finance,1-10,Director,Australia,Central,Paid Ads,7,28,18.6,0,0,2,0,54,0,0,136,0,8,Cold
+996,2026-04-11,48,71212,Healthcare,51-200,Analyst,Germany,Central,Webinar,7,21,4.9,3,1,0,0,33,0,0,39,0,20,Cold
+997,2026-04-27,44,205252,SaaS,11-50,Owner,Australia,East,Paid Ads,5,10,4.9,2,0,0,1,42,3,58149,23,1,60,Warm
+998,2026-05-01,37,224882,Education,201-1000,Manager,UK,Central,Referral,14,70,11.4,5,1,0,0,54,0,0,19,0,32,Cold
+999,2025-12-22,63,32271,Education,201-1000,CXO,Germany,North,Paid Ads,6,12,9.9,4,1,1,0,76,1,20476,149,0,9,Cold
+1000,2026-01-30,44,234174,Finance,11-50,Engineer,UAE,Central,Cold Email,7,14,7.1,5,2,0,0,22,0,0,110,0,27,Cold
+1001,2026-03-14,56,182369,Healthcare,1000+,Manager,UK,South,Cold Email,8,40,3.6,6,1,0,0,62,0,0,67,1,30,Cold
+1002,2026-02-10,53,47461,Education,51-200,Director,USA,North,Social,8,8,4.5,1,0,0,0,77,2,22752,99,0,14,Cold
+1003,2026-02-09,46,194460,SaaS,11-50,Manager,Germany,West,Organic,6,6,2.7,5,1,2,0,82,1,31727,100,0,17,Cold
+1004,2026-05-02,60,49165,Finance,11-50,Manager,UAE,South,Referral,6,24,0.9,3,0,0,0,87,1,47038,18,0,10,Cold
+1005,2026-03-02,27,36443,Education,1-10,Manager,USA,South,Paid Ads,3,6,15.4,6,1,2,0,0,1,9541,79,0,14,Cold
+1006,2026-01-30,61,50948,Agriculture,201-1000,Manager,Singapore,West,Cold Email,6,18,11.8,4,0,1,0,6,2,35224,110,0,25,Cold
+1007,2026-01-31,58,128462,Retail,1-10,VP,UAE,South,Webinar,4,12,11.0,2,0,1,0,78,0,0,109,0,9,Cold
+1008,2026-04-17,43,164403,Manufacturing,11-50,VP,USA,West,Social,13,65,10.8,5,1,2,0,18,1,11778,33,0,32,Cold
+1009,2025-12-04,53,116648,Retail,51-200,Analyst,Australia,North,Social,4,16,5.7,3,0,0,0,26,0,0,167,1,20,Cold
+1010,2026-04-30,44,52443,SaaS,1-10,Engineer,India,North,Trade Show,5,15,5.1,7,2,0,1,42,1,14670,20,0,32,Cold
+1011,2025-12-16,33,69812,Healthcare,1-10,CXO,UAE,South,Paid Ads,7,21,2.1,1,0,3,0,59,1,33613,155,0,16,Cold
+1012,2025-11-24,56,216786,Agriculture,51-200,Analyst,Germany,West,Organic,6,24,12.5,5,2,0,0,3,0,0,177,1,24,Cold
+1013,2026-01-05,32,241590,Manufacturing,1-10,Engineer,UAE,South,Social,6,12,33.6,3,1,2,0,58,0,0,135,0,9,Cold
+1014,2026-02-09,35,194711,Finance,11-50,Analyst,Singapore,North,Social,7,7,9.2,5,2,1,0,8,0,0,100,0,31,Cold
+1015,2026-04-15,44,48268,Retail,11-50,VP,UAE,West,Paid Ads,9,27,13.8,6,0,0,0,33,1,49709,35,0,19,Cold
+1016,2026-03-21,58,209456,SaaS,11-50,VP,UAE,East,Organic,5,25,13.9,4,1,0,0,81,1,11863,60,0,15,Cold
+1017,2026-02-10,38,180697,Retail,1-10,VP,Singapore,East,Cold Email,11,11,19.5,6,1,0,0,11,1,47668,99,1,48,Warm
+1018,2026-05-02,43,143363,Retail,201-1000,Owner,UAE,South,Cold Email,6,6,3.2,4,2,1,0,4,0,0,18,0,33,Cold
+1019,2026-01-13,23,57228,Retail,1000+,Owner,Singapore,North,Social,6,30,1.4,0,0,1,0,42,1,14860,127,0,30,Cold
+1020,2025-12-06,26,249252,Manufacturing,1-10,Manager,UK,North,Cold Email,3,15,7.9,2,0,1,0,22,1,43924,165,0,27,Cold
+1021,2026-01-07,24,124586,SaaS,1000+,CXO,USA,West,Trade Show,5,5,6.1,2,1,0,0,22,1,43804,133,1,57,Warm
+1022,2025-12-02,25,34939,SaaS,51-200,Owner,USA,North,Trade Show,9,18,31.7,4,1,3,0,38,1,18484,169,0,10,Cold
+1023,2026-02-24,59,72242,Finance,51-200,Engineer,UAE,South,Organic,12,48,2.7,5,2,1,0,15,0,0,85,0,23,Cold
+1024,2026-04-04,58,115284,Healthcare,51-200,Owner,Germany,Central,Paid Ads,4,16,23.7,3,0,1,0,1,2,16922,46,0,21,Cold
+1025,2026-05-16,57,39023,Finance,51-200,VP,India,South,Trade Show,10,40,6.2,12,2,2,0,83,0,0,4,0,7,Cold
+1026,2026-03-03,24,97885,SaaS,201-1000,Manager,USA,West,Paid Ads,9,45,2.4,5,2,2,0,72,2,12498,78,0,19,Cold
+1027,2026-04-29,25,130390,Retail,11-50,VP,Australia,South,Paid Ads,5,15,20.8,3,0,1,0,37,0,0,21,0,15,Cold
+1028,2026-01-24,34,238445,Finance,51-200,Engineer,Singapore,Central,Trade Show,8,40,3.2,4,1,0,0,74,1,45480,116,0,28,Cold
+1029,2025-12-27,46,44434,Manufacturing,11-50,Owner,Singapore,Central,Paid Ads,7,21,13.9,6,0,0,0,89,0,0,144,0,2,Cold
+1030,2026-04-30,36,154793,Healthcare,1-10,CXO,USA,East,Paid Ads,1,3,8.1,5,0,0,0,35,0,0,20,0,19,Cold
+1031,2026-02-16,42,231046,Finance,51-200,CXO,India,West,Organic,5,20,23.6,6,2,0,0,14,1,13911,93,0,41,Warm
+1032,2026-02-12,29,206392,Finance,1-10,VP,UK,East,Webinar,6,18,16.0,4,1,1,1,18,0,0,97,0,59,Warm
+1033,2026-03-25,53,233111,Retail,11-50,Director,Singapore,Central,Cold Email,13,52,6.0,5,2,3,1,86,0,0,56,1,47,Warm
+1034,2026-04-10,35,63326,Retail,1-10,Director,Germany,South,Trade Show,9,45,20.8,3,1,3,0,80,0,0,40,0,6,Cold
+1035,2026-01-12,24,205302,Healthcare,1-10,VP,Singapore,Central,Social,9,45,10.1,2,0,0,0,62,1,10873,128,0,26,Cold
+1036,2026-04-09,53,245192,SaaS,51-200,Engineer,Germany,West,Cold Email,10,30,7.2,2,1,0,0,61,0,0,41,0,31,Cold
+1037,2026-05-14,60,98357,Manufacturing,51-200,VP,Germany,West,Trade Show,6,6,7.9,4,1,0,0,27,3,82173,6,1,36,Cold
+1038,2026-02-01,22,137193,Manufacturing,11-50,Engineer,UAE,South,Paid Ads,3,12,14.3,7,2,0,0,47,1,39616,108,1,11,Cold
+1039,2026-05-07,40,144439,Healthcare,1-10,Analyst,Australia,Central,Referral,11,22,5.8,3,1,0,0,33,1,45911,13,0,37,Cold
+1040,2026-03-25,57,136076,Healthcare,11-50,Engineer,Germany,West,Referral,6,12,4.5,2,0,0,1,35,0,0,56,0,57,Warm
+1041,2026-05-04,52,90200,Healthcare,11-50,VP,UAE,Central,Organic,5,25,3.6,4,1,1,0,65,0,0,16,0,11,Cold
+1042,2026-02-10,58,243449,Manufacturing,51-200,Owner,Australia,Central,Social,1,3,9.1,0,0,0,0,48,1,33848,99,0,17,Cold
+1043,2026-04-11,39,240211,Education,51-200,VP,UK,North,Paid Ads,6,24,3.9,6,1,1,0,38,1,34395,39,0,35,Cold
+1044,2026-04-03,38,110664,SaaS,11-50,VP,Singapore,Central,Webinar,6,12,14.4,6,2,1,1,22,3,128922,47,0,79,Hot
+1045,2026-03-09,52,206190,Healthcare,11-50,Analyst,Germany,Central,Referral,10,40,5.7,7,2,2,0,58,1,41319,72,0,31,Cold
+1046,2026-02-21,28,114443,SaaS,1000+,Engineer,Australia,South,Organic,4,16,10.7,3,0,4,1,40,0,0,88,0,57,Warm
+1047,2026-01-11,32,203832,Finance,201-1000,CXO,Germany,Central,Social,8,40,16.7,1,0,0,0,4,0,0,129,1,42,Warm
+1048,2025-12-04,47,156569,Retail,11-50,Owner,UAE,East,Paid Ads,12,12,19.9,4,0,0,0,61,1,26608,167,0,12,Cold
+1049,2026-02-01,50,130788,Healthcare,11-50,Analyst,UK,South,Organic,10,30,8.4,2,0,0,0,30,0,0,108,0,20,Cold
+1050,2026-02-22,27,53811,Finance,1-10,Manager,UAE,South,Referral,9,27,0.8,5,0,0,0,37,0,0,87,0,15,Cold
+1051,2026-02-04,43,172282,Healthcare,1000+,Owner,UK,South,Paid Ads,8,24,0.8,2,0,1,0,88,1,22411,105,0,20,Cold
+1052,2026-02-19,37,97244,Healthcare,11-50,Analyst,UAE,North,Social,8,40,14.1,5,0,2,0,61,1,14055,90,0,12,Cold
+1053,2026-05-18,43,73793,Education,11-50,VP,Singapore,West,Paid Ads,6,6,3.0,3,0,0,0,6,1,47717,2,0,36,Cold
+1054,2026-02-20,63,68471,Education,1000+,Director,Germany,West,Referral,8,24,5.5,0,0,0,0,66,0,0,89,1,26,Cold
+1055,2026-01-06,25,245922,SaaS,51-200,Owner,Germany,West,Paid Ads,10,20,15.7,4,1,0,0,26,1,9057,134,0,33,Cold
+1056,2025-12-17,64,48238,Healthcare,1-10,Engineer,UK,East,Organic,6,30,4.6,4,1,1,0,67,1,11130,154,0,9,Cold
+1057,2026-05-03,41,204668,Education,1-10,Owner,Singapore,South,Organic,6,12,2.1,3,0,1,0,31,1,29821,17,0,28,Cold
+1058,2026-01-17,55,219882,Finance,1-10,Director,UAE,West,Webinar,6,12,5.6,9,1,1,0,51,1,17816,123,1,22,Cold
+1059,2026-04-30,40,31986,Retail,51-200,CXO,Germany,Central,Paid Ads,7,7,12.3,8,0,1,0,62,0,0,20,0,10,Cold
+1060,2026-05-14,35,157599,Manufacturing,1-10,CXO,India,North,Organic,4,12,4.5,2,0,2,1,16,0,0,6,0,48,Warm
+1061,2026-05-11,55,154916,Retail,1000+,Owner,India,South,Referral,3,3,11.1,2,0,1,0,12,0,0,9,0,41,Warm
+1062,2026-04-28,51,105701,SaaS,1000+,Analyst,India,Central,Paid Ads,4,12,2.2,6,1,2,0,63,0,0,22,0,15,Cold
+1063,2026-05-04,28,175010,Manufacturing,51-200,Owner,Singapore,Central,Referral,4,8,3.5,4,0,1,0,6,2,42320,16,0,45,Warm
+1064,2026-02-05,52,116950,Finance,51-200,Director,Singapore,Central,Social,2,6,5.7,3,1,1,0,73,3,96327,104,0,27,Cold
+1065,2025-12-06,54,123930,Education,11-50,Analyst,India,North,Referral,6,24,17.1,2,0,2,1,38,0,0,165,1,37,Cold
+1066,2026-01-03,38,122091,Healthcare,1-10,CXO,India,East,Cold Email,13,52,5.0,8,1,1,0,8,2,16132,137,0,47,Warm
+1067,2026-01-09,61,205151,Education,51-200,Engineer,Singapore,North,Trade Show,7,7,4.4,7,3,2,0,68,0,0,131,1,19,Cold
+1068,2026-04-29,49,167458,Healthcare,1-10,Analyst,Germany,Central,Organic,6,6,4.4,13,3,0,1,80,0,0,21,0,24,Cold
+1069,2025-12-03,36,110285,Education,1-10,Analyst,UK,East,Webinar,5,10,11.1,7,1,1,0,6,0,0,168,0,21,Cold
+1070,2026-02-19,22,233523,SaaS,11-50,Owner,UAE,South,Webinar,10,30,13.1,6,2,0,0,84,0,0,90,0,12,Cold
+1071,2026-05-14,51,205463,SaaS,1-10,Owner,USA,North,Webinar,3,15,16.6,2,0,3,0,37,1,48145,6,0,20,Cold
+1072,2026-01-24,30,234875,Education,11-50,Manager,USA,West,Paid Ads,9,9,26.2,6,2,0,0,60,1,12080,116,0,16,Cold
+1073,2026-01-13,54,189362,Education,51-200,Owner,UK,Central,Webinar,6,6,9.2,7,3,0,0,23,0,0,127,0,23,Cold
+1074,2026-03-09,44,113085,Agriculture,201-1000,Owner,Australia,Central,Organic,2,8,3.9,1,0,0,0,9,0,0,72,0,13,Cold
+1075,2026-01-11,42,198911,Healthcare,51-200,Owner,Singapore,Central,Social,4,20,6.3,2,0,0,0,88,0,0,129,0,12,Cold
+1076,2026-01-15,29,99084,SaaS,201-1000,Manager,USA,Central,Cold Email,6,30,3.2,3,1,0,0,58,1,15399,125,1,18,Cold
+1077,2026-02-05,52,85958,Agriculture,11-50,CXO,Germany,West,Organic,4,12,8.0,7,2,1,0,22,0,0,104,0,13,Cold
+1078,2026-03-19,29,126485,Manufacturing,201-1000,Owner,Australia,Central,Webinar,7,7,3.7,1,0,0,0,32,1,22022,62,0,21,Cold
+1079,2025-11-22,39,243093,Retail,51-200,Owner,Australia,Central,Social,5,15,16.5,5,2,1,0,68,0,0,179,0,14,Cold
+1080,2026-01-28,57,152785,Education,11-50,CXO,Singapore,East,Trade Show,9,27,8.7,7,2,2,0,27,1,33487,112,0,38,Cold
+1081,2026-02-26,61,111330,Agriculture,1000+,Manager,India,West,Paid Ads,8,24,20.2,3,1,1,0,61,0,0,83,0,9,Cold
+1082,2026-01-02,64,128909,Retail,11-50,Analyst,USA,Central,Social,4,12,12.8,7,1,0,0,3,0,0,138,1,19,Cold
+1083,2026-04-06,63,90523,Education,1-10,Manager,USA,North,Paid Ads,6,18,12.0,4,0,0,0,88,1,25700,44,0,5,Cold
+1084,2025-11-29,45,173219,Education,11-50,Analyst,USA,West,Paid Ads,4,16,2.1,3,0,1,0,65,1,32801,172,1,14,Cold
+1085,2026-01-08,30,103845,Finance,11-50,Manager,USA,South,Paid Ads,10,10,11.0,2,0,0,0,30,0,0,132,1,13,Cold
+1086,2026-01-25,58,149739,Manufacturing,11-50,Analyst,UK,North,Social,5,5,25.8,10,4,0,1,51,1,27818,115,0,24,Cold
+1087,2026-04-02,56,108209,Retail,51-200,Engineer,Germany,North,Trade Show,7,7,5.1,8,3,1,0,15,1,33711,48,1,32,Cold
+1088,2026-03-18,64,97160,Agriculture,201-1000,CXO,UK,North,Webinar,4,12,14.8,4,2,3,0,40,0,0,63,0,12,Cold
+1089,2025-12-01,49,243303,Agriculture,11-50,VP,UK,Central,Cold Email,6,18,1.5,6,0,0,0,31,1,38323,170,1,25,Cold
+1090,2026-01-10,28,102789,Agriculture,51-200,Engineer,USA,West,Paid Ads,5,20,2.7,4,1,4,0,34,2,52488,130,0,20,Cold
+1091,2026-04-30,43,40867,Education,11-50,Director,USA,North,Organic,9,27,6.7,5,1,1,0,73,0,0,20,0,7,Cold
+1092,2025-12-26,41,110183,SaaS,201-1000,Director,Australia,West,Trade Show,5,15,4.5,7,2,1,1,37,0,0,145,0,50,Warm
+1093,2026-04-28,58,144732,Healthcare,1-10,Manager,UAE,West,Social,7,35,3.6,4,0,0,0,0,0,0,22,1,31,Cold
+1094,2026-03-06,38,46293,Finance,1-10,VP,USA,East,Organic,3,12,4.5,5,1,0,0,40,0,0,75,0,11,Cold
+1095,2026-03-06,36,93778,Agriculture,51-200,Manager,Singapore,West,Organic,2,8,10.2,7,2,0,0,4,0,0,75,0,18,Cold
+1096,2026-03-16,25,62364,Finance,51-200,CXO,Singapore,Central,Webinar,8,16,14.9,3,0,0,1,42,1,27148,65,1,56,Warm
+1097,2026-02-20,57,137645,Finance,201-1000,Owner,Australia,East,Organic,5,5,10.8,4,1,1,0,61,0,0,89,1,11,Cold
+1098,2026-04-22,54,187700,Retail,51-200,VP,USA,West,Trade Show,10,50,11.3,1,0,1,0,8,0,0,28,0,44,Warm
+1099,2026-01-21,23,242908,Education,201-1000,Director,UAE,East,Social,12,36,6.9,8,1,0,1,5,1,33552,119,1,85,Hot
+1100,2026-01-18,40,112546,Healthcare,11-50,CXO,Australia,South,Paid Ads,4,4,2.7,1,0,0,0,34,3,67749,122,0,37,Cold
+1101,2025-12-18,42,219233,SaaS,1-10,Engineer,Singapore,Central,Referral,9,27,6.5,3,0,1,0,43,1,41313,153,1,39,Cold
+1102,2026-03-01,42,73271,Agriculture,1-10,VP,USA,East,Social,3,3,8.1,6,0,1,0,5,1,9884,80,0,16,Cold
+1103,2026-02-14,61,200611,Retail,1-10,Manager,Australia,West,Referral,11,55,15.4,7,3,0,0,29,0,0,95,0,30,Cold
+1104,2026-04-26,28,151601,SaaS,11-50,CXO,UK,West,Paid Ads,3,9,22.4,1,0,1,1,69,2,67874,24,1,48,Warm
+1105,2026-03-18,35,195588,SaaS,11-50,Manager,Germany,West,Organic,2,8,9.6,4,0,1,0,51,0,0,63,0,16,Cold
+1106,2026-02-08,29,194996,Finance,11-50,Owner,Germany,West,Trade Show,6,18,14.3,3,0,1,0,47,0,0,101,0,13,Cold
+1107,2026-03-06,32,144797,SaaS,51-200,Director,Singapore,West,Social,9,9,0.6,5,1,1,0,9,2,69766,75,1,67,Warm
+1108,2025-11-23,61,82920,Education,11-50,Director,India,East,Organic,6,24,5.6,5,1,1,0,71,0,0,178,0,8,Cold
+1109,2026-03-31,62,143391,Finance,51-200,Engineer,Germany,West,Trade Show,3,12,6.9,3,1,0,0,53,0,0,50,0,15,Cold
+1110,2026-05-10,23,211027,Healthcare,51-200,Analyst,Singapore,East,Paid Ads,9,18,10.6,4,2,0,0,38,1,16345,10,0,41,Warm
+1111,2025-12-15,49,243398,SaaS,11-50,Manager,Germany,South,Organic,8,32,22.8,6,1,1,0,55,1,16310,156,0,18,Cold
+1112,2026-02-16,32,233688,Finance,11-50,Analyst,USA,West,Referral,11,22,9.1,6,1,1,1,13,0,0,93,1,72,Hot
+1113,2026-05-07,30,65830,Retail,51-200,Director,India,Central,Webinar,4,16,1.3,4,2,0,0,60,0,0,13,0,16,Cold
+1114,2025-12-03,34,159413,Agriculture,51-200,VP,Germany,West,Trade Show,9,36,11.4,7,0,1,0,26,0,0,168,0,19,Cold
+1115,2026-04-12,30,48533,Healthcare,11-50,Manager,UAE,West,Cold Email,5,5,5.3,3,1,1,0,3,1,14762,38,1,30,Cold
+1116,2025-11-29,43,175513,Finance,11-50,Director,Germany,Central,Paid Ads,11,22,10.6,3,1,1,0,21,1,9705,172,0,24,Cold
+1117,2026-03-19,64,248275,SaaS,51-200,Engineer,Australia,South,Cold Email,7,7,12.0,5,2,0,0,32,1,48111,62,1,43,Warm
+1118,2026-03-19,47,36829,SaaS,51-200,Owner,UAE,North,Social,3,12,1.2,6,0,1,0,39,0,0,62,0,10,Cold
+1119,2026-04-12,53,172728,Retail,1-10,Analyst,Germany,South,Cold Email,8,16,6.6,5,1,0,0,20,0,0,38,0,25,Cold
+1120,2026-04-19,43,237741,SaaS,11-50,CXO,India,West,Paid Ads,4,16,6.8,6,3,0,0,71,0,0,31,0,19,Cold
+1121,2025-12-27,22,215616,Education,201-1000,Analyst,Germany,Central,Organic,5,15,9.1,3,0,0,1,23,0,0,144,1,58,Warm
+1122,2026-03-05,25,113309,Agriculture,1-10,VP,USA,East,Webinar,10,10,3.9,5,1,2,1,10,0,0,76,0,50,Warm
+1123,2026-02-09,33,48382,Agriculture,201-1000,Owner,Singapore,West,Webinar,8,40,3.0,7,1,0,0,20,1,12873,100,0,18,Cold
+1124,2026-03-23,32,232877,Retail,1-10,Engineer,USA,North,Referral,7,28,22.5,2,0,1,0,36,2,39224,58,0,37,Cold
+1125,2026-03-05,58,232297,Education,51-200,Manager,Australia,West,Organic,2,4,8.4,4,2,0,0,4,1,44161,76,1,47,Warm
+1126,2026-02-22,58,155269,Finance,11-50,Manager,UK,West,Organic,6,30,3.2,3,1,1,0,8,1,38011,87,1,33,Cold
+1127,2026-03-25,58,245251,SaaS,1-10,Engineer,Germany,East,Webinar,4,16,4.6,5,0,1,0,14,0,0,56,0,34,Cold
+1128,2026-02-02,49,26039,SaaS,1000+,Engineer,USA,West,Social,7,35,23.2,6,0,1,0,35,1,12220,107,0,23,Cold
+1129,2026-02-25,45,163737,Finance,11-50,Manager,USA,East,Cold Email,5,5,17.5,2,0,0,1,85,0,0,84,0,22,Cold
+1130,2026-01-02,49,33671,Healthcare,1000+,Analyst,Australia,East,Webinar,10,10,4.1,5,0,0,1,52,0,0,138,0,52,Warm
+1131,2025-12-31,39,235531,SaaS,11-50,VP,USA,West,Social,8,8,2.7,5,1,3,0,7,2,50540,140,1,62,Warm
+1132,2026-01-26,50,178094,Agriculture,201-1000,CXO,Germany,West,Cold Email,6,18,2.9,4,1,1,0,6,0,0,114,0,35,Cold
+1133,2026-05-01,56,230521,Education,1000+,VP,Australia,South,Trade Show,6,24,16.2,7,1,1,1,9,1,17077,19,1,80,Hot
+1134,2025-12-11,54,151600,Finance,51-200,Owner,UAE,South,Cold Email,6,30,5.0,4,1,0,0,5,0,0,160,0,23,Cold
+1135,2026-01-15,48,43734,Agriculture,11-50,Engineer,India,East,Trade Show,5,25,1.7,3,0,1,0,45,0,0,125,0,7,Cold
+1136,2026-01-08,24,30969,Agriculture,51-200,Engineer,UK,South,Webinar,9,27,4.7,2,0,1,0,65,1,43228,132,0,11,Cold
+1137,2026-01-23,53,100504,Agriculture,51-200,Analyst,UK,South,Cold Email,10,40,9.0,5,2,0,0,39,0,0,117,0,11,Cold
+1138,2026-02-16,37,192278,Retail,1000+,Engineer,USA,South,Cold Email,6,12,6.5,1,0,1,0,36,0,0,93,1,42,Warm
+1139,2026-02-08,53,58982,Agriculture,11-50,Engineer,USA,South,Trade Show,3,3,17.7,4,0,0,0,53,1,49475,101,0,6,Cold
+1140,2026-04-28,45,216732,Finance,11-50,Director,Germany,East,Social,2,2,9.1,4,1,0,0,31,1,6502,22,0,28,Cold
+1141,2025-12-06,59,78883,Education,1-10,CXO,UK,East,Referral,6,6,10.0,4,0,0,0,72,0,0,165,0,12,Cold
+1142,2025-12-27,36,136693,Agriculture,51-200,Engineer,UK,West,Cold Email,8,32,13.7,2,0,2,0,61,0,0,144,0,11,Cold
+1143,2025-12-08,62,70693,Retail,1000+,Owner,UK,South,Organic,8,24,13.2,6,3,1,0,88,0,0,163,0,9,Cold
+1144,2026-01-12,58,129795,Finance,1-10,VP,UK,Central,Webinar,4,16,4.7,2,0,1,1,7,2,43738,128,0,63,Warm
+1145,2026-04-02,36,126739,SaaS,51-200,Analyst,USA,East,Social,4,4,2.7,2,0,1,1,39,3,56196,48,1,70,Hot
+1146,2026-03-20,42,26231,Retail,1000+,CXO,Germany,West,Cold Email,8,40,8.5,5,0,1,0,77,2,62986,61,0,32,Cold
+1147,2025-12-15,44,152757,Healthcare,1-10,CXO,Australia,North,Paid Ads,5,20,7.7,4,1,2,0,60,2,42294,156,0,20,Cold
+1148,2026-04-08,55,201996,Education,1-10,Analyst,Germany,North,Cold Email,2,10,9.1,2,0,1,1,69,1,8770,42,0,31,Cold
+1149,2026-01-29,51,235662,Agriculture,51-200,Engineer,UAE,East,Referral,10,40,9.7,1,0,0,0,42,0,0,111,0,26,Cold
+1150,2026-01-22,58,99411,Healthcare,51-200,Manager,Australia,South,Webinar,3,6,21.4,3,0,2,0,35,0,0,118,0,15,Cold
+1151,2026-04-17,37,223131,Healthcare,1-10,Owner,UAE,East,Paid Ads,9,36,5.8,5,2,0,0,67,3,38781,33,1,23,Cold
+1152,2026-05-04,43,222721,Finance,201-1000,VP,USA,North,Cold Email,4,16,10.0,4,1,0,0,42,1,27699,16,1,32,Cold
+1153,2026-05-13,40,247386,Agriculture,51-200,Director,UK,East,Paid Ads,4,4,2.7,2,0,0,0,36,3,76230,7,0,41,Warm
+1154,2025-12-30,61,108938,Agriculture,1000+,Analyst,Germany,West,Webinar,5,5,3.6,2,0,1,0,35,1,9030,141,1,24,Cold
+1155,2026-03-28,35,216450,Retail,201-1000,Analyst,Germany,West,Social,5,20,7.3,6,0,1,0,11,1,22942,53,1,49,Warm
+1156,2026-04-09,47,152142,Retail,201-1000,Engineer,USA,South,Trade Show,7,7,3.1,7,1,2,0,70,0,0,41,0,16,Cold
+1157,2025-12-08,27,38110,Manufacturing,51-200,Director,India,South,Referral,6,6,11.5,6,1,0,0,76,1,9684,163,0,10,Cold
+1158,2026-02-02,58,85826,Healthcare,11-50,Engineer,UK,East,Social,5,5,10.3,1,0,0,0,2,1,21450,107,0,32,Cold
+1159,2026-05-15,38,176211,Retail,51-200,Manager,Australia,East,Organic,6,24,4.2,3,0,0,0,36,0,0,5,0,29,Cold
+1160,2026-03-26,36,61132,SaaS,1-10,Owner,Singapore,West,Social,3,15,6.1,6,2,1,0,60,0,0,55,0,9,Cold
+1161,2026-02-23,47,122814,Healthcare,51-200,Owner,Singapore,South,Referral,9,27,16.3,1,0,2,0,13,0,0,86,1,34,Cold
+1162,2026-02-23,43,199354,Healthcare,1-10,Analyst,USA,West,Trade Show,5,5,8.5,4,2,0,0,27,0,0,86,1,24,Cold
+1163,2025-12-30,58,58695,Finance,51-200,CXO,UK,Central,Social,11,33,30.0,4,1,2,1,86,1,39557,141,0,26,Cold
+1164,2025-12-27,44,136732,Retail,1-10,Owner,UAE,South,Cold Email,5,15,6.1,1,0,1,0,70,0,0,144,0,8,Cold
+1165,2026-05-14,44,73343,Education,11-50,Director,Germany,Central,Cold Email,11,33,6.7,8,1,2,0,78,2,72274,6,1,16,Cold
+1166,2026-03-29,26,145709,Manufacturing,11-50,Analyst,UK,South,Trade Show,7,21,7.3,3,1,0,0,88,1,32869,52,0,9,Cold
+1167,2026-02-01,22,79160,Finance,51-200,Owner,UK,South,Paid Ads,4,12,1.5,6,1,1,0,61,0,0,108,0,7,Cold
+1168,2026-05-14,39,242218,Retail,201-1000,VP,India,West,Paid Ads,6,12,6.5,2,0,2,1,25,0,0,6,1,71,Hot
+1169,2026-02-06,64,42257,Finance,1-10,Analyst,Australia,West,Referral,6,30,6.3,6,1,2,0,85,0,0,103,0,6,Cold
+1170,2026-05-06,61,241805,Manufacturing,201-1000,Engineer,Australia,East,Webinar,12,36,12.3,5,2,0,0,40,1,38946,14,0,39,Cold
+1171,2026-02-06,49,203171,Healthcare,201-1000,CXO,India,South,Trade Show,2,4,16.8,3,0,1,0,48,1,13911,103,1,29,Cold
+1172,2026-05-06,49,217519,Retail,11-50,Analyst,UK,North,Paid Ads,6,6,5.7,6,1,0,0,49,0,0,14,0,16,Cold
+1173,2026-01-07,38,216589,Finance,51-200,Manager,Germany,Central,Webinar,9,36,0.8,2,0,0,0,49,0,0,133,0,25,Cold
+1174,2026-02-26,29,67212,Healthcare,11-50,Analyst,Singapore,Central,Organic,10,20,8.2,7,1,4,0,49,1,36462,83,0,19,Cold
+1175,2025-11-30,22,234495,Healthcare,1-10,Owner,Australia,Central,Organic,6,12,3.1,4,0,1,1,69,1,24032,171,1,40,Warm
+1176,2026-05-05,36,158711,Healthcare,51-200,Analyst,UK,East,Social,8,24,8.7,0,0,3,0,14,0,0,15,0,40,Warm
+1177,2025-12-15,35,241485,Healthcare,1-10,Engineer,Singapore,Central,Trade Show,6,18,8.6,8,3,1,0,39,2,38598,156,1,36,Cold
+1178,2026-03-07,30,222583,Education,201-1000,VP,Australia,East,Social,7,35,3.9,2,0,0,0,52,0,0,74,1,34,Cold
+1179,2026-02-21,33,155412,Finance,1000+,CXO,Singapore,North,Referral,8,24,8.2,2,1,0,0,50,2,13714,88,1,55,Warm
+1180,2026-01-15,23,109254,Finance,201-1000,Engineer,UK,North,Webinar,7,28,1.8,2,0,0,0,65,0,0,125,0,15,Cold
+1181,2026-01-28,48,51389,Manufacturing,51-200,Owner,Singapore,South,Cold Email,4,16,9.1,7,0,0,0,30,2,13262,112,0,13,Cold
+1182,2025-12-13,61,47748,Healthcare,51-200,Analyst,UK,South,Paid Ads,7,35,13.1,6,2,1,1,84,1,34132,158,0,21,Cold
+1183,2025-12-22,51,112684,SaaS,1000+,Analyst,India,Central,Trade Show,6,6,10.6,3,1,1,0,1,0,0,149,1,35,Cold
+1184,2026-04-10,41,207466,Education,11-50,Analyst,Singapore,South,Cold Email,5,10,4.8,5,1,0,0,65,1,40596,40,0,24,Cold
+1185,2026-03-31,40,138702,SaaS,1-10,CXO,Singapore,West,Referral,6,24,12.4,8,1,1,0,15,0,0,50,1,39,Cold
+1186,2025-12-14,35,133396,Manufacturing,51-200,VP,UK,South,Webinar,5,5,11.4,10,4,0,0,54,2,56456,157,0,23,Cold
+1187,2025-12-25,28,80002,Retail,11-50,Analyst,Germany,West,Referral,8,24,11.8,5,0,0,0,2,0,0,146,0,30,Cold
+1188,2025-11-25,47,151988,Retail,11-50,Manager,UK,East,Trade Show,5,15,18.2,4,1,1,1,20,0,0,176,1,45,Warm
+1189,2025-12-07,46,168566,SaaS,1-10,VP,India,North,Social,5,25,9.8,6,2,1,0,35,0,0,164,0,18,Cold
+1190,2026-01-27,22,245982,Agriculture,51-200,Engineer,Australia,East,Social,5,25,2.8,5,2,0,0,8,1,47977,113,0,46,Warm
+1191,2025-11-28,39,189118,Finance,11-50,Director,India,North,Trade Show,8,8,3.3,1,0,0,0,29,1,37193,173,0,30,Cold
+1192,2026-01-08,33,161622,Healthcare,1-10,Owner,Germany,Central,Referral,3,6,9.8,10,0,0,0,57,1,48922,132,1,15,Cold
+1193,2025-12-12,29,229767,Education,1-10,Owner,India,West,Trade Show,6,24,6.4,6,1,1,0,14,3,45414,159,0,40,Warm
+1194,2026-02-22,52,120620,SaaS,11-50,Engineer,UAE,Central,Paid Ads,4,4,5.5,5,2,2,0,56,1,19380,87,0,12,Cold
+1195,2025-11-28,44,235363,Finance,201-1000,VP,Australia,Central,Social,9,27,11.2,2,0,3,0,42,1,41429,173,1,38,Cold
+1196,2026-05-06,49,108246,Finance,11-50,Owner,UAE,South,Paid Ads,5,25,2.3,3,1,0,0,75,0,0,14,1,5,Cold
+1197,2025-12-08,52,53750,Finance,51-200,Engineer,UAE,West,Referral,7,35,11.4,7,0,1,1,57,1,13052,163,0,38,Cold
+1198,2025-11-29,64,118964,SaaS,201-1000,VP,Singapore,North,Organic,7,35,6.1,4,2,1,1,40,1,37210,172,1,59,Warm
+1199,2025-12-29,56,53972,Agriculture,11-50,VP,Australia,Central,Organic,11,11,9.3,5,0,0,0,74,0,0,142,0,4,Cold
+1200,2025-12-01,48,51639,Retail,201-1000,Engineer,Australia,West,Referral,4,4,2.6,7,1,2,1,15,2,32670,170,0,71,Hot
+1201,2026-03-05,59,223271,Manufacturing,51-200,VP,USA,West,Webinar,3,3,11.7,6,3,0,0,51,0,0,76,0,20,Cold
+1202,2026-03-23,42,203818,Education,51-200,Manager,Germany,Central,Organic,4,16,14.7,4,0,1,1,20,1,39545,58,1,61,Warm
+1203,2026-04-26,64,74772,Healthcare,1-10,Owner,Singapore,Central,Trade Show,4,4,47.1,5,1,0,0,40,0,0,24,0,5,Cold
+1204,2026-04-14,54,213486,SaaS,1-10,Analyst,UK,Central,Organic,2,6,8.9,3,0,1,0,42,0,0,36,0,15,Cold
+1205,2025-12-15,49,40502,Healthcare,1000+,CXO,UAE,North,Social,3,15,14.4,3,1,0,0,53,1,28246,156,0,24,Cold
+1206,2026-05-08,60,88989,Education,201-1000,CXO,India,North,Paid Ads,11,33,3.1,8,0,1,0,28,3,119919,12,0,47,Warm
+1207,2026-04-14,44,183872,Agriculture,1000+,CXO,Australia,Central,Referral,6,30,17.5,6,0,0,1,59,0,0,36,0,50,Warm
+1208,2026-02-19,52,93354,Agriculture,1000+,Analyst,UAE,South,Paid Ads,5,15,1.9,3,1,1,0,16,1,8156,90,0,21,Cold
+1209,2026-03-16,34,189363,Retail,1-10,VP,Singapore,East,Trade Show,3,6,22.3,2,1,0,1,15,0,0,65,1,59,Warm
+1210,2025-12-05,63,221725,Manufacturing,201-1000,Owner,Singapore,North,Trade Show,7,35,8.2,4,2,2,0,9,0,0,166,1,25,Cold
+1211,2026-05-14,48,39863,Retail,11-50,Manager,USA,West,Organic,7,21,2.1,3,0,2,0,43,0,0,6,0,13,Cold
+1212,2026-05-12,55,30393,Manufacturing,201-1000,CXO,Germany,Central,Organic,5,5,5.6,1,0,1,0,37,0,0,8,0,13,Cold
+1213,2026-04-01,41,236500,Healthcare,1-10,Owner,Australia,Central,Cold Email,5,20,14.3,1,0,0,0,74,0,0,49,0,11,Cold
+1214,2026-01-30,59,142102,Manufacturing,11-50,Owner,USA,East,Social,2,8,6.5,2,0,1,0,30,0,0,110,0,10,Cold
+1215,2026-03-17,25,138956,Manufacturing,201-1000,VP,Singapore,West,Organic,2,10,6.4,7,0,0,0,52,1,16716,64,0,21,Cold
+1216,2025-12-21,26,129327,Agriculture,201-1000,Director,UK,East,Paid Ads,7,7,13.4,4,0,0,1,86,2,55702,150,0,29,Cold
+1217,2026-05-02,43,122562,Finance,51-200,CXO,UAE,East,Webinar,6,6,6.9,5,0,2,0,55,2,64972,18,0,35,Cold
+1218,2026-03-13,53,180278,Healthcare,11-50,VP,Germany,East,Organic,5,20,16.8,5,0,1,0,77,0,0,68,0,12,Cold
+1219,2026-01-23,56,155442,Finance,11-50,CXO,UAE,Central,Referral,11,44,4.6,4,0,2,0,45,2,26534,117,1,34,Cold
+1220,2026-01-30,40,61763,Retail,1000+,Engineer,Singapore,South,Organic,6,24,1.4,7,3,1,0,16,3,133668,110,0,69,Warm
+1221,2026-02-16,49,165993,SaaS,11-50,CXO,UK,East,Webinar,5,10,7.2,1,0,1,1,40,1,23941,93,1,64,Warm
+1222,2026-03-01,45,175374,Finance,11-50,Manager,USA,West,Trade Show,5,20,7.9,4,1,0,0,67,0,0,80,0,11,Cold
+1223,2026-05-03,63,50560,Education,51-200,Engineer,UK,East,Referral,6,18,4.5,2,1,2,0,10,0,0,17,0,32,Cold
+1224,2026-05-08,50,109765,Finance,11-50,VP,UAE,North,Paid Ads,7,35,9.1,1,0,1,0,43,0,0,12,0,11,Cold
+1225,2026-05-10,39,202864,Education,51-200,Owner,Singapore,South,Referral,6,12,1.6,5,2,0,0,46,1,18048,10,0,37,Cold
+1226,2026-02-18,63,164210,Retail,11-50,CXO,Singapore,West,Webinar,8,32,9.3,1,0,1,0,83,1,19354,91,0,24,Cold
+1227,2025-12-12,26,55683,Finance,201-1000,Owner,UK,West,Paid Ads,2,2,2.7,3,0,1,0,87,3,33741,159,0,9,Cold
+1228,2026-05-04,64,34021,Manufacturing,1000+,Owner,Australia,West,Organic,3,12,2.1,3,1,0,1,54,0,0,16,0,28,Cold
+1229,2026-05-08,28,155772,Healthcare,1000+,Owner,India,Central,Paid Ads,8,32,7.7,3,1,0,0,19,1,19114,12,0,39,Cold
+1230,2026-01-17,34,128888,SaaS,51-200,Engineer,India,West,Social,8,16,1.9,6,1,0,0,18,1,7263,123,0,39,Cold
+1231,2026-02-19,57,241236,SaaS,11-50,CXO,India,East,Trade Show,9,9,0.9,6,3,0,0,53,0,0,90,1,31,Cold
+1232,2026-03-25,53,142506,Agriculture,51-200,Analyst,Australia,South,Organic,9,45,10.3,2,0,0,0,17,0,0,56,0,17,Cold
+1233,2026-05-16,63,234584,Manufacturing,201-1000,Director,USA,South,Referral,3,3,3.0,3,0,0,0,60,0,0,4,0,23,Cold
+1234,2025-12-27,54,73223,Retail,51-200,VP,UAE,Central,Referral,3,9,11.0,3,0,1,1,87,1,32281,144,0,33,Cold
+1235,2026-01-21,49,125650,Retail,51-200,Engineer,Singapore,East,Paid Ads,7,7,5.9,2,1,0,0,16,1,29031,119,1,39,Cold
+1236,2026-02-03,36,56415,SaaS,51-200,CXO,Singapore,West,Trade Show,3,9,7.7,4,2,0,0,82,0,0,106,1,13,Cold
+1237,2026-04-08,22,154201,Agriculture,51-200,VP,Australia,North,Social,4,20,14.4,5,1,0,0,3,1,44956,42,0,31,Cold
+1238,2025-12-03,27,67406,SaaS,51-200,Manager,India,North,Paid Ads,7,21,9.9,3,1,0,0,43,2,80296,168,0,22,Cold
+1239,2026-05-08,34,135759,Education,11-50,Engineer,UK,South,Organic,7,14,11.2,3,0,1,0,34,0,0,12,0,18,Cold
+1240,2026-01-07,23,102431,Retail,11-50,VP,Germany,North,Paid Ads,5,10,10.9,6,0,1,0,50,2,29632,133,0,16,Cold
+1241,2026-01-09,43,66789,Healthcare,51-200,Analyst,UAE,West,Cold Email,7,7,4.1,2,1,0,0,43,0,0,131,0,19,Cold
+1242,2026-01-10,55,46782,Retail,1-10,Manager,UAE,West,Trade Show,4,12,9.5,1,0,1,0,49,0,0,130,0,8,Cold
+1243,2026-02-01,63,140211,Education,201-1000,Owner,Germany,East,Referral,8,8,3.3,1,0,0,0,10,1,42480,108,1,45,Warm
+1244,2026-03-26,43,238146,SaaS,51-200,Analyst,UK,South,Paid Ads,4,8,9.6,7,2,0,1,68,0,0,55,1,38,Cold
+1245,2026-02-27,59,69718,Healthcare,1-10,Director,India,East,Paid Ads,7,7,5.7,7,2,2,0,84,0,0,82,0,6,Cold
+1246,2026-03-01,64,116123,Retail,201-1000,VP,Germany,North,Organic,11,22,6.6,7,0,2,0,42,1,15148,80,1,25,Cold
+1247,2025-12-15,58,75536,Retail,51-200,Analyst,USA,East,Organic,4,4,20.7,3,1,0,0,77,0,0,156,0,7,Cold
+1248,2026-01-06,41,207018,Retail,201-1000,Manager,Germany,North,Referral,6,30,10.6,11,0,1,0,11,1,5715,134,0,42,Warm
+1249,2026-02-23,35,118353,Agriculture,11-50,Owner,Singapore,North,Cold Email,7,28,4.4,5,0,0,1,65,0,0,86,0,18,Cold
+1250,2026-01-10,64,244243,Healthcare,201-1000,CXO,Germany,North,Organic,5,25,1.6,3,0,2,0,29,0,0,130,1,39,Cold
+1251,2025-11-27,32,80162,Healthcare,11-50,Manager,UAE,North,Paid Ads,4,16,7.9,9,1,0,0,60,0,0,174,0,6,Cold
+1252,2026-01-16,39,43165,Healthcare,51-200,Manager,India,East,Social,2,6,1.8,5,2,3,1,51,0,0,124,0,37,Cold
+1253,2026-03-17,25,156067,Agriculture,1-10,Director,UAE,East,Social,4,4,22.4,7,0,0,0,3,0,0,64,0,15,Cold
+1254,2026-05-18,56,171625,Healthcare,51-200,Engineer,Germany,West,Cold Email,6,30,6.8,6,1,1,0,31,0,0,2,0,31,Cold
+1255,2025-12-13,49,247916,Healthcare,51-200,Engineer,India,East,Webinar,6,30,13.5,4,1,2,0,39,2,60892,158,0,50,Warm
+1256,2026-05-16,25,221067,Healthcare,51-200,Manager,USA,North,Cold Email,6,18,2.2,3,1,1,0,73,1,27126,4,1,28,Cold
+1257,2026-02-17,31,223938,Healthcare,11-50,Engineer,Singapore,North,Referral,6,12,10.4,5,2,3,0,9,1,28428,92,1,56,Warm
+1258,2026-05-07,45,167702,SaaS,201-1000,Owner,Australia,West,Paid Ads,7,14,15.4,4,2,0,0,85,0,0,13,0,9,Cold
+1259,2025-12-13,45,105958,Manufacturing,51-200,Manager,Germany,Central,Referral,7,14,11.0,5,2,2,0,4,0,0,158,1,24,Cold
+1260,2026-05-14,56,121530,SaaS,11-50,Analyst,Australia,South,Cold Email,2,10,12.8,3,1,0,0,21,0,0,6,0,17,Cold
+1261,2026-01-17,33,55092,Retail,1000+,Owner,USA,South,Cold Email,7,7,9.7,3,0,0,1,12,0,0,123,1,58,Warm
+1262,2026-01-01,61,121992,Retail,51-200,VP,UK,South,Cold Email,4,16,5.3,5,0,0,0,80,0,0,139,0,12,Cold
+1263,2026-01-08,41,106998,Healthcare,1000+,Engineer,Australia,South,Cold Email,12,48,3.5,5,1,0,0,51,1,48561,132,0,42,Warm
+1264,2026-02-11,57,33077,Education,1000+,Director,USA,South,Organic,5,20,4.0,3,1,2,0,64,0,0,98,0,15,Cold
+1265,2026-02-03,32,71005,Manufacturing,1000+,Director,UAE,East,Cold Email,5,5,22.8,4,1,1,0,61,1,40236,106,0,18,Cold
+1266,2026-02-18,23,145285,Agriculture,201-1000,Manager,USA,West,Social,3,9,8.5,4,1,2,0,52,0,0,91,0,12,Cold
+1267,2026-01-04,24,108102,Healthcare,51-200,Manager,UK,West,Cold Email,5,10,16.4,6,2,1,0,26,1,19259,136,0,29,Cold
+1268,2026-05-04,38,248547,Agriculture,1-10,VP,Germany,Central,Cold Email,6,18,4.6,2,0,3,0,11,1,12319,16,0,31,Cold
+1269,2025-12-11,62,132668,SaaS,51-200,Analyst,UK,South,Paid Ads,6,6,12.2,4,0,0,0,39,0,0,160,0,13,Cold
+1270,2026-01-01,24,240709,Finance,201-1000,Engineer,Australia,East,Trade Show,3,3,3.3,3,0,0,0,36,3,109758,139,1,58,Warm
+1271,2025-11-27,37,173660,Education,51-200,VP,Australia,South,Webinar,6,6,6.0,4,1,0,0,39,2,84842,174,1,47,Warm
+1272,2026-05-03,26,34089,Finance,201-1000,Owner,Germany,North,Paid Ads,8,40,5.1,2,0,0,0,89,3,89028,17,0,11,Cold
+1273,2026-04-12,62,70775,Agriculture,1-10,VP,Germany,South,Webinar,10,30,21.1,2,1,0,0,11,4,181680,38,0,41,Warm
+1274,2026-04-10,51,183804,Healthcare,11-50,Director,India,South,Organic,7,14,3.8,4,0,1,0,58,1,8675,40,0,22,Cold
+1275,2026-03-07,54,147651,SaaS,51-200,VP,USA,East,Social,5,20,11.3,4,0,0,0,14,2,19870,74,0,42,Warm
+1276,2025-12-24,52,92897,Education,11-50,Manager,India,North,Cold Email,6,18,9.9,4,1,1,0,53,2,16258,147,0,13,Cold
+1277,2025-12-30,50,142469,SaaS,1-10,Engineer,Singapore,West,Referral,7,14,2.4,3,0,2,0,60,1,19469,141,1,27,Cold
+1278,2026-01-16,55,228172,Education,1-10,Engineer,USA,Central,Trade Show,2,2,16.5,7,2,1,0,3,1,11634,124,0,26,Cold
+1279,2026-03-10,22,112459,Education,201-1000,Manager,UK,Central,Organic,2,4,17.9,6,0,1,0,41,1,6827,71,0,15,Cold
+1280,2026-05-03,59,35150,Education,11-50,CXO,Singapore,North,Referral,4,16,8.5,5,0,2,0,28,2,82944,17,1,36,Cold
+1281,2026-01-15,53,94965,Finance,1-10,VP,UAE,North,Cold Email,5,20,7.5,5,2,0,0,43,1,12021,125,0,13,Cold
+1282,2026-05-06,53,235571,Agriculture,1-10,Manager,UAE,Central,Organic,2,4,1.3,2,0,1,0,43,2,84694,14,0,21,Cold
+1283,2026-04-13,38,196399,Retail,11-50,Analyst,India,Central,Cold Email,10,40,2.1,3,1,1,0,42,0,0,37,0,25,Cold
+1284,2026-03-08,56,213432,Finance,1-10,Engineer,Germany,East,Trade Show,3,12,5.9,3,0,0,0,57,1,32368,73,0,18,Cold
+1285,2025-12-31,38,230111,SaaS,51-200,Manager,Germany,South,Cold Email,7,35,3.3,4,1,1,0,18,1,10264,140,0,44,Warm
+1286,2026-01-31,24,51438,Education,201-1000,VP,UK,East,Paid Ads,5,15,13.5,5,1,0,0,77,2,11406,109,0,12,Cold
+1287,2026-05-01,61,88601,Manufacturing,11-50,Manager,Singapore,East,Trade Show,5,10,2.0,4,0,4,0,75,1,11281,19,0,9,Cold
+1288,2026-04-05,32,38460,Education,51-200,CXO,Australia,Central,Referral,8,8,1.8,3,1,0,0,41,1,19270,45,0,32,Cold
+1289,2025-12-18,26,26065,Education,1-10,Analyst,USA,East,Trade Show,6,6,10.6,4,1,0,0,81,0,0,153,0,5,Cold
+1290,2026-02-04,48,212809,Healthcare,11-50,Director,UK,North,Cold Email,8,8,9.4,2,1,0,0,24,1,23040,105,0,38,Cold
+1291,2026-01-22,32,235813,SaaS,201-1000,VP,UK,West,Organic,7,21,8.1,4,1,0,1,18,0,0,118,1,75,Hot
+1292,2026-03-16,58,60045,Agriculture,51-200,VP,Singapore,West,Organic,11,22,12.3,5,1,2,0,25,1,17797,65,1,21,Cold
+1293,2025-12-25,41,187488,Finance,201-1000,CXO,India,South,Organic,4,8,4.3,7,0,1,0,70,0,0,146,0,17,Cold
+1294,2026-02-03,22,145352,SaaS,11-50,Manager,Australia,North,Organic,9,36,5.3,5,2,2,1,12,0,0,106,0,56,Warm
+1295,2026-05-05,62,40575,Agriculture,11-50,VP,Singapore,North,Referral,8,16,9.2,7,2,0,0,27,0,0,15,0,13,Cold
+1296,2026-01-10,44,231042,Agriculture,11-50,Engineer,Germany,Central,Organic,7,35,8.5,4,2,1,0,13,0,0,130,1,19,Cold
+1297,2026-03-29,33,221028,Finance,11-50,Director,UAE,East,Social,3,3,3.6,2,0,1,0,39,0,0,52,1,25,Cold
+1298,2025-12-20,51,152675,Education,1000+,Manager,Australia,East,Social,3,6,15.0,1,0,1,0,27,0,0,151,0,32,Cold
+1299,2026-01-25,44,184274,SaaS,1-10,Engineer,Singapore,Central,Paid Ads,6,6,2.5,2,0,1,1,73,1,19476,115,0,37,Cold
+1300,2026-04-14,23,114377,SaaS,201-1000,Engineer,USA,North,Referral,5,15,5.6,3,1,5,0,68,3,94362,36,0,40,Warm
+1301,2026-05-14,54,203388,Retail,201-1000,CXO,India,South,Trade Show,1,1,2.7,1,0,3,1,79,0,0,6,0,46,Warm
+1302,2026-05-04,39,125128,Manufacturing,51-200,Engineer,UAE,Central,Cold Email,8,16,29.3,4,1,0,1,37,1,16903,16,0,37,Cold
+1303,2026-04-05,52,247564,SaaS,11-50,Engineer,USA,East,Cold Email,5,20,7.7,5,1,0,1,47,1,33734,45,0,62,Warm
+1304,2026-04-28,60,39201,SaaS,51-200,Engineer,India,North,Social,8,40,3.2,5,1,2,0,77,0,0,22,0,9,Cold
+1305,2026-01-22,48,63733,Manufacturing,11-50,VP,Australia,West,Cold Email,1,3,5.1,5,2,1,0,64,0,0,118,0,7,Cold
+1306,2026-04-20,50,242969,Education,201-1000,Analyst,Germany,North,Cold Email,6,30,9.1,9,1,0,0,85,1,39991,30,0,19,Cold
+1307,2026-03-01,32,89975,Education,11-50,CXO,UAE,West,Webinar,8,32,13.4,4,0,4,0,88,2,46728,80,0,17,Cold
+1308,2026-03-22,32,94897,Education,1000+,Manager,USA,West,Webinar,5,20,3.4,7,0,2,1,6,0,0,59,1,71,Hot
+1309,2026-01-22,39,203037,Education,51-200,Engineer,India,Central,Referral,9,45,18.5,6,3,0,0,21,1,14567,118,1,41,Warm
+1310,2026-05-14,58,67606,Manufacturing,51-200,VP,India,East,Webinar,4,4,7.5,5,0,0,0,63,1,49536,6,0,15,Cold
+1311,2026-03-09,44,140546,Finance,51-200,Owner,UK,South,Social,4,8,10.7,1,0,0,1,8,2,78500,72,1,67,Warm
+1312,2025-12-21,36,89360,Education,51-200,CXO,India,Central,Referral,6,18,4.8,3,1,0,0,7,2,67862,150,0,55,Warm
+1313,2026-04-05,55,69535,Healthcare,1000+,VP,UK,East,Organic,7,28,9.6,7,3,0,1,12,0,0,45,1,70,Hot
+1314,2025-12-19,58,241983,SaaS,1-10,Owner,UK,West,Cold Email,7,35,4.5,8,0,0,0,6,1,39773,152,1,37,Cold
+1315,2026-04-19,60,69976,Education,1000+,VP,Germany,North,Trade Show,4,4,5.3,5,0,1,0,59,0,0,31,0,16,Cold
+1316,2026-01-12,34,46214,Retail,201-1000,Director,UAE,West,Social,15,30,13.8,6,3,0,0,24,1,33845,128,0,37,Cold
+1317,2026-03-30,52,176635,Agriculture,201-1000,Director,UK,East,Webinar,6,12,10.3,3,0,0,0,84,2,68504,51,1,19,Cold
+1318,2026-03-17,47,220143,Healthcare,11-50,Owner,Germany,South,Trade Show,7,28,5.8,3,0,0,1,9,0,0,64,1,57,Warm
+1319,2026-02-15,41,53686,Education,201-1000,Engineer,India,West,Paid Ads,13,65,13.2,5,0,2,0,41,0,0,94,0,15,Cold
+1320,2026-01-13,39,184264,SaaS,11-50,Manager,UK,North,Referral,7,35,8.9,3,1,3,0,59,1,22577,127,0,24,Cold
+1321,2026-02-14,26,146677,Manufacturing,201-1000,VP,Australia,West,Referral,4,16,1.1,7,3,0,1,32,2,17296,95,1,70,Hot
+1322,2026-02-06,33,211754,Finance,1-10,Director,Australia,Central,Referral,3,12,6.6,4,1,1,0,64,1,24546,103,0,21,Cold
+1323,2026-03-29,45,53564,Finance,11-50,CXO,Germany,East,Trade Show,6,18,13.5,2,0,1,0,75,0,0,52,0,8,Cold
+1324,2026-01-21,60,244576,Retail,11-50,Analyst,Australia,North,Social,1,4,22.3,4,1,3,0,57,1,20083,119,0,16,Cold
+1325,2026-05-07,59,164299,Agriculture,11-50,CXO,Germany,East,Referral,5,5,2.9,6,0,0,1,54,0,0,13,1,40,Warm
+1326,2026-05-04,30,214484,Healthcare,11-50,Engineer,India,East,Organic,7,21,12.9,6,3,0,1,51,1,30941,16,0,60,Warm
+1327,2026-04-21,51,106441,Education,201-1000,Manager,Australia,East,Trade Show,5,10,7.4,1,0,0,0,89,1,33050,29,0,13,Cold
+1328,2025-12-14,25,237261,Healthcare,11-50,Manager,UK,South,Trade Show,7,35,2.4,1,0,0,0,70,1,21858,157,0,23,Cold
+1329,2026-01-30,51,165931,SaaS,51-200,CXO,UAE,West,Social,6,12,2.6,2,0,1,1,5,0,0,110,1,75,Hot
+1330,2026-03-18,36,53560,Agriculture,1-10,Manager,UAE,South,Paid Ads,7,14,3.0,5,0,0,1,69,0,0,63,0,11,Cold
+1331,2026-01-28,41,232652,Retail,201-1000,Owner,UK,East,Trade Show,7,21,1.8,3,0,0,0,14,2,68564,112,0,56,Warm
+1332,2026-04-01,52,204052,Retail,201-1000,Engineer,Singapore,East,Trade Show,7,35,2.2,4,1,1,0,78,0,0,49,0,24,Cold
+1333,2026-01-08,40,92545,Agriculture,11-50,Owner,Germany,West,Trade Show,3,15,7.6,4,1,0,0,29,1,17852,132,1,9,Cold
+1334,2026-03-11,56,147777,Agriculture,51-200,VP,UK,West,Trade Show,5,15,1.1,5,2,1,0,62,0,0,70,0,12,Cold
+1335,2026-01-29,44,112313,Agriculture,1000+,Owner,UK,Central,Social,7,35,3.5,6,0,1,0,66,1,7324,111,0,11,Cold
+1336,2026-04-05,64,147286,Healthcare,201-1000,Analyst,Singapore,West,Webinar,6,24,5.4,5,1,1,0,32,0,0,45,0,33,Cold
+1337,2026-05-13,49,242209,Education,11-50,Director,USA,West,Organic,7,35,3.5,2,0,0,0,86,1,8350,7,0,19,Cold
+1338,2025-11-23,34,227257,Healthcare,11-50,Analyst,India,Central,Paid Ads,4,20,2.0,0,0,1,1,47,2,80254,178,0,62,Warm
+1339,2026-01-23,55,73496,Education,201-1000,CXO,Australia,South,Social,6,12,7.2,7,0,0,0,38,2,96130,117,0,36,Cold
+1340,2026-01-24,39,243655,Finance,11-50,VP,UK,South,Trade Show,7,21,3.4,2,0,2,1,44,1,41275,116,1,63,Warm
+1341,2026-02-01,44,123537,SaaS,201-1000,Director,UAE,East,Organic,8,16,3.7,8,0,1,0,27,1,12049,108,1,32,Cold
+1342,2025-12-10,27,183588,Healthcare,11-50,Director,Singapore,East,Referral,0,0,6.4,4,0,0,1,9,1,33669,161,1,79,Hot
+1343,2026-05-16,27,196950,Finance,201-1000,CXO,Singapore,West,Paid Ads,3,9,11.3,9,1,0,0,88,1,24375,4,0,20,Cold
+1344,2025-11-30,46,133661,Retail,1-10,Manager,UAE,North,Referral,10,10,4.2,2,0,2,0,73,1,5104,171,0,15,Cold
+1345,2026-02-26,30,127747,Healthcare,1-10,VP,UAE,North,Cold Email,7,14,4.4,2,0,2,0,73,0,0,83,0,13,Cold
+1346,2026-02-04,64,127690,Finance,1000+,CXO,Singapore,West,Webinar,5,25,2.4,4,0,0,0,82,0,0,105,1,25,Cold
+1347,2025-12-03,58,219073,SaaS,201-1000,Manager,Australia,Central,Webinar,5,5,13.4,5,1,1,0,55,2,51556,168,0,30,Cold
+1348,2025-12-27,52,111926,Retail,201-1000,Manager,India,South,Webinar,5,20,7.3,2,0,0,0,88,1,45941,144,0,14,Cold
+1349,2026-03-18,53,87982,Education,1000+,Director,Singapore,South,Cold Email,4,16,12.9,5,0,0,0,88,0,0,63,0,14,Cold
+1350,2025-12-08,47,106359,Healthcare,11-50,CXO,USA,East,Cold Email,6,12,14.3,3,1,0,1,22,0,0,163,0,54,Warm
+1351,2026-05-05,24,68848,Manufacturing,11-50,Manager,Australia,East,Organic,4,12,4.2,4,1,1,0,39,0,0,15,0,11,Cold
+1352,2026-04-23,38,113089,Finance,1-10,Director,India,North,Organic,7,35,12.2,3,0,3,0,8,1,35200,27,0,25,Cold
+1353,2026-04-09,43,50667,Finance,51-200,VP,USA,East,Referral,6,30,7.9,5,0,1,0,63,0,0,41,0,15,Cold
+1354,2026-04-01,61,45194,Healthcare,11-50,Manager,USA,Central,Webinar,5,25,4.5,4,0,2,0,9,0,0,49,0,18,Cold
+1355,2026-01-19,31,187866,Finance,1000+,VP,UAE,West,Social,6,24,3.9,4,2,1,0,68,0,0,121,1,31,Cold
+1356,2026-03-09,43,42423,Education,1-10,Analyst,India,Central,Social,5,25,7.2,5,2,1,0,72,1,47785,72,0,8,Cold
+1357,2025-12-18,36,152846,Agriculture,1-10,Analyst,India,West,Cold Email,12,24,8.5,4,0,0,0,37,0,0,153,0,13,Cold
+1358,2026-01-28,27,200470,Retail,11-50,Manager,Germany,Central,Organic,9,36,0.8,1,0,1,0,56,0,0,112,0,20,Cold
+1359,2026-01-31,26,188008,Manufacturing,1-10,Director,Australia,South,Organic,5,20,5.0,5,1,0,0,85,2,54470,109,0,13,Cold
+1360,2026-01-02,37,125366,Agriculture,11-50,Analyst,Germany,North,Webinar,8,40,8.3,4,0,1,0,68,2,23452,138,0,9,Cold
+1361,2026-03-07,25,68567,SaaS,51-200,Owner,Germany,North,Cold Email,3,6,9.7,3,1,0,0,39,0,0,74,0,12,Cold
+1362,2026-03-19,24,234404,Education,11-50,Director,UAE,Central,Cold Email,6,30,6.4,2,0,0,0,81,1,33255,62,0,20,Cold
+1363,2026-04-30,37,212911,Finance,51-200,Engineer,Germany,West,Organic,9,27,9.5,3,0,0,1,3,1,8014,20,1,76,Hot
+1364,2025-12-20,30,162749,Agriculture,201-1000,Owner,UK,South,Social,4,4,3.9,1,0,0,0,20,0,0,151,0,17,Cold
+1365,2026-04-08,45,44521,Manufacturing,51-200,Engineer,UAE,Central,Webinar,8,32,9.3,5,2,0,1,29,1,27753,42,1,41,Warm
+1366,2026-01-22,22,32914,Education,51-200,Engineer,India,South,Cold Email,3,15,8.4,5,0,0,0,32,0,0,118,0,15,Cold
+1367,2025-12-29,34,95924,Retail,11-50,Analyst,USA,East,Organic,6,18,14.2,2,0,1,1,60,0,0,142,0,28,Cold
+1368,2026-03-14,41,60442,SaaS,1-10,Director,UAE,South,Trade Show,8,24,19.1,4,1,0,0,71,1,33491,67,0,9,Cold
+1369,2026-04-20,63,218580,Agriculture,11-50,Engineer,UK,North,Webinar,8,40,14.4,1,0,0,0,4,0,0,30,0,22,Cold
+1370,2026-01-18,49,71309,Finance,1000+,CXO,India,South,Paid Ads,6,30,5.8,2,0,0,0,23,1,5188,122,1,31,Cold
+1371,2026-03-22,59,88596,Finance,51-200,Analyst,India,South,Referral,10,30,2.5,3,0,0,1,73,0,0,59,0,35,Cold
+1372,2025-12-18,36,244540,Retail,11-50,VP,Australia,East,Referral,5,20,3.5,6,1,1,0,45,1,33926,153,0,45,Warm
+1373,2026-03-01,41,209108,Retail,11-50,Engineer,UK,North,Organic,2,8,18.8,10,1,2,0,27,0,0,80,0,18,Cold
+1374,2026-03-20,40,74208,Education,201-1000,Engineer,India,South,Social,8,32,7.5,3,1,2,0,39,0,0,61,0,19,Cold
+1375,2026-01-09,60,111297,Healthcare,51-200,Director,Singapore,East,Trade Show,7,28,8.7,2,0,0,0,54,0,0,131,0,20,Cold
+1376,2026-03-11,63,141045,Manufacturing,51-200,Manager,Germany,South,Social,5,10,12.8,8,4,1,0,53,0,0,70,0,10,Cold
+1377,2025-12-28,63,174460,Healthcare,201-1000,Director,Germany,West,Referral,8,16,7.1,5,2,0,0,74,1,32299,143,1,32,Cold
+1378,2026-01-16,54,235639,Retail,51-200,Director,Australia,West,Webinar,6,6,15.9,4,1,2,0,88,0,0,124,1,18,Cold
+1379,2025-12-12,43,221003,Retail,51-200,Director,UK,Central,Webinar,10,50,2.2,3,1,1,0,72,0,0,159,0,25,Cold
+1380,2026-03-04,45,244868,Agriculture,1-10,Director,UAE,Central,Webinar,10,20,10.1,3,0,2,0,9,2,41262,77,0,36,Cold
+1381,2026-05-04,64,34145,Agriculture,1-10,VP,Singapore,South,Cold Email,7,28,22.7,4,1,0,0,37,1,16480,16,1,8,Cold
+1382,2026-04-18,34,78181,SaaS,1000+,Analyst,UAE,West,Webinar,6,24,16.8,3,1,1,0,43,0,0,32,0,25,Cold
+1383,2026-05-19,36,151675,Healthcare,51-200,Manager,USA,West,Trade Show,4,16,17.5,4,0,1,0,56,0,0,1,0,16,Cold
+1384,2025-12-18,60,36051,Finance,11-50,Director,UAE,East,Organic,7,35,2.0,6,0,0,0,86,1,38816,153,0,7,Cold
+1385,2026-04-06,38,104951,Healthcare,51-200,Manager,Singapore,West,Paid Ads,5,25,8.3,3,0,1,0,40,0,0,44,0,20,Cold
+1386,2026-04-13,32,59560,Education,1-10,Owner,India,North,Social,2,2,6.5,3,0,0,0,31,3,99720,37,1,21,Cold
+1387,2026-01-31,46,234906,Retail,201-1000,CXO,USA,South,Social,4,20,3.5,3,1,1,1,80,1,18614,109,0,59,Warm
+1388,2026-04-05,35,39248,SaaS,11-50,Owner,UAE,Central,Trade Show,5,10,8.4,2,0,0,0,66,0,0,45,0,5,Cold
+1389,2025-11-25,60,58390,Healthcare,201-1000,VP,India,Central,Referral,8,32,2.5,9,0,1,0,41,1,22883,176,0,26,Cold
+1390,2025-12-15,61,68902,Manufacturing,51-200,Analyst,Australia,North,Webinar,7,28,9.5,4,2,1,1,83,1,18489,156,1,20,Cold
+1391,2026-02-28,35,58433,Retail,11-50,Owner,India,East,Organic,2,2,3.2,8,0,1,1,27,0,0,81,1,31,Cold
+1392,2026-01-25,44,152928,Education,1-10,VP,Australia,South,Paid Ads,6,12,9.2,5,2,1,0,21,0,0,115,1,19,Cold
+1393,2026-03-11,64,106978,SaaS,201-1000,CXO,UAE,North,Trade Show,6,30,3.6,4,1,3,0,1,1,27681,70,0,41,Warm
+1394,2026-03-03,53,230300,SaaS,1-10,Director,Germany,North,Referral,3,3,5.5,6,2,0,0,7,1,40614,78,0,47,Warm
+1395,2026-02-22,31,83684,Finance,1-10,VP,USA,East,Webinar,4,8,5.1,2,0,0,0,77,1,45984,87,0,13,Cold
+1396,2026-03-12,47,145874,Finance,201-1000,VP,UK,West,Organic,9,9,6.4,4,2,1,0,6,1,27103,69,1,48,Warm
+1397,2026-03-02,48,173520,Healthcare,11-50,Manager,Singapore,East,Webinar,5,5,6.9,2,1,0,0,68,0,0,79,0,19,Cold
+1398,2026-04-17,50,165847,Retail,11-50,VP,Singapore,South,Trade Show,4,16,5.1,2,0,1,0,6,0,0,33,0,36,Cold
+1399,2026-01-23,23,204186,SaaS,11-50,Engineer,USA,West,Cold Email,4,20,2.9,5,2,0,0,20,0,0,117,0,34,Cold
+1400,2026-05-07,34,70420,Manufacturing,201-1000,Analyst,Germany,West,Webinar,7,21,14.8,6,1,1,0,31,1,25941,13,1,20,Cold
+1401,2025-12-08,58,139177,Healthcare,11-50,Analyst,Australia,Central,Social,7,14,7.1,5,0,0,0,19,1,5253,163,0,23,Cold
+1402,2025-12-08,32,205131,SaaS,11-50,Engineer,USA,South,Paid Ads,4,20,8.6,3,1,0,0,11,3,135969,163,1,54,Warm
+1403,2026-04-12,34,219178,Healthcare,11-50,VP,UAE,South,Referral,1,2,5.1,2,0,2,0,88,1,38367,38,0,24,Cold
+1404,2026-05-11,35,164002,Agriculture,11-50,Owner,USA,East,Cold Email,2,4,29.9,5,1,1,0,36,0,0,9,0,7,Cold
+1405,2026-02-23,29,171675,Retail,11-50,CXO,Singapore,East,Webinar,7,21,7.6,3,0,1,1,38,1,36304,86,1,74,Hot
+1406,2026-05-08,28,219430,Agriculture,1-10,CXO,USA,East,Social,10,10,15.3,4,1,2,0,67,1,38930,12,0,20,Cold
+1407,2026-03-08,36,165596,Retail,1-10,Owner,UK,Central,Organic,5,10,5.6,4,1,0,1,82,0,0,73,0,21,Cold
+1408,2026-01-05,59,238489,Retail,11-50,CXO,Germany,North,Organic,5,20,10.3,3,1,1,1,26,1,18260,135,1,65,Warm
+1409,2026-03-25,22,53708,Retail,201-1000,Director,UK,East,Referral,8,32,6.2,2,0,1,0,40,2,47604,56,0,43,Warm
+1410,2025-12-11,34,103277,Healthcare,1-10,VP,USA,East,Webinar,9,45,13.7,2,0,2,1,43,0,0,160,0,44,Warm
+1411,2026-05-17,24,50240,SaaS,11-50,Manager,UAE,South,Social,8,32,4.7,1,0,1,0,23,0,0,3,1,19,Cold
+1412,2026-01-12,46,45380,Manufacturing,1000+,Director,India,West,Webinar,7,14,2.6,4,2,0,0,11,1,10270,128,0,38,Cold
+1413,2026-02-18,32,131186,Healthcare,201-1000,CXO,Australia,Central,Webinar,5,20,8.6,4,0,1,0,82,1,45825,91,0,23,Cold
+1414,2026-04-06,56,75834,Education,51-200,Manager,India,East,Paid Ads,6,30,14.3,6,3,1,0,62,0,0,44,0,9,Cold
+1415,2026-03-04,47,116610,Finance,11-50,CXO,UK,North,Webinar,5,20,6.3,5,0,1,0,61,0,0,77,0,13,Cold
+1416,2026-04-01,55,123514,Finance,11-50,CXO,Australia,North,Webinar,7,28,4.6,3,1,0,1,28,0,0,49,0,50,Warm
+1417,2026-01-29,49,164707,Finance,11-50,Director,USA,East,Cold Email,11,33,2.2,7,2,1,0,59,1,42954,111,0,25,Cold
+1418,2025-11-28,40,237781,Retail,1-10,Analyst,India,West,Cold Email,5,25,14.5,5,2,0,0,12,0,0,173,0,31,Cold
+1419,2026-02-19,59,216112,Manufacturing,11-50,CXO,Singapore,South,Webinar,8,16,3.4,5,1,1,1,10,1,49318,90,0,77,Hot
+1420,2026-01-14,42,110119,SaaS,51-200,Engineer,India,South,Paid Ads,7,21,5.1,3,1,1,1,85,3,68163,126,1,44,Warm
+1421,2026-01-30,62,98256,Education,11-50,Engineer,Australia,Central,Paid Ads,9,18,5.0,5,2,1,0,20,0,0,110,0,15,Cold
+1422,2025-12-22,64,198423,Agriculture,51-200,Director,Germany,North,Paid Ads,6,6,6.7,6,0,1,0,69,0,0,149,0,7,Cold
+1423,2026-02-08,47,52821,Education,11-50,CXO,Australia,North,Cold Email,1,4,10.3,3,1,1,0,25,0,0,101,1,15,Cold
+1424,2026-03-01,51,146607,Finance,11-50,Director,USA,North,Trade Show,4,4,24.3,4,1,0,0,58,2,44444,80,1,13,Cold
+1425,2026-04-28,32,120178,Healthcare,201-1000,Director,India,Central,Social,9,18,8.8,3,0,1,0,55,0,0,22,0,22,Cold
+1426,2026-01-01,57,66131,Agriculture,201-1000,Director,Australia,East,Referral,6,24,2.2,5,0,0,0,65,0,0,139,0,10,Cold
+1427,2025-12-10,50,163700,Retail,11-50,Manager,Singapore,North,Organic,10,20,6.5,4,1,0,1,85,1,44518,161,1,40,Warm
+1428,2025-11-25,60,97165,Finance,51-200,Owner,Australia,South,Cold Email,8,40,8.9,2,1,0,0,38,0,0,176,0,13,Cold
+1429,2026-01-09,33,66759,Education,11-50,CXO,UK,Central,Organic,5,5,16.1,6,2,0,0,77,0,0,131,1,7,Cold
+1430,2026-03-17,55,171968,Agriculture,1-10,Manager,UK,West,Cold Email,7,21,14.8,6,1,0,0,26,1,16365,64,0,15,Cold
+1431,2026-01-14,42,64194,Agriculture,51-200,Owner,UAE,South,Referral,7,7,6.3,2,0,2,0,86,1,23831,126,0,6,Cold
+1432,2026-03-23,29,176392,SaaS,1-10,Manager,Germany,South,Trade Show,5,5,7.4,5,0,1,1,44,3,109143,58,0,65,Warm
+1433,2025-12-10,29,61471,Agriculture,11-50,CXO,USA,North,Cold Email,5,20,8.2,0,0,1,0,75,0,0,161,0,5,Cold
+1434,2026-05-12,46,122820,SaaS,11-50,Manager,UK,West,Trade Show,6,6,7.4,5,2,1,0,74,0,0,8,0,11,Cold
+1435,2025-12-10,35,206798,Manufacturing,1-10,Director,UAE,North,Referral,7,35,6.4,3,0,2,0,57,0,0,161,0,15,Cold
+1436,2026-01-08,26,76445,Agriculture,1-10,CXO,India,South,Trade Show,3,9,19.5,1,0,1,1,86,0,0,132,1,11,Cold
+1437,2025-12-11,40,197716,Manufacturing,11-50,Owner,UK,South,Webinar,3,9,4.0,4,0,2,0,60,1,7777,160,0,11,Cold
+1438,2026-04-06,50,187429,Agriculture,1000+,Owner,UK,West,Cold Email,6,30,13.1,6,0,0,0,54,3,130851,44,1,37,Cold
+1439,2026-02-18,35,228097,Healthcare,51-200,Owner,India,West,Referral,5,10,11.5,5,0,2,0,22,0,0,91,0,38,Cold
+1440,2026-04-04,63,62996,Healthcare,11-50,Manager,India,West,Webinar,6,12,6.3,2,0,0,0,33,0,0,46,0,17,Cold
+1441,2026-01-12,55,185901,Healthcare,1-10,Analyst,Germany,South,Trade Show,8,24,3.7,6,1,1,1,0,0,0,128,1,59,Warm
+1442,2026-01-26,44,235750,Healthcare,51-200,Owner,India,South,Referral,6,24,7.1,6,3,0,0,64,1,26185,114,0,30,Cold
+1443,2026-01-16,62,196679,Manufacturing,1-10,Owner,UK,South,Organic,0,0,10.6,5,0,0,0,54,0,0,124,0,6,Cold
+1444,2026-01-07,40,67278,Finance,51-200,Manager,Germany,North,Referral,8,24,0.3,2,1,2,1,62,1,12568,133,0,42,Warm
+1445,2026-05-11,28,209986,Education,201-1000,Analyst,Australia,West,Referral,3,6,2.5,4,1,2,0,56,2,54144,9,0,47,Warm
+1446,2026-03-08,23,49145,Healthcare,11-50,CXO,India,East,Referral,7,35,0.6,3,0,0,0,22,1,14845,73,0,40,Warm
+1447,2026-04-04,62,157489,Healthcare,11-50,Analyst,Germany,East,Organic,9,27,8.6,1,0,0,0,89,0,0,46,1,10,Cold
+1448,2025-12-01,63,136970,Retail,1-10,Analyst,India,Central,Organic,9,45,8.4,4,0,0,1,39,1,21691,170,0,39,Cold
+1449,2026-02-14,53,144492,Finance,1-10,Owner,Germany,North,Referral,8,24,2.8,7,3,0,1,62,3,30984,95,1,43,Warm
+1450,2026-04-21,26,141898,Agriculture,11-50,VP,Germany,Central,Referral,7,7,3.5,5,2,1,0,12,0,0,29,0,26,Cold
+1451,2026-03-10,34,32082,Agriculture,201-1000,Analyst,Singapore,West,Organic,6,30,8.0,6,1,2,0,53,0,0,71,0,9,Cold
+1452,2026-02-14,23,139343,Retail,11-50,CXO,Germany,South,Referral,6,24,1.6,4,0,0,0,36,0,0,95,0,33,Cold
+1453,2026-03-22,24,235767,Finance,51-200,Director,Australia,West,Referral,4,8,11.1,6,0,0,0,83,0,0,59,0,22,Cold
+1454,2026-01-29,32,123250,Manufacturing,51-200,VP,India,West,Organic,6,30,5.7,6,2,1,0,68,0,0,111,0,12,Cold
+1455,2026-01-02,46,87305,Manufacturing,1-10,Owner,India,South,Paid Ads,7,7,6.7,8,0,2,1,84,1,14964,138,0,10,Cold
+1456,2026-01-29,24,248833,SaaS,1-10,Manager,India,South,Paid Ads,4,20,7.2,3,0,2,0,28,0,0,111,0,22,Cold
+1457,2026-02-05,64,47273,Manufacturing,11-50,CXO,UK,Central,Paid Ads,5,15,2.3,4,1,1,0,59,1,9563,104,0,7,Cold
+1458,2026-01-22,41,134413,SaaS,51-200,Engineer,USA,North,Trade Show,3,9,7.2,3,1,2,0,56,0,0,118,0,14,Cold
+1459,2026-03-29,33,140334,SaaS,11-50,Director,India,North,Organic,6,6,10.1,5,0,1,0,22,0,0,52,0,21,Cold
+1460,2026-01-26,44,132537,Manufacturing,51-200,Owner,USA,West,Cold Email,6,6,3.8,5,1,1,0,29,0,0,114,1,16,Cold
+1461,2026-05-10,55,232388,SaaS,201-1000,VP,Australia,Central,Cold Email,3,12,3.4,6,1,1,0,60,0,0,10,0,24,Cold
+1462,2025-12-29,35,119897,Healthcare,201-1000,VP,Singapore,East,Trade Show,5,15,23.3,1,0,0,0,13,0,0,142,1,33,Cold
+1463,2026-03-12,24,243992,Manufacturing,1000+,Owner,India,North,Webinar,6,6,3.1,4,1,0,1,36,0,0,69,1,62,Warm
+1464,2025-12-25,24,40035,Manufacturing,201-1000,CXO,Australia,East,Webinar,9,36,4.9,2,0,0,0,66,0,0,146,0,14,Cold
+1465,2026-04-04,58,190135,Finance,201-1000,Owner,USA,South,Trade Show,2,8,17.2,4,0,1,0,75,0,0,46,0,7,Cold
+1466,2025-11-26,26,158415,SaaS,201-1000,Engineer,UK,Central,Trade Show,3,6,1.5,2,0,1,0,53,1,20347,175,0,23,Cold
+1467,2026-02-15,49,79122,Education,51-200,CXO,UK,West,Paid Ads,5,20,6.1,5,1,1,0,60,0,0,94,1,14,Cold
+1468,2025-12-02,38,76292,Agriculture,201-1000,Manager,UK,South,Trade Show,9,45,10.0,2,0,1,1,74,2,75108,169,0,30,Cold
+1469,2026-03-28,55,186928,Agriculture,1000+,Director,Singapore,West,Webinar,6,18,6.4,5,1,0,0,20,0,0,53,0,40,Warm
+1470,2026-02-15,24,168462,Education,11-50,Owner,UAE,West,Organic,8,16,1.2,5,2,1,0,61,0,0,94,0,14,Cold
+1471,2026-01-12,60,162513,Healthcare,51-200,CXO,UAE,West,Cold Email,2,10,2.5,4,2,0,0,66,0,0,128,0,22,Cold
+1472,2026-01-13,52,36437,Agriculture,51-200,Manager,UAE,South,Social,7,35,1.0,3,0,2,1,73,3,88365,127,0,32,Cold
+1473,2026-04-04,41,159523,Finance,201-1000,Director,Singapore,East,Organic,5,15,5.8,2,0,1,1,54,3,78195,46,1,73,Hot
+1474,2026-03-08,30,245812,SaaS,11-50,Engineer,USA,North,Organic,6,18,8.9,4,2,0,0,13,0,0,73,0,33,Cold
+1475,2026-04-08,64,28897,Education,201-1000,Manager,UK,East,Social,6,30,3.8,4,1,0,0,4,0,0,42,0,24,Cold
+1476,2026-01-23,34,130526,Healthcare,201-1000,Analyst,India,South,Cold Email,4,4,5.1,3,1,0,1,55,1,33050,117,1,53,Warm
+1477,2026-03-06,43,136234,Agriculture,1000+,Engineer,UAE,East,Paid Ads,6,12,5.1,4,1,0,1,24,3,53433,75,1,68,Warm
+1478,2026-05-18,38,226769,Healthcare,11-50,Director,Germany,Central,Trade Show,4,12,15.3,7,4,1,1,33,1,30578,2,0,60,Warm
+1479,2026-03-28,31,88640,Agriculture,51-200,Engineer,UAE,Central,Referral,9,36,7.9,3,0,0,0,41,1,20966,53,0,18,Cold
+1480,2026-03-15,39,132001,Finance,201-1000,VP,Germany,East,Referral,5,20,7.2,4,1,0,0,67,2,15380,66,0,28,Cold
+1481,2026-02-08,28,186368,Finance,1000+,Owner,USA,West,Referral,8,16,13.7,4,1,0,0,31,1,38484,101,0,49,Warm
+1482,2025-12-07,22,38574,Healthcare,1000+,VP,India,North,Cold Email,4,20,1.9,3,0,1,1,52,1,23893,164,1,58,Warm
+1483,2025-11-24,34,205245,Education,51-200,Owner,Australia,East,Organic,5,20,7.9,6,0,1,1,44,1,49263,177,1,55,Warm
+1484,2026-01-19,26,209998,SaaS,51-200,Engineer,UK,West,Referral,6,18,4.3,3,0,0,0,4,0,0,121,1,55,Warm
+1485,2025-12-09,39,186920,Finance,1-10,Manager,India,West,Referral,6,30,16.8,5,0,2,0,62,0,0,162,1,14,Cold
+1486,2026-05-16,59,170841,Healthcare,1000+,Owner,UK,Central,Organic,10,10,13.8,5,2,0,0,48,0,0,4,0,25,Cold
+1487,2025-12-17,28,193212,Finance,11-50,Engineer,Australia,East,Trade Show,6,24,4.3,4,2,0,0,19,1,43802,154,1,37,Cold
+1488,2026-02-15,22,200895,Retail,51-200,Analyst,USA,Central,Organic,7,35,5.4,2,1,2,0,66,0,0,94,0,19,Cold
+1489,2026-03-14,26,228263,Manufacturing,201-1000,Analyst,Australia,Central,Social,7,28,3.0,6,3,1,0,8,1,49529,67,1,46,Warm
+1490,2026-03-15,43,121338,Healthcare,11-50,Manager,Germany,East,Organic,2,6,12.3,4,1,1,0,23,1,19160,66,0,22,Cold
+1491,2026-03-18,33,127612,Retail,11-50,Analyst,Australia,North,Referral,5,10,10.5,6,3,1,0,21,0,0,63,0,25,Cold
+1492,2025-12-26,43,168535,Retail,1-10,Director,UAE,South,Organic,8,16,5.6,6,0,2,0,58,0,0,145,0,14,Cold
+1493,2026-02-26,23,68445,Manufacturing,201-1000,Owner,India,West,Referral,6,18,5.6,2,0,1,0,89,0,0,83,0,8,Cold
+1494,2026-04-29,36,217651,Retail,51-200,VP,Germany,East,Cold Email,3,15,4.6,3,1,0,1,75,1,45394,21,0,62,Warm
+1495,2025-12-09,39,198365,Healthcare,1-10,Analyst,UK,Central,Organic,3,9,16.1,5,1,1,0,12,0,0,162,0,20,Cold
+1496,2026-01-31,40,166989,Manufacturing,51-200,VP,USA,Central,Webinar,7,7,6.0,5,2,0,0,5,1,43003,109,1,41,Warm
+1497,2026-03-11,45,92871,Healthcare,11-50,Manager,Germany,North,Trade Show,1,3,4.8,2,0,0,0,71,1,47574,70,0,11,Cold
+1498,2026-01-12,55,103226,Healthcare,201-1000,Engineer,India,Central,Webinar,4,4,11.5,3,0,1,0,52,1,40858,128,1,21,Cold
+1499,2026-03-18,42,122869,Retail,11-50,Analyst,UAE,South,Organic,7,35,0.5,4,0,1,0,32,1,35929,63,0,24,Cold
+1500,2026-02-02,58,174069,Healthcare,11-50,Engineer,Singapore,Central,Cold Email,3,9,5.3,4,1,0,0,79,0,0,107,0,12,Cold
