@@ -77,6 +77,19 @@ python app.py
 
 Then open http://127.0.0.1:5000 in a browser. Enter lead attributes in the form and the model returns score, bucket, and recommended next action.
 
+## Deploy on Render
+
+The repo is pre-configured for Render.com (free tier).
+
+1. Push the repo to GitHub (already done).
+2. Go to https://dashboard.render.com -> **New +** -> **Web Service**.
+3. Connect your GitHub account and pick `jsarthak29/AI-Powered-Sales-Lead-Scoring`.
+4. Render auto-detects `render.yaml` and `Procfile`. Click **Apply** / **Create Web Service**.
+5. Build runs: installs deps, retrains the model (so it matches Render's sklearn version), and regenerates `outputs/`.
+6. Once status is "Live", open the URL Render assigns (e.g. `https://ai-lead-scoring.onrender.com`).
+
+Free-tier note: the service sleeps after 15 minutes of inactivity. The first request after sleep takes ~30 seconds to wake up.
+
 ## Tech stack
 
 - **Python 3.x**
